@@ -1,0 +1,18 @@
+{
+  "id": "afterread_auto",
+  "name": "Auto After-Read (5s)",
+  "description": "Otomatis membuat semua pesan keluar menghilang 5 detik setelah dibaca penerima",
+  "version": "1.0.0",
+  "author": "Rolleys",
+  "enabled": false,
+  "type": "JSON",
+  "rules": {
+    "afterReadDuration": 5,
+    "disappearingMode": {
+      "enabled": true,
+      "initiator": 0,
+      "trigger": 1,
+      "expiration": 0
+    }
+  }
+}
