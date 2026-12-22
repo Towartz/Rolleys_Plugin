@@ -1,0 +1,2464 @@
+{
+  "id": "ready_bot",
+  "name": "Ready Bot",
+  "description": "Ready-to-use bot: interactive menu, menu list, group tools, stickers, translation, weather, QR, notes, games, and AI.",
+  "version": "1.0.0",
+  "author": "You",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [
+    "AI_API_KEY"
+  ],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "autoResponder": {
+      "commands": {
+        ".menu": {
+          "interactive": {
+            "header": "🤖 Ready Bot",
+            "body": "Hello {sender} 👋\nChoose a menu below or type a command directly.\n\n📅 {date}   ⏰ {time}",
+            "footer": "Type .menu anytime to return",
+            "buttons": [
+              {
+                "type": "quick_reply",
+                "id": ".info",
+                "text": "ℹ️ Bot Info"
+              },
+              {
+                "type": "quick_reply",
+                "id": "cat_game",
+                "text": "🎮 Games"
+              },
+              {
+                "type": "single_select",
+                "text": "📜 Choose Menu",
+                "sections": [
+                  {
+                    "title": "Features",
+                    "rows": [
+                      {
+                        "id": "cat_info",
+                        "title": "ℹ️ Info",
+                        "description": "Bot info and status"
+                      },
+                      {
+                        "id": "cat_member",
+                        "title": "👥 Group: Members",
+                        "description": "Manage group members (admins only)"
+                      },
+                      {
+                        "id": "cat_gset",
+                        "title": "⚙️ Group: Settings",
+                        "description": "Configure group (admins only)"
+                      },
+                      {
+                        "id": "cat_media",
+                        "title": "🖼️ Media",
+                        "description": "Stickers and downloads"
+                      },
+                      {
+                        "id": "cat_tools",
+                        "title": "🧰 Tools",
+                        "description": "Everyday utilities"
+                      },
+                      {
+                        "id": "cat_game",
+                        "title": "🎮 Games",
+                        "description": "Light entertainment"
+                      },
+                      {
+                        "id": "cat_notes",
+                        "title": "📝 Notes",
+                        "description": "Personal notes in the bot database"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "More",
+                    "rows": [
+                      {
+                        "id": "cat_all",
+                        "title": "📋 All Commands",
+                        "description": "Full list in one message"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "boardKey": "menu_{chat}_{senderNumber}",
+          "deletePrevious": true
+        },
+        ".help": {
+          "interactive": {
+            "header": "🤖 Ready Bot",
+            "body": "Hello {sender} 👋\nChoose a menu below or type a command directly.\n\n📅 {date}   ⏰ {time}",
+            "footer": "Type .menu anytime to return",
+            "buttons": [
+              {
+                "type": "quick_reply",
+                "id": ".info",
+                "text": "ℹ️ Bot Info"
+              },
+              {
+                "type": "quick_reply",
+                "id": "cat_game",
+                "text": "🎮 Games"
+              },
+              {
+                "type": "single_select",
+                "text": "📜 Choose Menu",
+                "sections": [
+                  {
+                    "title": "Features",
+                    "rows": [
+                      {
+                        "id": "cat_info",
+                        "title": "ℹ️ Info",
+                        "description": "Bot info and status"
+                      },
+                      {
+                        "id": "cat_member",
+                        "title": "👥 Group: Members",
+                        "description": "Manage group members (admins only)"
+                      },
+                      {
+                        "id": "cat_gset",
+                        "title": "⚙️ Group: Settings",
+                        "description": "Configure group (admins only)"
+                      },
+                      {
+                        "id": "cat_media",
+                        "title": "🖼️ Media",
+                        "description": "Stickers and downloads"
+                      },
+                      {
+                        "id": "cat_tools",
+                        "title": "🧰 Tools",
+                        "description": "Everyday utilities"
+                      },
+                      {
+                        "id": "cat_game",
+                        "title": "🎮 Games",
+                        "description": "Light entertainment"
+                      },
+                      {
+                        "id": "cat_notes",
+                        "title": "📝 Notes",
+                        "description": "Personal notes in the bot database"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "More",
+                    "rows": [
+                      {
+                        "id": "cat_all",
+                        "title": "📋 All Commands",
+                        "description": "Full list in one message"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "boardKey": "menu_{chat}_{senderNumber}",
+          "deletePrevious": true
+        },
+        ".start": {
+          "interactive": {
+            "header": "🤖 Ready Bot",
+            "body": "Hello {sender} 👋\nChoose a menu below or type a command directly.\n\n📅 {date}   ⏰ {time}",
+            "footer": "Type .menu anytime to return",
+            "buttons": [
+              {
+                "type": "quick_reply",
+                "id": ".info",
+                "text": "ℹ️ Bot Info"
+              },
+              {
+                "type": "quick_reply",
+                "id": "cat_game",
+                "text": "🎮 Games"
+              },
+              {
+                "type": "single_select",
+                "text": "📜 Choose Menu",
+                "sections": [
+                  {
+                    "title": "Features",
+                    "rows": [
+                      {
+                        "id": "cat_info",
+                        "title": "ℹ️ Info",
+                        "description": "Bot info and status"
+                      },
+                      {
+                        "id": "cat_member",
+                        "title": "👥 Group: Members",
+                        "description": "Manage group members (admins only)"
+                      },
+                      {
+                        "id": "cat_gset",
+                        "title": "⚙️ Group: Settings",
+                        "description": "Configure group (admins only)"
+                      },
+                      {
+                        "id": "cat_media",
+                        "title": "🖼️ Media",
+                        "description": "Stickers and downloads"
+                      },
+                      {
+                        "id": "cat_tools",
+                        "title": "🧰 Tools",
+                        "description": "Everyday utilities"
+                      },
+                      {
+                        "id": "cat_game",
+                        "title": "🎮 Games",
+                        "description": "Light entertainment"
+                      },
+                      {
+                        "id": "cat_notes",
+                        "title": "📝 Notes",
+                        "description": "Personal notes in the bot database"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "More",
+                    "rows": [
+                      {
+                        "id": "cat_all",
+                        "title": "📋 All Commands",
+                        "description": "Full list in one message"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "boardKey": "menu_{chat}_{senderNumber}",
+          "deletePrevious": true
+        },
+        "menu_main": {
+          "interactive": {
+            "header": "🤖 Ready Bot",
+            "body": "Hello {sender} 👋\nChoose a menu below or type a command directly.\n\n📅 {date}   ⏰ {time}",
+            "footer": "Type .menu anytime to return",
+            "buttons": [
+              {
+                "type": "quick_reply",
+                "id": ".info",
+                "text": "ℹ️ Bot Info"
+              },
+              {
+                "type": "quick_reply",
+                "id": "cat_game",
+                "text": "🎮 Games"
+              },
+              {
+                "type": "single_select",
+                "text": "📜 Choose Menu",
+                "sections": [
+                  {
+                    "title": "Features",
+                    "rows": [
+                      {
+                        "id": "cat_info",
+                        "title": "ℹ️ Info",
+                        "description": "Bot info and status"
+                      },
+                      {
+                        "id": "cat_member",
+                        "title": "👥 Group: Members",
+                        "description": "Manage group members (admins only)"
+                      },
+                      {
+                        "id": "cat_gset",
+                        "title": "⚙️ Group: Settings",
+                        "description": "Configure group (admins only)"
+                      },
+                      {
+                        "id": "cat_media",
+                        "title": "🖼️ Media",
+                        "description": "Stickers and downloads"
+                      },
+                      {
+                        "id": "cat_tools",
+                        "title": "🧰 Tools",
+                        "description": "Everyday utilities"
+                      },
+                      {
+                        "id": "cat_game",
+                        "title": "🎮 Games",
+                        "description": "Light entertainment"
+                      },
+                      {
+                        "id": "cat_notes",
+                        "title": "📝 Notes",
+                        "description": "Personal notes in the bot database"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "More",
+                    "rows": [
+                      {
+                        "id": "cat_all",
+                        "title": "📋 All Commands",
+                        "description": "Full list in one message"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "boardKey": "menu_{chat}_{senderNumber}",
+          "deletePrevious": true
+        },
+        "cat_info": {
+          "interactive": {
+            "header": "ℹ️ Info",
+            "body": "Bot info and status\n\n▫️ .ping  Check bot speed\n▫️ .info  Bot info and time\n▫️ .owner  Send bot owner contact\n▫️ .jid  View chat ID and your ID\n▫️ .waktu  Current date and time\n\nSelect a command from the list to run it or view usage.",
+            "footer": "🤖 Ready Bot",
+            "buttons": [
+              {
+                "type": "single_select",
+                "text": "📜 Choose Command",
+                "sections": [
+                  {
+                    "title": "ℹ️ Info",
+                    "rows": [
+                      {
+                        "id": ".ping",
+                        "title": ".ping",
+                        "description": "Check bot speed"
+                      },
+                      {
+                        "id": ".info",
+                        "title": ".info",
+                        "description": "Bot info and time"
+                      },
+                      {
+                        "id": ".owner",
+                        "title": ".owner",
+                        "description": "Send bot owner contact"
+                      },
+                      {
+                        "id": ".jid",
+                        "title": ".jid",
+                        "description": "View chat ID and your ID"
+                      },
+                      {
+                        "id": ".waktu",
+                        "title": ".waktu",
+                        "description": "Current date and time"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "quick_reply",
+                "id": "menu_main",
+                "text": "🏠 Main Menu"
+              }
+            ]
+          },
+          "boardKey": "menu_{chat}_{senderNumber}",
+          "deletePrevious": true
+        },
+        "cat_member": {
+          "interactive": {
+            "header": "👥 Group: Members",
+            "body": "Manage group members (admins only)\n\n▫️ .groupinfo  Group info\n▫️ .tagall <message>  Mention all members\n▫️ .hidetag <message>  Mention everyone invisibly\n▫️ .kick  Remove a member\n▫️ .promote  Promote to admin\n▫️ .demote  Demote from admin\n\nSelect a command from the list to run it or view usage.",
+            "footer": "🤖 Ready Bot",
+            "buttons": [
+              {
+                "type": "single_select",
+                "text": "📜 Choose Command",
+                "sections": [
+                  {
+                    "title": "👥 Group: Members",
+                    "rows": [
+                      {
+                        "id": ".groupinfo",
+                        "title": ".groupinfo",
+                        "description": "Group info"
+                      },
+                      {
+                        "id": "help_tagall",
+                        "title": ".tagall <message>",
+                        "description": "Mention all members"
+                      },
+                      {
+                        "id": "help_hidetag",
+                        "title": ".hidetag <message>",
+                        "description": "Mention everyone invisibly"
+                      },
+                      {
+                        "id": "help_kick",
+                        "title": ".kick",
+                        "description": "Remove a member"
+                      },
+                      {
+                        "id": "help_promote",
+                        "title": ".promote",
+                        "description": "Promote to admin"
+                      },
+                      {
+                        "id": "help_demote",
+                        "title": ".demote",
+                        "description": "Demote from admin"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "quick_reply",
+                "id": "menu_main",
+                "text": "🏠 Main Menu"
+              }
+            ]
+          },
+          "boardKey": "menu_{chat}_{senderNumber}",
+          "deletePrevious": true
+        },
+        "cat_gset": {
+          "interactive": {
+            "header": "⚙️ Group: Settings",
+            "body": "Configure group (admins only)\n\n▫️ .open  Allow all members to send messages\n▫️ .close  Allow only admins to send messages\n▫️ .setname <name>  Change group name\n▫️ .setdesc <text>  Change group description\n▫️ .link  Get group invite link\n▫️ .del  Delete a member's message\n▫️ .antilink on/off  Antilink (warn/remove)\n\nSelect a command from the list to run it or view usage.",
+            "footer": "🤖 Ready Bot",
+            "buttons": [
+              {
+                "type": "single_select",
+                "text": "📜 Choose Command",
+                "sections": [
+                  {
+                    "title": "⚙️ Group: Settings",
+                    "rows": [
+                      {
+                        "id": "help_open",
+                        "title": ".open",
+                        "description": "Allow all members to send messages"
+                      },
+                      {
+                        "id": "help_close",
+                        "title": ".close",
+                        "description": "Allow only admins to send messages"
+                      },
+                      {
+                        "id": "help_setname",
+                        "title": ".setname <name>",
+                        "description": "Change group name"
+                      },
+                      {
+                        "id": "help_setdesc",
+                        "title": ".setdesc <text>",
+                        "description": "Change group description"
+                      },
+                      {
+                        "id": "help_link",
+                        "title": ".link",
+                        "description": "Get group invite link"
+                      },
+                      {
+                        "id": "help_del",
+                        "title": ".del",
+                        "description": "Delete a member's message"
+                      },
+                      {
+                        "id": "help_antilink",
+                        "title": ".antilink on/off",
+                        "description": "Warn and remove link senders (3 strikes)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "quick_reply",
+                "id": "menu_main",
+                "text": "🏠 Main Menu"
+              }
+            ]
+          },
+          "boardKey": "menu_{chat}_{senderNumber}",
+          "deletePrevious": true
+        },
+        "cat_media": {
+          "interactive": {
+            "header": "🖼️ Media",
+            "body": "Stickers and downloads\n\n▫️ .s  Create a sticker from an image or video\n▫️ .toimg  Convert a sticker to an image\n▫️ .dl <link>  Send a file from a direct link\n\nSelect a command from the list to run it or view usage.",
+            "footer": "🤖 Ready Bot",
+            "buttons": [
+              {
+                "type": "single_select",
+                "text": "📜 Choose Command",
+                "sections": [
+                  {
+                    "title": "🖼️ Media",
+                    "rows": [
+                      {
+                        "id": "help_s",
+                        "title": ".s",
+                        "description": "Create a sticker from an image or video"
+                      },
+                      {
+                        "id": "help_toimg",
+                        "title": ".toimg",
+                        "description": "Convert a sticker to an image"
+                      },
+                      {
+                        "id": "help_dl",
+                        "title": ".dl <link>",
+                        "description": "Send a file from a direct link"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "quick_reply",
+                "id": "menu_main",
+                "text": "🏠 Main Menu"
+              }
+            ]
+          },
+          "boardKey": "menu_{chat}_{senderNumber}",
+          "deletePrevious": true
+        },
+        "cat_tools": {
+          "interactive": {
+            "header": "🧰 Tools",
+            "body": "Everyday utilities\n\n▫️ .calc <expression>  Calculator\n▫️ .toen <text>  Translate Indonesian to English\n▫️ .toid <text>  Translate English to Indonesian\n▫️ .cuaca <city>  Current weather\n▫️ .qr <text>  Generate a QR code\n▫️ .ai <question>  Ask AI\n\nSelect a command from the list to run it or view usage.",
+            "footer": "🤖 Ready Bot",
+            "buttons": [
+              {
+                "type": "single_select",
+                "text": "📜 Choose Command",
+                "sections": [
+                  {
+                    "title": "🧰 Tools",
+                    "rows": [
+                      {
+                        "id": "help_calc",
+                        "title": ".calc <expression>",
+                        "description": "Calculator"
+                      },
+                      {
+                        "id": "help_toen",
+                        "title": ".toen <text>",
+                        "description": "Translate Indonesian to English"
+                      },
+                      {
+                        "id": "help_toid",
+                        "title": ".toid <text>",
+                        "description": "Translate English to Indonesian"
+                      },
+                      {
+                        "id": "help_cuaca",
+                        "title": ".cuaca <city>",
+                        "description": "Current weather"
+                      },
+                      {
+                        "id": "help_qr",
+                        "title": ".qr <text>",
+                        "description": "Generate a QR code"
+                      },
+                      {
+                        "id": "help_ai",
+                        "title": ".ai <question>",
+                        "description": "Ask AI"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "quick_reply",
+                "id": "menu_main",
+                "text": "🏠 Main Menu"
+              }
+            ]
+          },
+          "boardKey": "menu_{chat}_{senderNumber}",
+          "deletePrevious": true
+        },
+        "cat_game": {
+          "interactive": {
+            "header": "🎮 Games",
+            "body": "Light entertainment\n\n▫️ .dadu  Roll a die\n▫️ .koin  Flip a coin\n▫️ .suit  Rock-paper-scissors vs. bot\n▫️ .tebak  Guess a number from 1 to 100\n▫️ .truth  Truth question\n▫️ .dare  Dare challenge\n▫️ .quote  Motivational quote\n\nSelect a command from the list to run it or view usage.",
+            "footer": "🤖 Ready Bot",
+            "buttons": [
+              {
+                "type": "single_select",
+                "text": "📜 Choose Command",
+                "sections": [
+                  {
+                    "title": "🎮 Games",
+                    "rows": [
+                      {
+                        "id": ".dadu",
+                        "title": ".dadu",
+                        "description": "Roll a die"
+                      },
+                      {
+                        "id": ".koin",
+                        "title": ".koin",
+                        "description": "Flip a coin"
+                      },
+                      {
+                        "id": ".suit",
+                        "title": ".suit",
+                        "description": "Rock-paper-scissors vs. bot"
+                      },
+                      {
+                        "id": ".tebak",
+                        "title": ".tebak",
+                        "description": "Guess a number from 1 to 100"
+                      },
+                      {
+                        "id": ".truth",
+                        "title": ".truth",
+                        "description": "Truth question"
+                      },
+                      {
+                        "id": ".dare",
+                        "title": ".dare",
+                        "description": "Dare challenge"
+                      },
+                      {
+                        "id": ".quote",
+                        "title": ".quote",
+                        "description": "Motivational quote"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "quick_reply",
+                "id": "menu_main",
+                "text": "🏠 Main Menu"
+              }
+            ]
+          },
+          "boardKey": "menu_{chat}_{senderNumber}",
+          "deletePrevious": true
+        },
+        "cat_notes": {
+          "interactive": {
+            "header": "📝 Notes",
+            "body": "Personal notes in the bot database\n\n▫️ .catat <text>  Save a note\n▫️ .catatan  View the last 10 notes\n▫️ .hapus <no>  Delete a note\n\nSelect a command from the list to run it or view usage.",
+            "footer": "🤖 Ready Bot",
+            "buttons": [
+              {
+                "type": "single_select",
+                "text": "📜 Choose Command",
+                "sections": [
+                  {
+                    "title": "📝 Notes",
+                    "rows": [
+                      {
+                        "id": "help_catat",
+                        "title": ".catat <text>",
+                        "description": "Save a note"
+                      },
+                      {
+                        "id": ".catatan",
+                        "title": ".catatan",
+                        "description": "View the last 10 notes"
+                      },
+                      {
+                        "id": "help_hapus",
+                        "title": ".hapus <no>",
+                        "description": "Delete a note"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "quick_reply",
+                "id": "menu_main",
+                "text": "🏠 Main Menu"
+              }
+            ]
+          },
+          "boardKey": "menu_{chat}_{senderNumber}",
+          "deletePrevious": true
+        },
+        "cat_all": {
+          "reply": "📋 *All Commands*\n\n*ℹ️ Info*\n.ping  Check bot speed\n.info  Bot info and time\n.owner  Send bot owner contact\n.jid  View chat ID and your ID\n.waktu  Current date and time\n\n*👥 Group: Members*\n.groupinfo  Group info\n.tagall <message>  Mention all members\n.hidetag <message>  Mention everyone invisibly\n.kick  Remove a member\n.promote  Promote to admin\n.demote  Demote from admin\n\n*⚙️ Group: Settings*\n.open  Allow all members to send messages\n.close  Allow only admins to send messages\n.setname <name>  Change group name\n.setdesc <text>  Change group description\n.link  Get group invite link\n.del  Delete a member's message\n.antilink on/off  Antilink (warn/remove)\n\n*🖼️ Media*\n.s  Create a sticker from an image or video\n.toimg  Convert a sticker to an image\n.dl <link>  Send a file from a direct link\n\n*🧰 Tools*\n.calc <expression>  Calculator\n.toen <text>  Translate Indonesian to English\n.toid <text>  Translate English to Indonesian\n.cuaca <city>  Current weather\n.qr <text>  Generate a QR code\n.ai <question>  Ask AI\n\n*🎮 Games*\n.dadu  Roll a die\n.koin  Flip a coin\n.suit  Rock-paper-scissors vs. bot\n.tebak  Guess a number from 1 to 100\n.truth  Truth question\n.dare  Dare challenge\n.quote  Motivational quote\n\n*📝 Notes*\n.catat <text>  Save a note\n.catatan  View the last 10 notes\n.hapus <no>  Delete a note",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_tagall": {
+          "reply": "📢 *.tagall <message>*\nMention all group members.\nRequirement: you must be an admin.",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_member",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_hidetag": {
+          "reply": "👻 *.hidetag <message>*\nSend a message and mention all members without a name list.\nRequirement: you must be an admin.",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_member",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_kick": {
+          "reply": "👢 *.kick*\nReply to a member's message, then type .kick\nRequirement: you and the bot must be admins.",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_member",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_promote": {
+          "reply": "⬆️ *.promote*\nReply to a member's message, then type .promote\nRequirement: you and the bot must be admins.",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_member",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_demote": {
+          "reply": "⬇️ *.demote*\nReply to an admin's message, then type .demote\nRequirement: you and the bot must be admins.",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_member",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_open": {
+          "reply": "🔓 *.open*\nOpen the group so all members can send messages.\nRequirement: you and the bot must be admins.",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_gset",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_close": {
+          "reply": "🔒 *.close*\nClose the group so only admins can send messages.\nRequirement: you and the bot must be admins.",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_gset",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_setname": {
+          "reply": "✏️ *.setname <name>*\nExample: .setname Extended Family\nRequirement: you and the bot must be admins.",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_gset",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_setdesc": {
+          "reply": "📄 *.setdesc <text>*\nExample: .setdesc Group rules are in the pinned message\nRequirement: you and the bot must be admins.",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_gset",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_link": {
+          "reply": "🔗 *.link*\nGet the group invite link.\nRequirement: you and the bot must be admins.",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_gset",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_del": {
+          "reply": "🗑️ *.del*\nReply to the message you want to delete, then type .del\nRequirement: you and the bot must be admins.",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_gset",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_antilink": {
+          "reply": "🚫 *.antilink*\nUse:\n• .antilink on - warn + remove on 3rd warning (default)\n• .antilink on warn - delete link + warn only (no removal)\n• .antilink on kick - warn + remove on 3rd warning\n• .antilink off - turn off\n\nAdmins only.",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "antilink_on_kick",
+              "text": "On: Warn + Remove"
+            },
+            {
+              "type": "quick_reply",
+              "id": "antilink_on_warn",
+              "text": "On: Warn Only"
+            },
+            {
+              "type": "quick_reply",
+              "id": "antilink_off",
+              "text": "Off"
+            },
+            {
+              "type": "quick_reply",
+              "id": "cat_gset",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_s": {
+          "reply": "🖼️ *.s*\nSend an image or video with the caption .s\nOr reply to an image or video with .s",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_media",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_toimg": {
+          "reply": "🖼️ *.toimg*\nReply to a sticker with .toimg",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_media",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_dl": {
+          "reply": "⬇️ *.dl <link>*\nExample: .dl https://example.com/photo.jpg\nThe link must point directly to a file.",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_media",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_calc": {
+          "reply": "🧮 *.calc <expression>*\nExample: .calc 12*(3+4)",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_tools",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_toen": {
+          "reply": "🌐 *.toen <text>*\nExample: .toen good morning",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_tools",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_toid": {
+          "reply": "🌐 *.toid <text>*\nExample: .toid good morning",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_tools",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_cuaca": {
+          "reply": "⛅ *.cuaca <city>*\nExample: .cuaca Bekasi",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_tools",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_qr": {
+          "reply": "🔳 *.qr <text>*\nExample: .qr https://example.com",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_tools",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_ai": {
+          "reply": "🧠 *.ai <question>*\nExample: .ai what is inflation\nRequires AI_API_KEY in Plugin settings, under Secrets.",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_tools",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_catat": {
+          "reply": "📝 *.catat <text>*\nExample: .catat buy 5 kg of rice",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_notes",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        "help_hapus": {
+          "reply": "🗑️ *.hapus <no>*\nExample: .hapus 3\nCheck the number from .catatan",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "cat_notes",
+              "text": "⬅️ Back"
+            },
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        ".ping": [
+          {
+            "method": "ping",
+            "args": {},
+            "saveAs": "pg"
+          },
+          {
+            "reply": "🏓 Pong! {pg} ms",
+            "quote": true
+          }
+        ],
+        ".info": {
+          "reply": "🤖 *Ready Bot*\nStatus: active\nBot number: {myNumber}\nDate: {date}\nTime: {time}\n\nType .menu to see features.",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "menu_main",
+              "text": "🏠 Main Menu"
+            }
+          ]
+        },
+        ".owner": [
+          {
+            "method": "sendContact",
+            "args": {
+              "toJid": "{chat}",
+              "displayName": "Owner Bot",
+              "phoneNumber": "+{myNumber}"
+            },
+            "onError": "❌ Failed to send contact."
+          }
+        ],
+        ".jid": {
+          "reply": "🆔 Chat: {chat}\n👤 You: {senderJid}",
+          "quote": true
+        },
+        ".waktu": {
+          "reply": "📅 {date}\n⏰ {time}"
+        },
+        ".groupinfo": [
+          {
+            "when": "{isGroup}",
+            "is": "true",
+            "then": [
+              {
+                "method": "groupFetchMetadata",
+                "args": {
+                  "groupJid": "{chat}"
+                },
+                "saveAs": "g",
+                "onError": "❌ Failed to fetch group info."
+              },
+              {
+                "reply": "👥 *{g.subject}*\nMembers: {g.size}\n\n📄 Description:\n{g.description}",
+                "quote": true
+              }
+            ],
+            "else": [
+              {
+                "reply": "⚠️ This command is for groups only."
+              }
+            ]
+          }
+        ],
+        ".dadu": {
+          "reply": "🎲 {sender} rolled the die and got {roll:1d6}"
+        },
+        ".koin": {
+          "reply": "🪙 Coin flip result: {pick:Heads|Tails}"
+        },
+        ".truth": {
+          "reply": "🎯 *Truth*\n{pick:Who is the last person you stalked on social media?|What is the biggest lie you have ever told?|What is the most embarrassing thing that has ever happened to you?|Which friend do you gossip about the most?|When did you last cry and why?|What is a bad habit of yours that others do not know about?|What is something you took without permission?}"
+        },
+        ".dare": {
+          "reply": "🔥 *Dare*\n{pick:Send a voice note singing a song|Change your profile picture to a funny photo for a day|Send an encouraging message to three friends|Write a short poem for group members|Send a silly selfie|Type your ex's name backward|Call a friend and say you miss them}"
+        },
+        ".quote": {
+          "reply": "💬 {pick:Start small and do it every day.|Failure is just data, not the end of the story.|Discipline beats motivation when energy is low.|Do it now, perfect it later.|One step today is better than a thousand plans.|Focus on the process and results will follow.|Rest is okay, do not give up.}"
+        },
+        ".suit": {
+          "reply": "✊ Rock-paper-scissors against the bot. Choose your move:",
+          "buttons": [
+            {
+              "type": "quick_reply",
+              "id": "suit_batu",
+              "text": "🪨 Rock"
+            },
+            {
+              "type": "quick_reply",
+              "id": "suit_gunting",
+              "text": "✂️ Scissors"
+            },
+            {
+              "type": "quick_reply",
+              "id": "suit_kertas",
+              "text": "📄 Paper"
+            }
+          ]
+        },
+        "suit_batu": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "c": "batu",
+                  "weight": 1
+                },
+                {
+                  "c": "gunting",
+                  "weight": 1
+                },
+                {
+                  "c": "kertas",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "bot"
+          },
+          {
+            "when": "{bot.c}",
+            "is": "batu",
+            "then": [
+              {
+                "reply": "You: 🪨 Rock\nBot: 🪨 Rock\n\n🤝 It's a tie!",
+                "buttons": [
+                  {
+                    "type": "quick_reply",
+                    "id": ".suit",
+                    "text": "🔁 Play again"
+                  },
+                  {
+                    "type": "quick_reply",
+                    "id": "menu_main",
+                    "text": "🏠 Main Menu"
+                  }
+                ]
+              }
+            ],
+            "else": [
+              {
+                "when": "{bot.c}",
+                "is": "gunting",
+                "then": [
+                  {
+                    "reply": "You: 🪨 Rock\nBot: ✂️ Scissors\n\n🎉 You win!",
+                    "buttons": [
+                      {
+                        "type": "quick_reply",
+                        "id": ".suit",
+                        "text": "🔁 Play again"
+                      },
+                      {
+                        "type": "quick_reply",
+                        "id": "menu_main",
+                        "text": "🏠 Main Menu"
+                      }
+                    ]
+                  }
+                ],
+                "else": [
+                  {
+                    "reply": "You: 🪨 Rock\nBot: 📄 Paper\n\n😎 Bot wins!",
+                    "buttons": [
+                      {
+                        "type": "quick_reply",
+                        "id": ".suit",
+                        "text": "🔁 Play again"
+                      },
+                      {
+                        "type": "quick_reply",
+                        "id": "menu_main",
+                        "text": "🏠 Main Menu"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "suit_gunting": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "c": "batu",
+                  "weight": 1
+                },
+                {
+                  "c": "gunting",
+                  "weight": 1
+                },
+                {
+                  "c": "kertas",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "bot"
+          },
+          {
+            "when": "{bot.c}",
+            "is": "batu",
+            "then": [
+              {
+                "reply": "You: ✂️ Scissors\nBot: 🪨 Rock\n\n😎 Bot wins!",
+                "buttons": [
+                  {
+                    "type": "quick_reply",
+                    "id": ".suit",
+                    "text": "🔁 Play again"
+                  },
+                  {
+                    "type": "quick_reply",
+                    "id": "menu_main",
+                    "text": "🏠 Main Menu"
+                  }
+                ]
+              }
+            ],
+            "else": [
+              {
+                "when": "{bot.c}",
+                "is": "gunting",
+                "then": [
+                  {
+                    "reply": "You: ✂️ Scissors\nBot: ✂️ Scissors\n\n🤝 It's a tie!",
+                    "buttons": [
+                      {
+                        "type": "quick_reply",
+                        "id": ".suit",
+                        "text": "🔁 Play again"
+                      },
+                      {
+                        "type": "quick_reply",
+                        "id": "menu_main",
+                        "text": "🏠 Main Menu"
+                      }
+                    ]
+                  }
+                ],
+                "else": [
+                  {
+                    "reply": "You: ✂️ Scissors\nBot: 📄 Paper\n\n🎉 You win!",
+                    "buttons": [
+                      {
+                        "type": "quick_reply",
+                        "id": ".suit",
+                        "text": "🔁 Play again"
+                      },
+                      {
+                        "type": "quick_reply",
+                        "id": "menu_main",
+                        "text": "🏠 Main Menu"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "suit_kertas": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "c": "batu",
+                  "weight": 1
+                },
+                {
+                  "c": "gunting",
+                  "weight": 1
+                },
+                {
+                  "c": "kertas",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "bot"
+          },
+          {
+            "when": "{bot.c}",
+            "is": "batu",
+            "then": [
+              {
+                "reply": "You: 📄 Paper\nBot: 🪨 Rock\n\n🎉 You win!",
+                "buttons": [
+                  {
+                    "type": "quick_reply",
+                    "id": ".suit",
+                    "text": "🔁 Play again"
+                  },
+                  {
+                    "type": "quick_reply",
+                    "id": "menu_main",
+                    "text": "🏠 Main Menu"
+                  }
+                ]
+              }
+            ],
+            "else": [
+              {
+                "when": "{bot.c}",
+                "is": "gunting",
+                "then": [
+                  {
+                    "reply": "You: 📄 Paper\nBot: ✂️ Scissors\n\n😎 Bot wins!",
+                    "buttons": [
+                      {
+                        "type": "quick_reply",
+                        "id": ".suit",
+                        "text": "🔁 Play again"
+                      },
+                      {
+                        "type": "quick_reply",
+                        "id": "menu_main",
+                        "text": "🏠 Main Menu"
+                      }
+                    ]
+                  }
+                ],
+                "else": [
+                  {
+                    "reply": "You: 📄 Paper\nBot: 📄 Paper\n\n🤝 It's a tie!",
+                    "buttons": [
+                      {
+                        "type": "quick_reply",
+                        "id": ".suit",
+                        "text": "🔁 Play again"
+                      },
+                      {
+                        "type": "quick_reply",
+                        "id": "menu_main",
+                        "text": "🏠 Main Menu"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        ".tebak": [
+          {
+            "remember": "tebak_{chat}_{senderNumber}",
+            "value": "{rand:1:100}",
+            "ttlSec": 900
+          },
+          {
+            "reply": "🔢 I'm thinking of a number from 1 to 100.\nSend your guess now.\nType .nyerah to give up.",
+            "nextStep": "tebak",
+            "stepTtlSec": 900
+          }
+        ],
+        ".catatan": [
+          {
+            "method": "dbQuery",
+            "args": {
+              "sql": "CREATE TABLE IF NOT EXISTS notes (_id INTEGER PRIMARY KEY AUTOINCREMENT, jid TEXT, note TEXT, created TEXT)"
+            },
+            "saveAs": "mk",
+            "onError": "❌ Database error: {error}"
+          },
+          {
+            "method": "dbQuery",
+            "args": {
+              "sql": "SELECT group_concat('#' || _id || ' ' || note, char(10)) AS list FROM (SELECT _id, note FROM notes WHERE jid = ? ORDER BY _id DESC LIMIT 10)",
+              "params": [
+                "{senderJid}"
+              ]
+            },
+            "saveAs": "db",
+            "onError": "❌ Database error: {error}"
+          },
+          {
+            "when": "{db.first.list}",
+            "notEmpty": true,
+            "then": [
+              {
+                "reply": "📒 *Your notes*\n{db.first.list}\n\nDelete with .hapus <no>",
+                "quote": true
+              }
+            ],
+            "else": [
+              {
+                "reply": "📭 No notes yet. Add one with .catat <text>"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "onIncoming": [
+      {
+        "step": "tebak",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "tebak_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "n"
+          },
+          {
+            "forget": "tebak_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ You gave up. The answer was {n}. Type .tebak to play again."
+          }
+        ]
+      },
+      {
+        "step": "tebak",
+        "regex": "^\\s*\\d{1,3}\\s*$",
+        "actions": [
+          {
+            "recall": "tebak_{chat}_{senderNumber}",
+            "default": "0",
+            "saveAs": "n"
+          },
+          {
+            "when": "{text|trim}",
+            "gt": "{n}",
+            "then": [
+              {
+                "reply": "⬇️ Too high. Try again."
+              }
+            ],
+            "else": [
+              {
+                "when": "{text|trim}",
+                "lt": "{n}",
+                "then": [
+                  {
+                    "reply": "⬆️ Too low. Try again."
+                  }
+                ],
+                "else": [
+                  {
+                    "forget": "tebak_{chat}_{senderNumber}"
+                  },
+                  {
+                    "clearStep": true
+                  },
+                  {
+                    "reply": "🎉 Correct! The number was {n}.",
+                    "buttons": [
+                      {
+                        "type": "quick_reply",
+                        "id": ".tebak",
+                        "text": "🔁 Play again"
+                      },
+                      {
+                        "type": "quick_reply",
+                        "id": "menu_main",
+                        "text": "🏠 Main Menu"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".s",
+        "aliases": [
+          ".sticker",
+          ".stiker"
+        ],
+        "messageTypes": [
+          "image",
+          "video"
+        ],
+        "cooldown": 3,
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "sticker": true,
+            "packName": "Ready Bot",
+            "author": "WhatsApp Bot",
+            "onError": "❌ Failed to create sticker."
+          }
+        ]
+      },
+      {
+        "command": ".s",
+        "aliases": [
+          ".sticker",
+          ".stiker"
+        ],
+        "quotedHasMedia": true,
+        "cooldown": 3,
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "sticker": true,
+            "packName": "Ready Bot",
+            "author": "WhatsApp Bot",
+            "onError": "❌ Failed to create sticker."
+          }
+        ]
+      },
+      {
+        "command": ".s",
+        "aliases": [
+          ".sticker",
+          ".stiker"
+        ],
+        "actions": [
+          {
+            "reply": "🖼️ *.s*\nSend an image or video with the caption .s\nOr reply to an image or video with .s"
+          }
+        ]
+      },
+      {
+        "command": ".toimg",
+        "quotedMediaTypes": [
+          "sticker"
+        ],
+        "cooldown": 3,
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "toImage": true,
+            "onError": "❌ Failed to convert sticker."
+          }
+        ]
+      },
+      {
+        "command": ".toimg",
+        "actions": [
+          {
+            "reply": "🖼️ *.toimg*\nReply to a sticker with .toimg"
+          }
+        ]
+      },
+      {
+        "command": ".dl",
+        "requireArgs": true,
+        "usage": "⬇️ *.dl <link>*\nExample: .dl https://example.com/photo.jpg\nThe link must point directly to a file.",
+        "cooldown": 8,
+        "cooldownReply": "⏳ Please wait {cooldownRemaining} sec.",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "media": {
+              "url": "{args}"
+            },
+            "onError": "❌ Download failed. Make sure the link points directly to a file."
+          }
+        ]
+      },
+      {
+        "command": ".qr",
+        "requireArgs": true,
+        "usage": "🔳 *.qr <text>*\nExample: .qr https://example.com",
+        "cooldown": 3,
+        "actions": [
+          {
+            "image": "https://api.qrserver.com/v1/create-qr-code/?size=500x500&data={args|url}",
+            "caption": "🔳 QR for:\n{args}",
+            "onError": "❌ Failed to generate QR code."
+          }
+        ]
+      },
+      {
+        "command": ".calc",
+        "aliases": [
+          ".hitung"
+        ],
+        "requireArgs": true,
+        "usage": "🧮 *.calc <expression>*\nExample: .calc 12*(3+4)",
+        "actions": [
+          {
+            "reply": "🧮 {args} = {math: {args}}",
+            "quote": true,
+            "onError": "❌ Invalid expression."
+          }
+        ]
+      },
+      {
+        "command": ".toen",
+        "requireArgs": true,
+        "usage": "🌐 *.toen <text>*\nExample: .toen good morning",
+        "cooldown": 3,
+        "actions": [
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://api.mymemory.translated.net/get",
+              "query": {
+                "q": "{args}",
+                "langpair": "id|en"
+              },
+              "failOnHttpError": true,
+              "extract": {
+                "t": [
+                  "responseData.translatedText"
+                ]
+              }
+            },
+            "saveAs": "r",
+            "onError": "❌ Translation failed. Please try again later."
+          },
+          {
+            "reply": "🌐 {r.extracted.t}",
+            "quote": true
+          }
+        ]
+      },
+      {
+        "command": ".toid",
+        "requireArgs": true,
+        "usage": "🌐 *.toid <text>*\nExample: .toid good morning",
+        "cooldown": 3,
+        "actions": [
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://api.mymemory.translated.net/get",
+              "query": {
+                "q": "{args}",
+                "langpair": "en|id"
+              },
+              "failOnHttpError": true,
+              "extract": {
+                "t": [
+                  "responseData.translatedText"
+                ]
+              }
+            },
+            "saveAs": "r",
+            "onError": "❌ Translation failed. Please try again later."
+          },
+          {
+            "reply": "🌐 {r.extracted.t}",
+            "quote": true
+          }
+        ]
+      },
+      {
+        "command": ".cuaca",
+        "requireArgs": true,
+        "usage": "⛅ *.cuaca <city>*\nExample: .cuaca Bekasi",
+        "cooldown": 3,
+        "actions": [
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://wttr.in/{args|url}",
+              "query": {
+                "format": "4",
+                "lang": "id"
+              },
+              "responseType": "text",
+              "failOnHttpError": true
+            },
+            "saveAs": "w",
+            "onError": "❌ City not found."
+          },
+          {
+            "reply": "⛅ {w.body}",
+            "quote": true
+          }
+        ]
+      },
+      {
+        "command": ".ai",
+        "aliases": [
+          ".ask",
+          ".gpt"
+        ],
+        "requireArgs": true,
+        "usage": "🧠 *.ai <question>*\nExample: .ai what is inflation\nRequires AI_API_KEY in Plugin settings, under Secrets.",
+        "cooldown": 5,
+        "cooldownReply": "⏳ Please wait {cooldownRemaining} sec.",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://api.openai.com/v1/chat/completions",
+              "method": "POST",
+              "auth": {
+                "bearer": "{secret.AI_API_KEY}"
+              },
+              "json": {
+                "model": "gpt-4o-mini",
+                "messages": [
+                  {
+                    "role": "system",
+                    "content": "Answer concisely and clearly in English."
+                  },
+                  {
+                    "role": "user",
+                    "content": "{args}"
+                  }
+                ]
+              },
+              "timeoutMs": 60000,
+              "failOnHttpError": true,
+              "extract": {
+                "answer": [
+                  "choices[0].message.content"
+                ]
+              }
+            },
+            "saveAs": "r",
+            "onError": "❌ AI failed to respond. Check AI_API_KEY in Plugin settings, under Secrets."
+          },
+          {
+            "reply": "{r.extracted.answer}",
+            "quote": true
+          }
+        ]
+      },
+      {
+        "command": ".catat",
+        "aliases": [
+          ".note"
+        ],
+        "requireArgs": true,
+        "usage": "📝 *.catat <text>*\nExample: .catat buy 5 kg of rice",
+        "actions": [
+          {
+            "method": "dbInsert",
+            "args": {
+              "table": "notes",
+              "data": {
+                "jid": "{senderJid}",
+                "note": "{args}",
+                "created": "{date} {time}"
+              }
+            },
+            "saveAs": "db",
+            "onError": "❌ Database error: {error}"
+          },
+          {
+            "reply": "📝 Saved as note #{db.lastInsertRowid}.",
+            "quote": true
+          }
+        ]
+      },
+      {
+        "command": ".hapus",
+        "requireArgs": true,
+        "usage": "🗑️ *.hapus <no>*\nExample: .hapus 3\nCheck the number from .catatan",
+        "actions": [
+          {
+            "method": "dbDelete",
+            "args": {
+              "table": "notes",
+              "where": {
+                "_id": "{args}",
+                "jid": "{senderJid}"
+              }
+            },
+            "saveAs": "db",
+            "onError": "❌ Database error: {error}"
+          },
+          {
+            "when": "{db.affectedRows}",
+            "gt": "0",
+            "then": [
+              {
+                "reply": "🗑️ Note #{args} deleted."
+              }
+            ],
+            "else": [
+              {
+                "reply": "⚠️ Note #{args} not found."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tagall",
+        "cooldown": 10,
+        "cooldownReply": "⏳ Please wait {cooldownRemaining} sec.",
+        "groupOnly": true,
+        "adminOnly": true,
+        "botAdminRequired": true,
+        "actions": [
+          {
+            "reply": "📢 *Attention all members*\n{args}",
+            "mentions": "all"
+          }
+        ]
+      },
+      {
+        "command": ".hidetag",
+        "requireArgs": true,
+        "usage": "👻 *.hidetag <message>*\nSend a message and mention all members without a name list.\nRequirement: you must be an admin.",
+        "groupOnly": true,
+        "adminOnly": true,
+        "botAdminRequired": true,
+        "actions": [
+          {
+            "reply": "{args}",
+            "mentions": "all"
+          }
+        ]
+      },
+      {
+        "command": ".kick",
+        "requireQuoted": true,
+        "usage": "👢 *.kick*\nReply to a member's message, then type .kick\nRequirement: you and the bot must be admins.",
+        "cooldown": 3,
+        "groupOnly": true,
+        "adminOnly": true,
+        "botAdminRequired": true,
+        "actions": [
+          {
+            "kick": true
+          },
+          {
+            "reply": "👢 Member removed."
+          }
+        ]
+      },
+      {
+        "command": ".promote",
+        "requireQuoted": true,
+        "usage": "⬆️ *.promote*\nReply to a member's message, then type .promote\nRequirement: you and the bot must be admins.",
+        "cooldown": 3,
+        "groupOnly": true,
+        "adminOnly": true,
+        "botAdminRequired": true,
+        "actions": [
+          {
+            "promote": true
+          },
+          {
+            "reply": "⬆️ Member promoted to admin."
+          }
+        ]
+      },
+      {
+        "command": ".demote",
+        "requireQuoted": true,
+        "usage": "⬇️ *.demote*\nReply to an admin's message, then type .demote\nRequirement: you and the bot must be admins.",
+        "cooldown": 3,
+        "groupOnly": true,
+        "adminOnly": true,
+        "botAdminRequired": true,
+        "actions": [
+          {
+            "demote": true
+          },
+          {
+            "reply": "⬇️ Admin status removed."
+          }
+        ]
+      },
+      {
+        "command": ".open",
+        "groupOnly": true,
+        "adminOnly": true,
+        "botAdminRequired": true,
+        "actions": [
+          {
+            "openGroup": true
+          },
+          {
+            "reply": "🔓 Group opened. All members can send messages."
+          }
+        ]
+      },
+      {
+        "command": ".close",
+        "groupOnly": true,
+        "adminOnly": true,
+        "botAdminRequired": true,
+        "actions": [
+          {
+            "muteGroup": true
+          },
+          {
+            "reply": "🔒 Group closed. Only admins can send messages."
+          }
+        ]
+      },
+      {
+        "command": ".setname",
+        "requireArgs": true,
+        "usage": "✏️ *.setname <name>*\nExample: .setname Extended Family\nRequirement: you and the bot must be admins.",
+        "groupOnly": true,
+        "adminOnly": true,
+        "botAdminRequired": true,
+        "actions": [
+          {
+            "setSubject": "{args}"
+          },
+          {
+            "reply": "✏️ Group name updated."
+          }
+        ]
+      },
+      {
+        "command": ".setdesc",
+        "requireArgs": true,
+        "usage": "📄 *.setdesc <text>*\nExample: .setdesc Group rules are in the pinned message\nRequirement: you and the bot must be admins.",
+        "groupOnly": true,
+        "adminOnly": true,
+        "botAdminRequired": true,
+        "actions": [
+          {
+            "setDescription": "{args}"
+          },
+          {
+            "reply": "📄 Group description updated."
+          }
+        ]
+      },
+      {
+        "command": ".link",
+        "cooldown": 5,
+        "groupOnly": true,
+        "adminOnly": true,
+        "botAdminRequired": true,
+        "actions": [
+          {
+            "method": "groupGetInviteCode",
+            "args": {
+              "groupJid": "{chat}"
+            },
+            "saveAs": "code",
+            "onError": "❌ Failed to get link."
+          },
+          {
+            "reply": "🔗 https://chat.whatsapp.com/{code}",
+            "quote": true
+          }
+        ]
+      },
+      {
+        "command": ".del",
+        "requireQuoted": true,
+        "usage": "🗑️ *.del*\nReply to the message you want to delete, then type .del\nRequirement: you and the bot must be admins.",
+        "groupOnly": true,
+        "adminOnly": true,
+        "botAdminRequired": true,
+        "actions": [
+          {
+            "method": "revokeMessage",
+            "args": {
+              "chatJid": "{chat}",
+              "targetMessageId": "{quotedId}"
+            },
+            "onError": "❌ Failed to delete message."
+          }
+        ]
+      },
+      {
+        "command": ".antilink",
+        "dmOnly": true,
+        "allowSelf": true,
+        "actions": [
+          {
+            "when": "{fromMe}",
+            "is": "true",
+            "then": [
+              {
+                "reply": "❌ This command can only be used in groups."
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ This command is only for the bot owner.",
+                "quote": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".antilink",
+        "groupOnly": true,
+        "allowSelf": true,
+        "actions": [
+          {
+            "when": "{fromMe}",
+            "is": "true",
+            "then": [
+              {
+                "when": "{args|lower|trim}",
+                "is": "",
+                "then": [
+                  {
+                    "reply": "🚫 *Antilink Settings*\nSelect an option for this group:",
+                    "buttons": [
+                      {
+                        "type": "quick_reply",
+                        "id": "antilink_on_kick",
+                        "text": "On: Warn + Remove"
+                      },
+                      {
+                        "type": "quick_reply",
+                        "id": "antilink_on_warn",
+                        "text": "On: Warn Only"
+                      },
+                      {
+                        "type": "quick_reply",
+                        "id": "antilink_off",
+                        "text": "Off"
+                      }
+                    ]
+                  }
+                ],
+                "else": [
+                  {
+                    "when": "{args|lower|trim}",
+                    "is": "on",
+                    "then": [
+                      {
+                        "remember": "antilink_{chat}",
+                        "value": "1"
+                      },
+                      {
+                        "remember": "antilink_mode_{chat}",
+                        "value": "kick"
+                      },
+                      {
+                        "reply": "✅ Antilink is now on (warn + remove on 3rd warning)."
+                      }
+                    ],
+                    "else": [
+                      {
+                        "when": "{args|lower|trim}",
+                        "is": "on kick",
+                        "then": [
+                          {
+                            "remember": "antilink_{chat}",
+                            "value": "1"
+                          },
+                          {
+                            "remember": "antilink_mode_{chat}",
+                            "value": "kick"
+                          },
+                          {
+                            "reply": "✅ Antilink is now on (warn + remove on 3rd warning)."
+                          }
+                        ],
+                        "else": [
+                          {
+                            "when": "{args|lower|trim}",
+                            "is": "kick",
+                            "then": [
+                              {
+                                "remember": "antilink_{chat}",
+                                "value": "1"
+                              },
+                              {
+                                "remember": "antilink_mode_{chat}",
+                                "value": "kick"
+                              },
+                              {
+                                "reply": "✅ Antilink is now on (warn + remove on 3rd warning)."
+                              }
+                            ],
+                            "else": [
+                              {
+                                "when": "{args|lower|trim}",
+                                "is": "on warn",
+                                "then": [
+                                  {
+                                    "remember": "antilink_{chat}",
+                                    "value": "1"
+                                  },
+                                  {
+                                    "remember": "antilink_mode_{chat}",
+                                    "value": "warn"
+                                  },
+                                  {
+                                    "reply": "✅ Antilink is now on (warn only, no removal)."
+                                  }
+                                ],
+                                "else": [
+                                  {
+                                    "when": "{args|lower|trim}",
+                                    "is": "warn",
+                                    "then": [
+                                      {
+                                        "remember": "antilink_{chat}",
+                                        "value": "1"
+                                      },
+                                      {
+                                        "remember": "antilink_mode_{chat}",
+                                        "value": "warn"
+                                      },
+                                      {
+                                        "reply": "✅ Antilink is now on (warn only, no removal)."
+                                      }
+                                    ],
+                                    "else": [
+                                      {
+                                        "when": "{args|lower|trim}",
+                                        "is": "off",
+                                        "then": [
+                                          {
+                                            "forget": "antilink_{chat}"
+                                          },
+                                          {
+                                            "forget": "antilink_mode_{chat}"
+                                          },
+                                          {
+                                            "reply": "✅ Antilink is now off."
+                                          }
+                                        ],
+                                        "else": [
+                                          {
+                                            "reply": "🚫 *.antilink*\nUse:\n• .antilink on - warn + remove on 3rd warning (default)\n• .antilink on warn - delete link + warn only (no removal)\n• .antilink on kick - warn + remove on 3rd warning\n• .antilink off - turn off",
+                                            "buttons": [
+                                              {
+                                                "type": "quick_reply",
+                                                "id": "antilink_on_kick",
+                                                "text": "On: Warn + Remove"
+                                              },
+                                              {
+                                                "type": "quick_reply",
+                                                "id": "antilink_on_warn",
+                                                "text": "On: Warn Only"
+                                              },
+                                              {
+                                                "type": "quick_reply",
+                                                "id": "antilink_off",
+                                                "text": "Off"
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ This command is only for the bot owner.",
+                "quote": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "buttonIds": [
+          "antilink_on_warn"
+        ],
+        "groupOnly": true,
+        "allowSelf": true,
+        "actions": [
+          {
+            "when": "{fromMe}",
+            "is": "true",
+            "then": [
+              {
+                "remember": "antilink_{chat}",
+                "value": "1"
+              },
+              {
+                "remember": "antilink_mode_{chat}",
+                "value": "warn"
+              },
+              {
+                "reply": "✅ Antilink is now on (warn only, no removal)."
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ This command is only for the bot owner.",
+                "quote": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "buttonIds": [
+          "antilink_on_kick"
+        ],
+        "groupOnly": true,
+        "allowSelf": true,
+        "actions": [
+          {
+            "when": "{fromMe}",
+            "is": "true",
+            "then": [
+              {
+                "remember": "antilink_{chat}",
+                "value": "1"
+              },
+              {
+                "remember": "antilink_mode_{chat}",
+                "value": "kick"
+              },
+              {
+                "reply": "✅ Antilink is now on (warn + remove on 3rd warning)."
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ This command is only for the bot owner.",
+                "quote": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "buttonIds": [
+          "antilink_off"
+        ],
+        "groupOnly": true,
+        "allowSelf": true,
+        "actions": [
+          {
+            "when": "{fromMe}",
+            "is": "true",
+            "then": [
+              {
+                "forget": "antilink_{chat}"
+              },
+              {
+                "forget": "antilink_mode_{chat}"
+              },
+              {
+                "reply": "✅ Antilink is now off."
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ This command is only for the bot owner.",
+                "quote": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "regex": "chat\\.whatsapp\\.com\\/[A-Za-z0-9]+|https?:\\/\\/\\S+",
+        "groupOnly": true,
+        "scope": "others",
+        "actions": [
+          {
+            "recall": "antilink_{chat}",
+            "default": "0",
+            "saveAs": "al"
+          },
+          {
+            "when": "{al}",
+            "is": "1",
+            "then": [
+              {
+                "when": "{isAdmin}",
+                "is": "false",
+                "then": [
+                  {
+                    "recall": "antilink_mode_{chat}",
+                    "default": "kick",
+                    "saveAs": "alMode"
+                  },
+                  {
+                    "when": "{isBotAdmin}",
+                    "is": "true",
+                    "then": [
+                      {
+                        "method": "revokeMessage",
+                        "args": {
+                          "chatJid": "{chat}",
+                          "targetMessageId": "{messageId}"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "when": "{alMode}",
+                    "is": "warn",
+                    "then": [
+                      {
+                        "reply": "@{senderNumber} ⚠️ Links are not allowed in this group.",
+                        "mentions": [
+                          "{senderJid}"
+                        ],
+                        "quote": true
+                      }
+                    ],
+                    "else": [
+                      {
+                        "recall": "alw_{chat}_{senderJid}",
+                        "default": "0",
+                        "saveAs": "warnCount"
+                      },
+                      {
+                        "when": "{warnCount}",
+                        "is": "0",
+                        "then": [
+                          {
+                            "remember": "alw_{chat}_{senderJid}",
+                            "value": "1"
+                          },
+                          {
+                            "reply": "@{senderNumber} ⚠️ Warning 1/3: Links are not allowed in this group.",
+                            "mentions": [
+                              "{senderJid}"
+                            ],
+                            "quote": true
+                          }
+                        ],
+                        "else": [
+                          {
+                            "when": "{warnCount}",
+                            "is": "1",
+                            "then": [
+                              {
+                                "remember": "alw_{chat}_{senderJid}",
+                                "value": "2"
+                              },
+                              {
+                                "reply": "@{senderNumber} ⚠️ Warning 2/3: Links are not allowed. If you send a link again, you will be removed.",
+                                "mentions": [
+                                  "{senderJid}"
+                                ],
+                                "quote": true
+                              }
+                            ],
+                            "else": [
+                              {
+                                "remember": "alw_{chat}_{senderJid}",
+                                "value": "3"
+                              },
+                              {
+                                "when": "{isBotAdmin}",
+                                "is": "true",
+                                "then": [
+                                  {
+                                    "method": "groupParticipantsUpdate",
+                                    "args": {
+                                      "groupJid": "{chat}",
+                                      "participants": [
+                                        "{senderJid}"
+                                      ],
+                                      "action": "remove"
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "reply": "@{senderNumber} ⚠️ Warning 3/3: You have been removed for sending links repeatedly.",
+                                "mentions": [
+                                  "{senderJid}"
+                                ],
+                                "quote": true
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "fromMe": false,
+        "allowSelf": false
+      }
+    ]
+  }
+}

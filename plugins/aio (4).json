@@ -1,0 +1,45 @@
+{
+  "id": "aio_downloader",
+  "name": "AIO Downloader",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "type": "JSON",
+  "enabled": true,
+  "rules": {
+    "onIncoming": [
+      {
+        "command": ".aio",
+        "aliases": [
+          ".dl",
+          ".download"
+        ],
+        "cooldown": 10,
+        "actions": [
+          {
+            "react": "🕕"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://api-faa.my.id/faa/aio?url={arg|url}",
+              "method": "GET",
+              "responseType": "json",
+              "timeoutMs": 60000,
+              "failOnHttpError": true
+            },
+            "saveAs": "res",
+            "onError": "❌ Gagal dari API aio: {error}\n\n🪁 *AIO DOWNLOADER*\n> Kirim link pakai perintah .aio <link>\n> Contoh: .aio https://vt.tiktok.com/xxxx"
+          },
+          {
+            "text": "✅ *LINK UNDUH*\n\n🎬 *{res.json.result.downloads.0.label}*\n{res.json.result.downloads.0.url}\n\n🎵 *{res.json.result.downloads.1.label}*\n{res.json.result.downloads.1.url}",
+            "quote": true,
+            "onError": "❌ Gagal menampilkan link: {error}"
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}

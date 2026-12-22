@@ -1,0 +1,37 @@
+{
+  "id": "iqc",
+  "name": "Fake Quote iOS",
+  "description": "Membuat Fake Quote iOS style secara instan.",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "type": "JSON",
+  "enabled": true,
+  "rules": {
+    "onIncoming": [
+      {
+        "command": ".iqc",
+        "aliases": [
+          ".qc2"
+        ],
+        "requireArgs": true,
+        "cooldown": 5,
+        "usage": "💬 *FITUR FAKE QUOTE iOS*\n\nFitur ini digunakan untuk membuat gambar quote elegan bergaya iOS dengan sangat cepat.\n\n*Cara Penggunaan:*\n- Ketik *.iqc <teks kamu>*\n\n_Pesan tersebut akan secara otomatis diubah menjadi quote keren!_",
+        "actions": [
+          {
+            "react": "🕕"
+          },
+          {
+            "image": {
+              "url": "https:\/\/my.izuka-api.xyz\/api\/canvas\/iqc?text={args|url}"
+            },
+            "quote": true,
+            "onError": "❌ Maaf, terjadi kesalahan saat mencoba membuat gambar quote. Silakan coba lagi beberapa saat."
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}

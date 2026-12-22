@@ -1,0 +1,116 @@
+{
+  "id": "ig_downloader",
+  "name": "Instagram Downloader",
+  "description": "Plugin downloader Instagram (Reels, Post, Carousel Foto/Video) — by ebicidie",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "onIncoming": [
+      {
+        "command": ".ig",
+        "aliases": [
+          ".igdl",
+          ".instagram",
+          ".igreels",
+          ".igfoto"
+        ],
+        "requireArgs": true,
+        "usage": "📸 *INSTAGRAM DOWNLOADER*\n\nKetik: *.ig <link reel / post / foto ig>*\nContoh: `.ig https://www.instagram.com/reel/xxxx`",
+        "cooldown": 10,
+        "cooldownReply": "Tunggu {cooldownRemaining} detik lagi.",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://igexport.com/api/ig-reels/?url={args|url}",
+              "method": "GET",
+              "headers": {
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "Accept": "application/json",
+                "Referer": "https://igexport.com/id/video-download/"
+              },
+              "responseType": "json",
+              "timeoutMs": 25000,
+              "failOnHttpError": false
+            },
+            "saveAs": "igRes"
+          },
+          {
+            "when": "{igRes.json.media.videoUrl}",
+            "notEmpty": true,
+            "then": [
+              {
+                "video": {
+                  "url": "{igRes.json.media.videoUrl}"
+                },
+                "caption": "◈ *INSTAGRAM DOWNLOADER*\n\n© ebicidie",
+                "quote": true,
+                "onError": "❌ Gagal mengirim video Instagram."
+              },
+              {
+                "react": "✨"
+              }
+            ],
+            "else": [
+              {
+                "method": "httpRequest",
+                "args": {
+                  "url": "https://api.azbry.com/api/download/instagramv2?url={args|url}",
+                  "method": "GET",
+                  "headers": {
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                  },
+                  "responseType": "json",
+                  "timeoutMs": 30000,
+                  "failOnHttpError": true
+                },
+                "saveAs": "igAz",
+                "onError": "❌ Media Instagram tidak ditemukan atau akun bersifat privat."
+              },
+              {
+                "media": {
+                  "url": "{igAz.json.links[0].url}"
+                },
+                "caption": "✦ *Instagram Downloaded* [1]\n👤 @{igAz.json.author}\n\n© ebicidie",
+                "quote": true,
+                "onError": "❌ Gagal mengunduh media Instagram (akun privat atau link salah)."
+              },
+              {
+                "media": {
+                  "url": "{igAz.json.links[1].url}"
+                },
+                "caption": "✦ *Instagram Downloaded* [2]",
+                "onError": ""
+              },
+              {
+                "media": {
+                  "url": "{igAz.json.links[2].url}"
+                },
+                "caption": "✦ *Instagram Downloaded* [3]",
+                "onError": ""
+              },
+              {
+                "media": {
+                  "url": "{igAz.json.links[3].url}"
+                },
+                "caption": "✦ *Instagram Downloaded* [4]",
+                "onError": ""
+              },
+              {
+                "react": "✨"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

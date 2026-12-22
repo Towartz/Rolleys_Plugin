@@ -1,0 +1,814 @@
+{
+  "id": "dzxly_sticker",
+  "name": "Dzxly Sticker",
+  "description": "Bot stiker saja: buat stiker, stiker beraudio, tambah audio ke stiker, stiker jadi gambar, dan ambil stiker dengan nama sendiri.",
+  "version": "1.0.0",
+  "author": "You",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "autoResponder": {
+      "commands": {
+        ".menu": [
+          {
+            "reply": "╭─ ✦ *🖼️ Dzxly Sticker*\n│ _Bot khusus stiker_\n│\n│ ✦ *.s* › Gambar / video jadi stiker\n│ ✦ *.stikeraudio* › Video jadi stiker beraudio\n│ ✦ *.tambahaudio* › Tambah suara ke stiker\n│ ✦ *.toimg* › Stiker jadi gambar\n│ ✦ *.take <nama>* › Ambil stiker dengan nama kamu\n│ ✦ *.takeaudio <nama>* › Ambil stiker audio\n│ ✦ *.batal* › Batalkan proses tambah audio\n│\n│ _⋆ Kirim gambar/video dengan caption .s,_\n│ _atau balas medianya dengan perintah._\n╰─── ✧ _Dzxly Sticker_ ✧",
+            "quote": true
+          }
+        ],
+        ".help": [
+          {
+            "reply": "╭─ ✦ *🖼️ Dzxly Sticker*\n│ _Bot khusus stiker_\n│\n│ ✦ *.s* › Gambar / video jadi stiker\n│ ✦ *.stikeraudio* › Video jadi stiker beraudio\n│ ✦ *.tambahaudio* › Tambah suara ke stiker\n│ ✦ *.toimg* › Stiker jadi gambar\n│ ✦ *.take <nama>* › Ambil stiker dengan nama kamu\n│ ✦ *.takeaudio <nama>* › Ambil stiker audio\n│ ✦ *.batal* › Batalkan proses tambah audio\n│\n│ _⋆ Kirim gambar/video dengan caption .s,_\n│ _atau balas medianya dengan perintah._\n╰─── ✧ _Dzxly Sticker_ ✧",
+            "quote": true
+          }
+        ],
+        ".start": [
+          {
+            "reply": "╭─ ✦ *🖼️ Dzxly Sticker*\n│ _Bot khusus stiker_\n│\n│ ✦ *.s* › Gambar / video jadi stiker\n│ ✦ *.stikeraudio* › Video jadi stiker beraudio\n│ ✦ *.tambahaudio* › Tambah suara ke stiker\n│ ✦ *.toimg* › Stiker jadi gambar\n│ ✦ *.take <nama>* › Ambil stiker dengan nama kamu\n│ ✦ *.takeaudio <nama>* › Ambil stiker audio\n│ ✦ *.batal* › Batalkan proses tambah audio\n│\n│ _⋆ Kirim gambar/video dengan caption .s,_\n│ _atau balas medianya dengan perintah._\n╰─── ✧ _Dzxly Sticker_ ✧",
+            "quote": true
+          }
+        ]
+      }
+    },
+    "onIncoming": [
+      {
+        "command": ".batal",
+        "step": "sa_wait_audio",
+        "actions": [
+          {
+            "forget": "sa_stk_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "sa_anim_{chat}_{senderNumber}"
+          },
+          {
+            "recall": "lastbot_{chat}",
+            "default": "",
+            "saveAs": "lastB"
+          },
+          {
+            "reply": "╭─ ✦ 🚫 Dibatalkan.\n╰─── ✧ _Dzxly Sticker_ ✧",
+            "clearStep": true,
+            "saveAs": "newB"
+          },
+          {
+            "remember": "lastbot_{chat}",
+            "value": "{newB.id}",
+            "ttlSec": 900
+          },
+          {
+            "when": "{lastB}",
+            "matches": "^[A-Za-z0-9_-]{6,}$",
+            "then": [
+              {
+                "method": "revokeMessage",
+                "args": {
+                  "chatJid": "{chat}",
+                  "targetMessageId": "{lastB}"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "step": "sa_wait_audio",
+        "messageTypes": [
+          "audio",
+          "voice"
+        ],
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "recall": "sa_stk_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "stkPath"
+          },
+          {
+            "recall": "sa_anim_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "animFlag"
+          },
+          {
+            "when": "{stkPath}",
+            "empty": true,
+            "then": [
+              {
+                "recall": "lastbot_{chat}",
+                "default": "",
+                "saveAs": "lastB"
+              },
+              {
+                "reply": "╭─ ✦ ⌛ Stikernya sudah kedaluwarsa. Ulangi dengan membalas stiker + *.tambahaudio*.\n╰─── ✧ _Dzxly Sticker_ ✧",
+                "clearStep": true,
+                "saveAs": "newB"
+              },
+              {
+                "remember": "lastbot_{chat}",
+                "value": "{newB.id}",
+                "ttlSec": 900
+              },
+              {
+                "when": "{lastB}",
+                "matches": "^[A-Za-z0-9_-]{6,}$",
+                "then": [
+                  {
+                    "method": "revokeMessage",
+                    "args": {
+                      "chatJid": "{chat}",
+                      "targetMessageId": "{lastB}"
+                    }
+                  }
+                ]
+              }
+            ],
+            "else": [
+              {
+                "download": true,
+                "saveAs": "aud",
+                "onError": "╭─ ✦ ❌ Tidak bisa mengambil audio itu.\n╰─── ✧ _Dzxly Sticker_ ✧"
+              },
+              {
+                "method": "messageBuilderToolkit",
+                "args": {
+                  "operation": "resolveMedia",
+                  "argsJson": {
+                    "media": {
+                      "filePath": "{stkPath}"
+                    },
+                    "result": "base64"
+                  }
+                },
+                "saveAs": "sBuf",
+                "onError": "╭─ ✦ ❌ Gagal membaca file media: {error}\n╰─── ✧ _Dzxly Sticker_ ✧"
+              },
+              {
+                "method": "storageWrite",
+                "args": {
+                  "path": "tmp_s_{senderNumber}.json",
+                  "content": "{sBuf}",
+                  "encoding": "utf8",
+                  "overwrite": true
+                },
+                "onError": "╭─ ✦ ❌ Gagal menyimpan sementara: {error}\n╰─── ✧ _Dzxly Sticker_ ✧"
+              },
+              {
+                "method": "storageRead",
+                "args": {
+                  "path": "tmp_s_{senderNumber}.json",
+                  "encoding": "json"
+                },
+                "saveAs": "sRead",
+                "onError": "╭─ ✦ ❌ Gagal membaca data sementara: {error}\n╰─── ✧ _Dzxly Sticker_ ✧"
+              },
+              {
+                "method": "messageBuilderToolkit",
+                "args": {
+                  "operation": "resolveMedia",
+                  "argsJson": {
+                    "media": {
+                      "filePath": "{aud.path}"
+                    },
+                    "result": "base64"
+                  }
+                },
+                "saveAs": "aBuf",
+                "onError": "╭─ ✦ ❌ Gagal membaca file media: {error}\n╰─── ✧ _Dzxly Sticker_ ✧"
+              },
+              {
+                "method": "storageWrite",
+                "args": {
+                  "path": "tmp_a_{senderNumber}.json",
+                  "content": "{aBuf}",
+                  "encoding": "utf8",
+                  "overwrite": true
+                },
+                "onError": "╭─ ✦ ❌ Gagal menyimpan sementara: {error}\n╰─── ✧ _Dzxly Sticker_ ✧"
+              },
+              {
+                "method": "storageRead",
+                "args": {
+                  "path": "tmp_a_{senderNumber}.json",
+                  "encoding": "json"
+                },
+                "saveAs": "aRead",
+                "onError": "╭─ ✦ ❌ Gagal membaca data sementara: {error}\n╰─── ✧ _Dzxly Sticker_ ✧"
+              },
+              {
+                "when": "{animFlag}",
+                "is": "anim",
+                "then": [
+                  {
+                    "method": "sendStickerWithAudio",
+                    "args": {
+                      "toJid": "{chat}",
+                      "stickerBytes": {
+                        "$ref": "sRead.content"
+                      },
+                      "isAnimated": true,
+                      "audioBytes": {
+                        "$ref": "aRead.content"
+                      }
+                    },
+                    "onError": "╭─ ✦ ❌ Gagal membuat stiker beraudio: {error}\n╰─── ✧ _Dzxly Sticker_ ✧"
+                  }
+                ],
+                "else": [
+                  {
+                    "method": "sendStickerWithAudio",
+                    "args": {
+                      "toJid": "{chat}",
+                      "stickerBytes": {
+                        "$ref": "sRead.content"
+                      },
+                      "isAnimated": false,
+                      "audioBytes": {
+                        "$ref": "aRead.content"
+                      }
+                    },
+                    "onError": "╭─ ✦ ❌ Gagal membuat stiker beraudio: {error}\n╰─── ✧ _Dzxly Sticker_ ✧"
+                  }
+                ]
+              },
+              {
+                "method": "storageDelete",
+                "args": {
+                  "path": "tmp_s_{senderNumber}.json"
+                }
+              },
+              {
+                "method": "storageDelete",
+                "args": {
+                  "path": "tmp_a_{senderNumber}.json"
+                }
+              },
+              {
+                "react": "✅"
+              },
+              {
+                "forget": "sa_stk_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "sa_anim_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".stikeraudio",
+        "aliases": [
+          ".sa",
+          ".audiosticker",
+          ".stickeraudio"
+        ],
+        "messageTypes": [
+          "video"
+        ],
+        "cooldown": 8,
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "sticker": true,
+            "packName": "Dzxly AI",
+            "author": "© Dzxly AI",
+            "quote": true,
+            "onError": "╭─ ✦ ❌ Gagal membuat stiker dari video itu.\n╰─── ✧ _Dzxly Sticker_ ✧",
+            "withAudio": true
+          },
+          {
+            "recall": "lastbot_{chat}",
+            "default": "",
+            "saveAs": "lastB"
+          },
+          {
+            "when": "{lastB}",
+            "matches": "^[A-Za-z0-9_-]{6,}$",
+            "then": [
+              {
+                "method": "editMessage",
+                "args": {
+                  "chatJid": "{chat}",
+                  "targetMessageId": "{lastB}",
+                  "newText": "╭─ ✦ ✅ Stiker beraudio dibuat!\n│ Suara diambil dari videonya.\n│ Mau ganti suara? *balas stiker* dengan *.tambahaudio anim*, lalu kirim voice note.\n╰─── ✧ _Dzxly Sticker_ ✧"
+                },
+                "onError": "╭─ ✦ ✅ Stiker beraudio dibuat!\n│ Suara diambil dari videonya.\n│ Mau ganti suara? *balas stiker* dengan *.tambahaudio anim*, lalu kirim voice note.\n╰─── ✧ _Dzxly Sticker_ ✧"
+              }
+            ],
+            "else": [
+              {
+                "recall": "lastmenu_{chat}",
+                "default": "",
+                "saveAs": "lastM"
+              },
+              {
+                "reply": "╭─ ✦ ✅ Stiker beraudio dibuat!\n│ Suara diambil dari videonya.\n│ Mau ganti suara? *balas stiker* dengan *.tambahaudio anim*, lalu kirim voice note.\n╰─── ✧ _Dzxly Sticker_ ✧",
+                "quote": true,
+                "saveAs": "newB"
+              },
+              {
+                "remember": "lastbot_{chat}",
+                "value": "{newB.id}",
+                "ttlSec": 900
+              },
+              {
+                "when": "{lastM}",
+                "matches": "^[A-Za-z0-9_-]{6,}$",
+                "then": [
+                  {
+                    "method": "revokeMessage",
+                    "args": {
+                      "chatJid": "{chat}",
+                      "targetMessageId": "{lastM}"
+                    }
+                  },
+                  {
+                    "forget": "lastmenu_{chat}"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".stikeraudio",
+        "aliases": [
+          ".sa",
+          ".audiosticker",
+          ".stickeraudio"
+        ],
+        "quotedHasMedia": true,
+        "cooldown": 8,
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "sticker": true,
+            "packName": "Dzxly AI",
+            "author": "© Dzxly AI",
+            "quote": true,
+            "onError": "╭─ ✦ ❌ Gagal membuat stiker dari video itu.\n╰─── ✧ _Dzxly Sticker_ ✧",
+            "withAudio": true
+          },
+          {
+            "recall": "lastbot_{chat}",
+            "default": "",
+            "saveAs": "lastB"
+          },
+          {
+            "when": "{lastB}",
+            "matches": "^[A-Za-z0-9_-]{6,}$",
+            "then": [
+              {
+                "method": "editMessage",
+                "args": {
+                  "chatJid": "{chat}",
+                  "targetMessageId": "{lastB}",
+                  "newText": "╭─ ✦ ✅ Stiker beraudio dibuat!\n│ Suara diambil dari videonya.\n│ Mau ganti suara? *balas stiker* dengan *.tambahaudio anim*, lalu kirim voice note.\n╰─── ✧ _Dzxly Sticker_ ✧"
+                },
+                "onError": "╭─ ✦ ✅ Stiker beraudio dibuat!\n│ Suara diambil dari videonya.\n│ Mau ganti suara? *balas stiker* dengan *.tambahaudio anim*, lalu kirim voice note.\n╰─── ✧ _Dzxly Sticker_ ✧"
+              }
+            ],
+            "else": [
+              {
+                "recall": "lastmenu_{chat}",
+                "default": "",
+                "saveAs": "lastM"
+              },
+              {
+                "reply": "╭─ ✦ ✅ Stiker beraudio dibuat!\n│ Suara diambil dari videonya.\n│ Mau ganti suara? *balas stiker* dengan *.tambahaudio anim*, lalu kirim voice note.\n╰─── ✧ _Dzxly Sticker_ ✧",
+                "quote": true,
+                "saveAs": "newB"
+              },
+              {
+                "remember": "lastbot_{chat}",
+                "value": "{newB.id}",
+                "ttlSec": 900
+              },
+              {
+                "when": "{lastM}",
+                "matches": "^[A-Za-z0-9_-]{6,}$",
+                "then": [
+                  {
+                    "method": "revokeMessage",
+                    "args": {
+                      "chatJid": "{chat}",
+                      "targetMessageId": "{lastM}"
+                    }
+                  },
+                  {
+                    "forget": "lastmenu_{chat}"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".stikeraudio",
+        "aliases": [
+          ".sa",
+          ".audiosticker",
+          ".stickeraudio"
+        ],
+        "actions": [
+          {
+            "recall": "lastbot_{chat}",
+            "default": "",
+            "saveAs": "lastB"
+          },
+          {
+            "when": "{lastB}",
+            "matches": "^[A-Za-z0-9_-]{6,}$",
+            "then": [
+              {
+                "method": "editMessage",
+                "args": {
+                  "chatJid": "{chat}",
+                  "targetMessageId": "{lastB}",
+                  "newText": "╭─ ✦ 🔊 *.stikeraudio*\n│ Kirim video dengan caption .stikeraudio\n│ Atau balas video dengan .stikeraudio\n╰─── ✧ _Dzxly Sticker_ ✧"
+                },
+                "onError": "╭─ ✦ 🔊 *.stikeraudio*\n│ Kirim video dengan caption .stikeraudio\n│ Atau balas video dengan .stikeraudio\n╰─── ✧ _Dzxly Sticker_ ✧"
+              }
+            ],
+            "else": [
+              {
+                "recall": "lastmenu_{chat}",
+                "default": "",
+                "saveAs": "lastM"
+              },
+              {
+                "reply": "╭─ ✦ 🔊 *.stikeraudio*\n│ Kirim video dengan caption .stikeraudio\n│ Atau balas video dengan .stikeraudio\n╰─── ✧ _Dzxly Sticker_ ✧",
+                "saveAs": "newB"
+              },
+              {
+                "remember": "lastbot_{chat}",
+                "value": "{newB.id}",
+                "ttlSec": 900
+              },
+              {
+                "when": "{lastM}",
+                "matches": "^[A-Za-z0-9_-]{6,}$",
+                "then": [
+                  {
+                    "method": "revokeMessage",
+                    "args": {
+                      "chatJid": "{chat}",
+                      "targetMessageId": "{lastM}"
+                    }
+                  },
+                  {
+                    "forget": "lastmenu_{chat}"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tambahaudio",
+        "aliases": [
+          ".addaudio"
+        ],
+        "requireQuoted": true,
+        "cooldown": 5,
+        "usage": "╭─ ✦ 🎧 Balas sebuah *stiker* dengan *.tambahaudio*.\n│ Stiker bergerak? Tulis *.tambahaudio anim*.\n╰─── ✧ _Dzxly Sticker_ ✧",
+        "actions": [
+          {
+            "download": "quoted",
+            "saveAs": "stk",
+            "onError": "╭─ ✦ ❌ Tidak bisa mengambil stiker itu. Pastikan kamu membalas sebuah stiker.\n╰─── ✧ _Dzxly Sticker_ ✧"
+          },
+          {
+            "remember": "sa_stk_{chat}_{senderNumber}",
+            "value": "{stk.path}",
+            "ttlSec": 600
+          },
+          {
+            "remember": "sa_anim_{chat}_{senderNumber}",
+            "value": "{args}",
+            "ttlSec": 600
+          },
+          {
+            "recall": "lastbot_{chat}",
+            "default": "",
+            "saveAs": "lastB"
+          },
+          {
+            "reply": "╭─ ✦ ✅ Stiker diterima!\n│ Sekarang kirim *audio / voice note* (klip pendek) dalam 10 menit.\n│ Ketik *.batal* untuk membatalkan.\n╰─── ✧ _Dzxly Sticker_ ✧",
+            "quote": true,
+            "nextStep": "sa_wait_audio",
+            "stepTtlSec": 600,
+            "saveAs": "newB"
+          },
+          {
+            "remember": "lastbot_{chat}",
+            "value": "{newB.id}",
+            "ttlSec": 900
+          },
+          {
+            "when": "{lastB}",
+            "matches": "^[A-Za-z0-9_-]{6,}$",
+            "then": [
+              {
+                "method": "revokeMessage",
+                "args": {
+                  "chatJid": "{chat}",
+                  "targetMessageId": "{lastB}"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".s",
+        "aliases": [
+          ".sticker",
+          ".stiker"
+        ],
+        "messageTypes": [
+          "image",
+          "video"
+        ],
+        "cooldown": 3,
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "sticker": true,
+            "packName": "Dzxly AI",
+            "author": "© Dzxly AI",
+            "onError": "╭─ ✦ ❌ Gagal membuat sticker.\n╰─── ✧ _Dzxly Sticker_ ✧"
+          }
+        ]
+      },
+      {
+        "command": ".s",
+        "aliases": [
+          ".sticker",
+          ".stiker"
+        ],
+        "quotedHasMedia": true,
+        "cooldown": 3,
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "sticker": true,
+            "packName": "Dzxly AI",
+            "author": "© Dzxly AI",
+            "onError": "╭─ ✦ ❌ Gagal membuat sticker.\n╰─── ✧ _Dzxly Sticker_ ✧"
+          }
+        ]
+      },
+      {
+        "command": ".s",
+        "aliases": [
+          ".sticker",
+          ".stiker"
+        ],
+        "actions": [
+          {
+            "recall": "lastbot_{chat}",
+            "default": "",
+            "saveAs": "lastB"
+          },
+          {
+            "when": "{lastB}",
+            "matches": "^[A-Za-z0-9_-]{6,}$",
+            "then": [
+              {
+                "method": "editMessage",
+                "args": {
+                  "chatJid": "{chat}",
+                  "targetMessageId": "{lastB}",
+                  "newText": "╭─ ✦ 🖼️ *.s*\n│ Kirim gambar atau video dengan caption .s\n│ Atau balas gambar atau video dengan .s\n╰─── ✧ _Dzxly Sticker_ ✧"
+                },
+                "onError": "╭─ ✦ 🖼️ *.s*\n│ Kirim gambar atau video dengan caption .s\n│ Atau balas gambar atau video dengan .s\n╰─── ✧ _Dzxly Sticker_ ✧"
+              }
+            ],
+            "else": [
+              {
+                "recall": "lastmenu_{chat}",
+                "default": "",
+                "saveAs": "lastM"
+              },
+              {
+                "reply": "╭─ ✦ 🖼️ *.s*\n│ Kirim gambar atau video dengan caption .s\n│ Atau balas gambar atau video dengan .s\n╰─── ✧ _Dzxly Sticker_ ✧",
+                "saveAs": "newB"
+              },
+              {
+                "remember": "lastbot_{chat}",
+                "value": "{newB.id}",
+                "ttlSec": 900
+              },
+              {
+                "when": "{lastM}",
+                "matches": "^[A-Za-z0-9_-]{6,}$",
+                "then": [
+                  {
+                    "method": "revokeMessage",
+                    "args": {
+                      "chatJid": "{chat}",
+                      "targetMessageId": "{lastM}"
+                    }
+                  },
+                  {
+                    "forget": "lastmenu_{chat}"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".take",
+        "aliases": [
+          ".wm",
+          ".colong",
+          ".curi"
+        ],
+        "quotedHasMedia": true,
+        "cooldown": 5,
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "method": "dbQuery",
+            "args": {
+              "sql": "SELECT CASE WHEN instr(?,'|')>0 THEN trim(substr(?,1,instr(?,'|')-1)) ELSE trim(?) END AS pack, CASE WHEN instr(?,'|')>0 THEN trim(substr(?,instr(?,'|')+1)) ELSE trim(?) END AS author",
+              "params": [
+                "{args}",
+                "{args}",
+                "{args}",
+                "{args}",
+                "{args}",
+                "{args}",
+                "{args}",
+                "{args}"
+              ]
+            },
+            "saveAs": "wm",
+            "onError": "╭─ ✦ ❌ Database error: {error}\n╰─── ✧ _Dzxly Sticker_ ✧"
+          },
+          {
+            "sticker": true,
+            "packName": "{wm.first.pack}",
+            "author": "{wm.first.author}",
+            "onError": "╭─ ✦ ❌ Gagal mengambil stiker itu. Pastikan kamu membalas sebuah stiker.\n╰─── ✧ _Dzxly Sticker_ ✧",
+            "quote": true
+          }
+        ],
+        "requireArgs": true,
+        "usage": "╭─ ✦ 🏷️ *.take <nama>*\n│ Balas stiker dengan:\n│ ✦ *.take Dzxly* › pack & author = Dzxly\n│ ✦ *.take Pack|Author* › atur sendiri\n│\n│ Bot kirim ulang stikernya dengan nama itu.\n╰─── ✧ _Dzxly Sticker_ ✧"
+      },
+      {
+        "command": ".takeaudio",
+        "aliases": [
+          ".takea",
+          ".stikertake"
+        ],
+        "quotedHasMedia": true,
+        "cooldown": 5,
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "method": "dbQuery",
+            "args": {
+              "sql": "SELECT CASE WHEN instr(?,'|')>0 THEN trim(substr(?,1,instr(?,'|')-1)) ELSE trim(?) END AS pack, CASE WHEN instr(?,'|')>0 THEN trim(substr(?,instr(?,'|')+1)) ELSE trim(?) END AS author",
+              "params": [
+                "{args}",
+                "{args}",
+                "{args}",
+                "{args}",
+                "{args}",
+                "{args}",
+                "{args}",
+                "{args}"
+              ]
+            },
+            "saveAs": "wm",
+            "onError": "╭─ ✦ ❌ Database error: {error}\n╰─── ✧ _Dzxly Sticker_ ✧"
+          },
+          {
+            "sticker": true,
+            "packName": "{wm.first.pack}",
+            "author": "{wm.first.author}",
+            "onError": "╭─ ✦ ❌ Gagal mengambil stiker audio itu. Pastikan kamu membalas sebuah stiker.\n╰─── ✧ _Dzxly Sticker_ ✧",
+            "quote": true,
+            "withAudio": true
+          }
+        ],
+        "requireArgs": true,
+        "usage": "╭─ ✦ 🔊 *.takeaudio <nama>*\n│ Balas stiker audio dengan:\n│ ✦ *.takeaudio Dzxly*\n│ ✦ *.takeaudio Pack|Author*\n│\n│ Stiker dikirim ulang dengan nama itu,\n│ dan suaranya dicoba ikut terbawa.\n╰─── ✧ _Dzxly Sticker_ ✧"
+      },
+      {
+        "command": ".take",
+        "aliases": [
+          ".wm",
+          ".colong",
+          ".curi"
+        ],
+        "actions": [
+          {
+            "reply": "╭─ ✦ 🏷️ *.take <nama>*\n│ Balas stiker dengan:\n│ ✦ *.take Dzxly* › pack & author = Dzxly\n│ ✦ *.take Pack|Author* › atur sendiri\n│\n│ Bot kirim ulang stikernya dengan nama itu.\n╰─── ✧ _Dzxly Sticker_ ✧",
+            "quote": true
+          }
+        ]
+      },
+      {
+        "command": ".toimg",
+        "quotedMediaTypes": [
+          "sticker"
+        ],
+        "cooldown": 3,
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "toImage": true,
+            "onError": "╭─ ✦ ❌ Gagal mengubah sticker.\n╰─── ✧ _Dzxly Sticker_ ✧"
+          }
+        ]
+      },
+      {
+        "command": ".toimg",
+        "actions": [
+          {
+            "recall": "lastbot_{chat}",
+            "default": "",
+            "saveAs": "lastB"
+          },
+          {
+            "when": "{lastB}",
+            "matches": "^[A-Za-z0-9_-]{6,}$",
+            "then": [
+              {
+                "method": "editMessage",
+                "args": {
+                  "chatJid": "{chat}",
+                  "targetMessageId": "{lastB}",
+                  "newText": "╭─ ✦ 🖼️ *.toimg*\n│ Balas sticker dengan .toimg\n╰─── ✧ _Dzxly Sticker_ ✧"
+                },
+                "onError": "╭─ ✦ 🖼️ *.toimg*\n│ Balas sticker dengan .toimg\n╰─── ✧ _Dzxly Sticker_ ✧"
+              }
+            ],
+            "else": [
+              {
+                "recall": "lastmenu_{chat}",
+                "default": "",
+                "saveAs": "lastM"
+              },
+              {
+                "reply": "╭─ ✦ 🖼️ *.toimg*\n│ Balas sticker dengan .toimg\n╰─── ✧ _Dzxly Sticker_ ✧",
+                "saveAs": "newB"
+              },
+              {
+                "remember": "lastbot_{chat}",
+                "value": "{newB.id}",
+                "ttlSec": 900
+              },
+              {
+                "when": "{lastM}",
+                "matches": "^[A-Za-z0-9_-]{6,}$",
+                "then": [
+                  {
+                    "method": "revokeMessage",
+                    "args": {
+                      "chatJid": "{chat}",
+                      "targetMessageId": "{lastM}"
+                    }
+                  },
+                  {
+                    "forget": "lastmenu_{chat}"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

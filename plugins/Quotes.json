@@ -1,0 +1,50 @@
+{
+  "id": "QUOTES",
+  "name": "quotes",
+  "description": "Random Quotes",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "onIncoming": [
+      {
+        "command": ".quotes",
+        "aliases": [
+          ".motivasi",
+          ".katabijak"
+        ],
+        "cooldown": 5,
+        "cooldownReply": "Wait {cooldownRemaining} seconds left.",
+        "actions": [
+          {
+            "react": "💬"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://zenquotes.io/api/random",
+              "method": "GET",
+              "responseType": "json",
+              "timeoutMs": 30000,
+              "failOnHttpError": true
+            },
+            "saveAs": "qRes",
+            "onError": "❌ Failed to fetch quotes: {error}"
+          },
+          {
+            "reply": "💬 *Quote of the Day:*\n\n\"_{qRes.json[0].q}_\"\n\n— *{qRes.json[0].a}*",
+            "quote": true,
+            "onError": "❌ Failed to read quotes."
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "GEMPA",
+  "name": "gempa Indonesia",
+  "description": "Standalone .gempa feature plugin by ebicidie",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "onIncoming": [
+      {
+        "command": ".gempa",
+        "aliases": [
+          ".infogempa",
+          ".bmkg"
+        ],
+        "cooldown": 10,
+        "cooldownReply": "Please wait {cooldownRemaining} seconds.",
+        "actions": [
+          {
+            "react": "🌋"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://data.bmkg.go.id/DataMKG/TEWS/autogempa.json",
+              "method": "GET",
+              "responseType": "json",
+              "timeoutMs": 30000,
+              "failOnHttpError": true
+            },
+            "saveAs": "gempaRes",
+            "onError": "❌ Failed to fetch BMKG earthquake data: {error}"
+          },
+          {
+            "image": {
+              "url": "https://data.bmkg.go.id/DataMKG/TEWS/{gempaRes.json.Infogempa.gempa.Shakemap}"
+            },
+            "caption": "🌋 *LATEST EARTHQUAKE INFO (BMKG INDONESIA)*\n\n• *Time:* {gempaRes.json.Infogempa.gempa.Tanggal}, {gempaRes.json.Infogempa.gempa.Jam}\n• *Magnitude:* {gempaRes.json.Infogempa.gempa.Magnitude} SR\n• *Depth:* {gempaRes.json.Infogempa.gempa.Kedalaman}\n• *Location:* {gempaRes.json.Infogempa.gempa.Wilayah}\n• *Coordinates:* {gempaRes.json.Infogempa.gempa.Lintang} - {gempaRes.json.Infogempa.gempa.Bujur}\n• *Potential:* {gempaRes.json.Infogempa.gempa.Potensi}\n• *Felt:* {gempaRes.json.Infogempa.gempa.Dirasakan}",
+            "quote": true,
+            "onError": "❌ Failed to load BMKG shakemap image."
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}

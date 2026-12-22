@@ -1,0 +1,52 @@
+{
+  "id": "brathd",
+  "name": "Brat HD",
+  "description": "Generate stiker brat HD",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "type": "JSON",
+  "enabled": true,
+  "setup": {
+    "fields": [
+      {
+        "path": "\/rules\/onIncoming\/0\/actions\/1\/packName",
+        "label": "Sticker Pack Name",
+        "type": "text",
+        "required": false
+      },
+      {
+        "path": "\/rules\/onIncoming\/0\/actions\/1\/author",
+        "label": "Sticker Author",
+        "type": "text",
+        "required": false
+      }
+    ]
+  },
+  "rules": {
+    "onIncoming": [
+      {
+        "command": ".brathd",
+        "requireArgs": true,
+        "cooldown": 5,
+        "usage": "⚠️ Harap masukkan teksnya!\nContoh: `.brathd Halo semuanya`",
+        "actions": [
+          {
+            "react": "🕕"
+          },
+          {
+            "sticker": {
+              "url": "https:\/\/aqul-brat.hf.space\/?text={args|url}"
+            },
+            "packName": "Brat Pack",
+            "author": "ebicidie",
+            "quote": true,
+            "onError": "☢ Gagal generate brat HD: {error}"
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "QRCODE",
+  "name": "qr",
+  "description": "QR CODE GENERATOR",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "onIncoming": [
+      {
+        "command": ".qr",
+        "aliases": [
+          ".qrcode",
+          ".buatqr"
+        ],
+        "requireArgs": true,
+        "cooldown": 5,
+        "usage": "📱 *QR CODE GENERATOR*\n\nType: *.qr <teks or link>*\nExample: `.qr https://instagram.com/ebicidie_`",
+        "actions": [
+          {
+            "react": "📱"
+          },
+          {
+            "image": {
+              "url": "https://api.qrserver.com/v1/create-qr-code/?size=500x500&data={args|url}"
+            },
+            "caption": "📱 *QR Code Successfully Created*\n📝 Contents: {args}",
+            "quote": true,
+            "onError": "❌ Gagal membuat QR Code."
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}

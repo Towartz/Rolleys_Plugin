@@ -1,0 +1,49 @@
+{
+  "id": "aio_downloader",
+  "name": "All in One Downloader",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "type": "JSON",
+  "enabled": true,
+  "rules": {
+    "onIncoming": [
+      {
+        "command": ".aio",
+        "aliases": [
+          ".dl",
+          ".download",
+          ".get"
+        ],
+        "cooldown": 10,
+        "actions": [
+          {
+            "react": "🕕"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://api-faa.my.id/faa/aio?url={args|url}",
+              "method": "GET",
+              "responseType": "json",
+              "timeoutMs": 30000,
+              "failOnHttpError": true
+            },
+            "saveAs": "aioRes",
+            "onError": "❌ Gagal mengambil media dari API aio: {error}"
+          },
+          {
+            "video": {
+              "url": "{aioRes.json.result.downloads[0].url}"
+            },
+            "quote": true,
+            "caption": "📥 *AIO DOWNLOADER*\n\n• *Title:* {aioRes.json.result.title}\n• *Quality:* {aioRes.json.result.downloads[0].quality}",
+            "onError": "❌ Gagal mengirim media: {error}"
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}

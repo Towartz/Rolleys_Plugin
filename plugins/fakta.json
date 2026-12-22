@@ -1,0 +1,50 @@
+{
+  "id": "FACT",
+  "name": "ebicidie - .fakta",
+  "description": "facts",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "onIncoming": [
+      {
+        "command": ".fakta",
+        "aliases": [
+          ".fact",
+          ".faktaunik"
+        ],
+        "cooldown": 5,
+        "cooldownReply": "Please wait {cooldownRemaining} seconds.",
+        "actions": [
+          {
+            "react": "💡"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://uselessfacts.jsph.pl/api/v2/facts/random?language=en",
+              "method": "GET",
+              "responseType": "json",
+              "timeoutMs": 30000,
+              "failOnHttpError": true
+            },
+            "saveAs": "factRes",
+            "onError": "❌ Failed to fetch random fact: {error}"
+          },
+          {
+            "reply": "💡 *Random Fact:*\n\n{factRes.json.text}",
+            "quote": true,
+            "onError": "❌ Failed to read fact."
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}

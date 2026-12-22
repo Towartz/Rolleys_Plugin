@@ -1,0 +1,85 @@
+{
+  "id": "fb_downloader",
+  "name": "Facebook Downloader",
+  "description": "Plugin downloader video Facebook (HD/SD) — by ebicidie",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "onIncoming": [
+      {
+        "command": ".fb",
+        "aliases": [
+          ".fbdl",
+          ".facebook"
+        ],
+        "requireArgs": true,
+        "usage": "📘 *FACEBOOK DOWNLOADER*\n\nKetik: *.fb <link video facebook>*\nContoh: `.fb https://www.facebook.com/watch/?v=xxxx`",
+        "cooldown": 10,
+        "cooldownReply": "Tunggu {cooldownRemaining} detik lagi.",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://api.nexray.eu.cc/downloader/facebook?url={args|url}",
+              "method": "GET",
+              "responseType": "json",
+              "timeoutMs": 30000,
+              "failOnHttpError": false
+            },
+            "saveAs": "fbNex"
+          },
+          {
+            "when": "{fbNex.json.result.medias[0].url}",
+            "notEmpty": true,
+            "then": [
+              {
+                "video": {
+                  "url": "{fbNex.json.result.medias[0].url}"
+                },
+                "caption": "📘 *FACEBOOK DOWNLOADER*\n🎬 {fbNex.json.result.title}",
+                "quote": true,
+                "onError": "❌ Gagal mengirim video Facebook."
+              },
+              {
+                "react": "✅"
+              }
+            ],
+            "else": [
+              {
+                "method": "httpRequest",
+                "args": {
+                  "url": "https://api-faa.my.id/faa/aio?url={args|url}",
+                  "method": "GET",
+                  "responseType": "json",
+                  "timeoutMs": 30000,
+                  "failOnHttpError": true
+                },
+                "saveAs": "fbFaa",
+                "onError": "❌ Gagal mengambil video Facebook: {error}"
+              },
+              {
+                "video": {
+                  "url": "{fbFaa.json.result.downloads[0].url}"
+                },
+                "caption": "📘 *FACEBOOK DOWNLOADER*\n🎬 {fbFaa.json.result.title}",
+                "quote": true,
+                "onError": "❌ Video Facebook tidak ditemukan, privat, atau format tidak didukung."
+              },
+              {
+                "react": "✅"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

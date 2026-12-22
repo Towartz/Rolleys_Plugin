@@ -1,0 +1,82 @@
+{
+  "id": "PINTEREST",
+  "name": "pinterest search",
+  "description": "Standalone .pinterest feature plugin by ebicidie",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "onIncoming": [
+      {
+        "command": ".pinterest",
+        "aliases": [
+          ".pin"
+        ],
+        "requireArgs": true,
+        "usage": "📌 *PINTEREST SEARCH*\n\nType: *.pinterest <keyword>*\nExample: `.pinterest dark aesthetic wallpaper`",
+        "cooldown": 8,
+        "cooldownReply": "Please wait {cooldownRemaining} seconds.",
+        "actions": [
+          {
+            "react": "📌"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://api-faa.my.id/faa/pinterest?q={args|url}",
+              "method": "GET",
+              "responseType": "json",
+              "timeoutMs": 30000,
+              "failOnHttpError": true
+            },
+            "saveAs": "pinRes",
+            "onError": "❌ Failed to search Pinterest images: {error}"
+          },
+          {
+            "image": {
+              "url": "{pinRes.json.result[0]}"
+            },
+            "caption": "📌 *Pinterest Result (1):* {args}",
+            "quote": true,
+            "onError": "❌ No images found for that keyword."
+          },
+          {
+            "image": {
+              "url": "{pinRes.json.result[1]}"
+            },
+            "caption": "📌 *Pinterest Result (2):* {args}",
+            "onError": ""
+          },
+          {
+            "image": {
+              "url": "{pinRes.json.result[2]}"
+            },
+            "caption": "📌 *Pinterest Result (3):* {args}",
+            "onError": ""
+          },
+          {
+            "image": {
+              "url": "{pinRes.json.result[3]}"
+            },
+            "caption": "📌 *Pinterest Result (4):* {args}",
+            "onError": ""
+          },
+          {
+            "image": {
+              "url": "{pinRes.json.result[4]}"
+            },
+            "caption": "📌 *Pinterest Result (5):* {args}",
+            "onError": ""
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}

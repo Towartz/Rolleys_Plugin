@@ -1,0 +1,42 @@
+{
+  "id": "SSWEB",
+  "name": "ebicidie - .ssweb",
+  "description": "Standalone .ssweb feature plugin by ebicidie",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "onIncoming": [
+      {
+        "command": ".ssweb",
+        "aliases": [
+          ".ss",
+          ".screenshot"
+        ],
+        "requireArgs": true,
+        "cooldown": 10,
+        "usage": "🌐 *WEBSITE SCREENSHOT*\n\nType: *.ssweb <website url>*\nExample: `.ssweb https://google.com`",
+        "actions": [
+          {
+            "react": "📸"
+          },
+          {
+            "image": {
+              "url": "https://image.thum.io/get/width/1280/crop/800/noanimate/{args}"
+            },
+            "caption": "📸 *Website Screenshot*\n🔗 {args}",
+            "quote": true,
+            "onError": "❌ Failed to capture website screenshot. Make sure the URL starts with https://"
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}

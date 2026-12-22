@@ -1,0 +1,66 @@
+{
+  "id": "remini_hd",
+  "name": "Remini Super HD",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "type": "JSON",
+  "enabled": true,
+  "rules": {
+    "onIncoming": [
+      {
+        "command": ".remini",
+        "aliases": [
+          ".hd",
+          ".enhance",
+          ".upscale"
+        ],
+        "cooldown": 15,
+        "actions": [
+          {
+            "react": "🕕"
+          },
+          {
+            "download": true,
+            "saveAs": "imgFile",
+            "onError": "🪁 *HD IMAGE*\n> Kirim atau reply gambar pakai perintah .remini"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https:\/\/catbox.moe\/user\/api.php",
+              "method": "POST",
+              "multipart": [
+                {
+                  "name": "reqtype",
+                  "value": "fileupload"
+                },
+                {
+                  "name": "fileToUpload",
+                  "file": "{imgFile.path}",
+                  "filename": "image.jpg",
+                  "contentType": "image\/jpeg"
+                }
+              ],
+              "responseType": "text",
+              "timeoutMs": 30000,
+              "failOnHttpError": true
+            },
+            "saveAs": "catbox",
+            "onError": "❌ Gagal upload gambar sementara: {error}"
+          },
+          {
+            "image": {
+              "url": "https:\/\/api-faa.my.id\/faa\/superhd?url={catbox.body|url}"
+            },
+            "quote": true,
+            "caption": "✅ *BERHASIL*\n\n> Gambar berhasil di-upscale ke HD.",
+            "onError": "❌ Gagal dari API superhd: {error}"
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}

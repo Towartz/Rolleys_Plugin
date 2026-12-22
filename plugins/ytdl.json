@@ -1,0 +1,184 @@
+{
+  "id": "ytdl",
+  "name": "YouTube Downloader & Search",
+  "description": "ytmp3, ytmp4, and ytsearch",
+  "version": "1.1.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "onIncoming": [
+      {
+        "command": ".ytmp4",
+        "aliases": [
+          ".yt",
+          ".ytdl",
+          ".youtube"
+        ],
+        "requireArgs": true,
+        "usage": "▶️ *YOUTUBE VIDEO DOWNLOADER*\n\nKetik: *.ytmp4 <link youtube>*\nContoh: `.ytmp4 https://youtu.be/HRGM9uJlWsc`",
+        "cooldown": 10,
+        "cooldownReply": "Tunggu {cooldownRemaining} detik lagi sebelum memakai perintah ini.",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://my.izuka-api.xyz/api/downloader/ytmp4?url={args|url}",
+              "method": "GET",
+              "headers": {
+                "Accept": "application/json"
+              },
+              "responseType": "json",
+              "timeoutMs": 35000,
+              "failOnHttpError": true
+            },
+            "saveAs": "ytRes",
+            "onError": "❌ Server YouTube downloader sedang gangguan: {error}"
+          },
+          {
+            "when": "{ytRes.json.result.data.medias[2].url}",
+            "notEmpty": true,
+            "then": [
+              {
+                "video": {
+                  "url": "{ytRes.json.result.data.medias[2].url}"
+                },
+                "caption": "▶️ *YOUTUBE DOWNLOADER*\n• *Kualitas:* {ytRes.json.result.data.medias[2].quality}\n• *Ukuran:* {ytRes.json.result.data.medias[2].sizeStr}\n\n© ebicidie",
+                "quote": true,
+                "onError": "❌ Gagal mengirim video YouTube (file terlalu besar atau link expired)."
+              },
+              {
+                "react": "✅"
+              }
+            ],
+            "else": [
+              {
+                "video": {
+                  "url": "{ytRes.json.result.data.medias[3].url}"
+                },
+                "caption": "▶️ *YOUTUBE DOWNLOADER*\n• *Kualitas:* {ytRes.json.result.data.medias[3].quality}\n• *Ukuran:* {ytRes.json.result.data.medias[3].sizeStr}\n\n© ebicidie",
+                "quote": true,
+                "onError": "❌ Video YouTube tidak ditemukan atau gagal diunduh."
+              },
+              {
+                "react": "✅"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".ytmp3",
+        "aliases": [
+          ".yta",
+          ".ytaudio"
+        ],
+        "requireArgs": true,
+        "usage": "🎵 *YOUTUBE AUDIO DOWNLOADER*\n\nKetik: *.ytmp3 <link youtube>*\nContoh: `.ytmp3 https://youtu.be/HRGM9uJlWsc`",
+        "cooldown": 10,
+        "cooldownReply": "Tunggu {cooldownRemaining} detik lagi sebelum memakai perintah ini.",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://my.izuka-api.xyz/api/downloader/ytmp4?url={args|url}",
+              "method": "GET",
+              "headers": {
+                "Accept": "application/json"
+              },
+              "responseType": "json",
+              "timeoutMs": 35000,
+              "failOnHttpError": true
+            },
+            "saveAs": "ytAud",
+            "onError": "❌ Server YouTube audio sedang gangguan: {error}"
+          },
+          {
+            "when": "{ytAud.json.result.data.medias[6].url}",
+            "notEmpty": true,
+            "then": [
+              {
+                "audio": {
+                  "url": "{ytAud.json.result.data.medias[6].url}"
+                },
+                "onError": "❌ Gagal mengirim audio YouTube."
+              },
+              {
+                "react": "✅"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Audio YouTube tidak ditemukan atau link tidak valid.",
+                "quote": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".ytsearch",
+        "aliases": [
+          ".yts",
+          ".ytcari"
+        ],
+        "requireArgs": true,
+        "usage": "🔎 *YOUTUBE SEARCH*\n\nKetik: *.ytsearch <judul / kata kunci>*\nContoh: `.ytsearch ahok durjana`",
+        "cooldown": 5,
+        "cooldownReply": "Tunggu {cooldownRemaining} detik lagi sebelum memakai perintah ini.",
+        "actions": [
+          {
+            "react": "🔎"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://api.siputzx.my.id/api/s/youtube?query={args|url}",
+              "method": "GET",
+              "headers": {
+                "Accept": "application/json"
+              },
+              "responseType": "json",
+              "timeoutMs": 30000,
+              "failOnHttpError": true
+            },
+            "saveAs": "ytsRes",
+            "onError": "❌ Server YouTube Search sedang gangguan: {error}"
+          },
+          {
+            "when": "{ytsRes.json.data[0].url}",
+            "notEmpty": true,
+            "then": [
+              {
+                "image": {
+                  "url": "{ytsRes.json.data[0].thumbnail}"
+                },
+                "caption": "🔎 *HASIL YOUTUBE SEARCH*\nKata kunci: _{args}_\n\n1️⃣ *{ytsRes.json.data[0].title}*\n👤 {ytsRes.json.data[0].author.name} • ⏱️ {ytsRes.json.data[0].timestamp} • 👁️ {ytsRes.json.data[0].views}\n🔗 {ytsRes.json.data[0].url}\n\n2️⃣ *{ytsRes.json.data[1].title}*\n👤 {ytsRes.json.data[1].author.name} • ⏱️ {ytsRes.json.data[1].timestamp} • 👁️ {ytsRes.json.data[1].views}\n🔗 {ytsRes.json.data[1].url}\n\n3️⃣ *{ytsRes.json.data[2].title}*\n👤 {ytsRes.json.data[2].author.name} • ⏱️ {ytsRes.json.data[2].timestamp} • 👁️ {ytsRes.json.data[2].views}\n🔗 {ytsRes.json.data[2].url}\n\n4️⃣ *{ytsRes.json.data[3].title}*\n👤 {ytsRes.json.data[3].author.name} • ⏱️ {ytsRes.json.data[3].timestamp} • 👁️ {ytsRes.json.data[3].views}\n🔗 {ytsRes.json.data[3].url}\n\n5️⃣ *{ytsRes.json.data[4].title}*\n👤 {ytsRes.json.data[4].author.name} • ⏱️ {ytsRes.json.data[4].timestamp} • 👁️ {ytsRes.json.data[4].views}\n🔗 {ytsRes.json.data[4].url}\n\n💡 _Copy link di atas untuk dipakai ke `.ytmp4` atau `.ytmp3`_\n© ebicidie",
+                "quote": true,
+                "onError": "❌ Gagal mengirim thumbnail hasil pencarian."
+              },
+              {
+                "react": "✅"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Video untuk kata kunci *{args}* tidak ditemukan.",
+                "quote": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

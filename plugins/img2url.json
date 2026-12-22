@@ -1,0 +1,67 @@
+{
+  "id": "IMG2URL",
+  "name": "ebicidie - .img2url",
+  "description": "image to url",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "onIncoming": [
+      {
+        "command": ".img2url",
+        "aliases": [
+          ".tourl",
+          ".url"
+        ],
+        "cooldown": 10,
+        "cooldownReply": "Please wait {cooldownRemaining} seconds.",
+        "actions": [
+          {
+            "react": "🔗"
+          },
+          {
+            "download": true,
+            "saveAs": "upFile",
+            "onError": "🔗 *MEDIA TO URL*\n> Send or reply to a photo/media with *.img2url*"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://catbox.moe/user/api.php",
+              "method": "POST",
+              "multipart": [
+                {
+                  "name": "reqtype",
+                  "value": "fileupload"
+                },
+                {
+                  "name": "fileToUpload",
+                  "file": "{upFile.path}",
+                  "filename": "upload.bin",
+                  "contentType": "application/octet-stream"
+                }
+              ],
+              "responseType": "text",
+              "timeoutMs": 30000,
+              "failOnHttpError": true
+            },
+            "saveAs": "upRes",
+            "onError": "❌ Failed to upload media: {error}"
+          },
+          {
+            "reply": "🔗 *Media URL Created:*\n{upRes.body}",
+            "quote": true,
+            "onError": "❌ Failed to retrieve media URL."
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}

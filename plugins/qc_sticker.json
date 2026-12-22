@@ -1,0 +1,67 @@
+{
+  "id": "quotly_sticker",
+  "name": "Quotly Maker",
+  "version": "1.2.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "rules": {
+    "onIncoming": [
+      {
+        "command": ".qc",
+        "aliases": [
+          ".quotely",
+          ".quote"
+        ],
+        "cooldown": 5,
+        "usage": "Ketik .qc <teks> atau reply pesan teks yang ingin dijadikan stiker quote!",
+        "actions": [
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https:\/\/btzqc.betabotz.eu.org\/generate",
+              "method": "POST",
+              "headers": {
+                "Content-Type": "application\/json"
+              },
+              "body": {
+                "type": "quote",
+                "format": "png",
+                "backgroundColor": "#1b1429",
+                "width": 512,
+                "height": 512,
+                "scale": 2,
+                "messages": [
+                  {
+                    "avatar": true,
+                    "from": {
+                      "id": 1,
+                      "name": "{sender}",
+                      "photo": {
+                        "url": "https:\/\/telegra.ph\/file\/320b066dc81928b782c7b.png"
+                      }
+                    },
+                    "text": "{args}",
+                    "replyMessage": {}
+                  }
+                ]
+              },
+              "responseType": "json",
+              "failOnHttpError": true
+            },
+            "saveAs": "qcRes"
+          },
+          {
+            "sticker": {
+              "base64": "{qcRes.json.result.image}",
+              "mimeType": "image\/png",
+              "packname": "Rolleys Pack",
+              "author": "Your WM"
+            },
+            "quote": true,
+            "onError": "❌ Gagal membuat stiker Quote."
+          }
+        ]
+      }
+    ]
+  }
+}

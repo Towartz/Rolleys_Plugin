@@ -1,0 +1,55 @@
+{
+  "id": "ytmp4_downloader",
+  "name": "YouTube MP4 Downloader",
+  "description": "Download video YouTube format MP4 menggunakan perintah .ytmp4",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "onIncoming": [
+      {
+        "command": ".ytmp4",
+        "aliases": [
+          ".ytv",
+          ".ytvideo"
+        ],
+        "requireArgs": true,
+        "usage": "Kirim: *.ytmp4 <link youtube>*\nContoh: .ytmp4 https:\/\/youtu.be\/xxxx",
+        "cooldown": 15,
+        "cooldownReply": "Tunggu {cooldownRemaining} detik lagi.",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https:\/\/api-faa.my.id\/faa\/ytmp4?url={args|url}",
+              "method": "GET",
+              "responseType": "json",
+              "timeoutMs": 45000,
+              "failOnHttpError": true
+            },
+            "saveAs": "ytvRes",
+            "onError": "❌ Server YouTube MP4 tidak merespons: {error}"
+          },
+          {
+            "video": {
+              "url": "{ytvRes.json.result.download_url}"
+            },
+            "caption": "🎬 *{ytvRes.json.result.title}*",
+            "quote": true,
+            "onError": "❌ Gagal mengambil\/mengirim video YouTube. Pastikan link valid."
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}

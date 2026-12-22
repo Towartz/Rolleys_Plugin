@@ -1,0 +1,52 @@
+{
+  "id": "SHORTLINK",
+  "name": "shorten link",
+  "description": "Standalone .shortlink feature plugin by ebicidie",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "onIncoming": [
+      {
+        "command": ".shortlink",
+        "aliases": [
+          ".short",
+          ".tinyurl"
+        ],
+        "requireArgs": true,
+        "usage": "🔗 *SHORTLINK (TINYURL)*\n\nType: *.shortlink <url>*\nExample: `.shortlink https://instagram.com/ebicidie_`",
+        "cooldown": 5,
+        "cooldownReply": "Please wait {cooldownRemaining} seconds.",
+        "actions": [
+          {
+            "react": "🔗"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://tinyurl.com/api-create.php?url={args|url}",
+              "method": "GET",
+              "responseType": "text",
+              "timeoutMs": 30000,
+              "failOnHttpError": true
+            },
+            "saveAs": "shortRes",
+            "onError": "❌ Failed to shorten link: {error}"
+          },
+          {
+            "reply": "🔗 *Shortlink Created:*\n{shortRes.body}",
+            "quote": true,
+            "onError": "❌ Make sure the link starts with http:// or https://"
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}

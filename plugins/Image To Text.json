@@ -1,0 +1,75 @@
+{
+  "id": "ocr_image",
+  "name": "OCR Image to Text",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "type": "JSON",
+  "enabled": true,
+  "rules": {
+    "onIncoming": [
+      {
+        "command": ".ocr",
+        "aliases": [
+          ".readtext",
+          ".totext",
+          ".scan"
+        ],
+        "cooldown": 10,
+        "actions": [
+          {
+            "react": "🕕"
+          },
+          {
+            "download": true,
+            "saveAs": "imgFile",
+            "onError": "🪁 *OCR IMAGE*\n> Kirim atau reply gambar berisi teks pakai perintah .ocr"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://catbox.moe/user/api.php",
+              "method": "POST",
+              "multipart": [
+                {
+                  "name": "reqtype",
+                  "value": "fileupload"
+                },
+                {
+                  "name": "fileToUpload",
+                  "file": "{imgFile.path}",
+                  "filename": "image.jpg",
+                  "contentType": "image/jpeg"
+                }
+              ],
+              "responseType": "text",
+              "timeoutMs": 30000,
+              "failOnHttpError": true
+            },
+            "saveAs": "catbox",
+            "onError": "❌ Gagal upload gambar sementara: {error}"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://api-faa.my.id/faa/ocr?url={catbox.body|url}",
+              "method": "GET",
+              "responseType": "json",
+              "timeoutMs": 30000,
+              "failOnHttpError": true
+            },
+            "saveAs": "ocrRes",
+            "onError": "❌ Gagal membaca teks dari API OCR: {error}"
+          },
+          {
+            "text": "📄 *HASIL OCR*\n\n{ocrRes.json.result.ParsedResults[0].ParsedText}",
+            "quote": true,
+            "onError": "❌ Gagal menampilkan hasil OCR: {error}"
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}
