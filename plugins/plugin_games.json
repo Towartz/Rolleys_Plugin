@@ -1,0 +1,5672 @@
+{
+  "id": "games-pack",
+  "name": "Game Pack 26-in-1 (Text Menu)",
+  "description": "tebak tebakan",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "autoResponder": [],
+    "onIncoming": [
+      {
+        "command": ".game",
+        "aliases": [
+          ".games",
+          ".gamemenu",
+          ".menugame"
+        ],
+        "cooldown": 3,
+        "actions": [
+          {
+            "reply": "🎮 *MENU GAME — ebicidie*\n\n📝 *Kuis & Tebak Teks (19):*\n• .asahotak\n• .asmaulhusna\n• .caklontong\n• .kataacak\n• .riddle\n• .siapakahaku\n• .susunkata\n• .tebakbenda\n• .tebakemoji\n• .tebakfilm\n• .tebakgd\n• .tebakhewan\n• .tebakkalimat\n• .tebakkata\n• .tebakkimia\n• .tebakml\n• .tebaknegara\n• .tebakprofesi\n• .tekateki\n\n🖼️ *Tebak Gambar (5):*\n• .tebakgambar\n• .tebakbendera\n• .tebaklogo\n• .tebakmakanan\n• .tebakgame\n\n🎲 *Mini Game (2):*\n• .mtk _(alias: .hitungcepat)_\n• .slot _(alias: .judi, .spin)_\n\n💡 Ketik jawaban langsung (huruf besar/kecil bebas) atau ketik *.nyerah* untuk menyerah.",
+            "footer": "ebicidie",
+            "quote": true
+          }
+        ]
+      },
+      {
+        "command": ".caklontong",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "Nyarinya susah",
+                  "a": "ngupil",
+                  "d": "Hayo kamu suka ngupil juga ya?",
+                  "weight": 1
+                },
+                {
+                  "q": "Orang yang berbadan dua ?",
+                  "a": "heboh",
+                  "d": "Kalau lihat orang berbadan dua pasti bikin heboh",
+                  "weight": 1
+                },
+                {
+                  "q": "Bahasa indonesia eat",
+                  "a": "salah",
+                  "d": "Eat itu bahasa inggris bukan bahasa indonesia",
+                  "weight": 1
+                },
+                {
+                  "q": "Jakarta macet si….lewat",
+                  "a": "aplo",
+                  "d": "Jakarta macet siap emang lo lewat ??",
+                  "weight": 1
+                },
+                {
+                  "q": "Ayah tidak mau makan nasi lagi karena",
+                  "a": "kemakan",
+                  "d": "Kalo nasi sudah kemakan kenyang",
+                  "weight": 1
+                },
+                {
+                  "q": "Bersatu kita teguh bercerai kita——-",
+                  "a": "sedih",
+                  "d": "Siapa yang gak sedih cerai sama istri??",
+                  "weight": 1
+                },
+                {
+                  "q": "Pak rt bisa terbang",
+                  "a": "tiket",
+                  "d": "Kalo mau terbang naik pesawat harus punya tiket",
+                  "weight": 1
+                },
+                {
+                  "q": "Artis wanita yang punya kumis tipis",
+                  "a": "ihkumisan",
+                  "d": "Ih kok kumisan sih..",
+                  "weight": 1
+                },
+                {
+                  "q": "Setiap orang bernapas melalui ..?",
+                  "a": "lubang",
+                  "d": "Kalau hidung gak pakai lubang bisa mati",
+                  "weight": 1
+                },
+                {
+                  "q": "Jalannya luas gak bisa lewat",
+                  "a": "ludah",
+                  "d": "Udah saya cobain sendiri, susah…",
+                  "weight": 1
+                },
+                {
+                  "q": "Masakan terasa hambar",
+                  "a": "saran",
+                  "d": "Kasih saran tuh yang masak, semoga lain kali lebih baik",
+                  "weight": 1
+                },
+                {
+                  "q": "Bukan sulap",
+                  "a": "sulap",
+                  "d": "Kalau bukan sulap ya berarti bukan sulap dong",
+                  "weight": 1
+                },
+                {
+                  "q": "Kalau haus minum",
+                  "a": "masak",
+                  "d": "Makanan nya belom mateng, jadi harus dimasak dulu",
+                  "weight": 1
+                },
+                {
+                  "q": "Bisa sms kalo ada…",
+                  "a": "hplah",
+                  "d": "Kalo gak ada hp mana bisa sms",
+                  "weight": 1
+                },
+                {
+                  "q": "Kucing diatas pohon kalau turun apanya dulu?",
+                  "a": "niatnya",
+                  "d": "Kalau ada niat pasti ada jalan!",
+                  "weight": 1
+                },
+                {
+                  "q": "Nama jembatan antara surabaya dan madura",
+                  "a": "sudahada",
+                  "d": "Emang lah jembatan suramadu sudahada",
+                  "weight": 1
+                },
+                {
+                  "q": "Kebiasaan apa yang dilakukan ketika minum kopi?",
+                  "a": "sruput",
+                  "d": "Biar lebih berasa kopinya, ya gak!",
+                  "weight": 1
+                },
+                {
+                  "q": "Buah-buah apa yang tua",
+                  "a": "singkong",
+                  "d": "Kan si – ngkong gimana si vrohh",
+                  "weight": 1
+                },
+                {
+                  "q": "Hati senang walaupun tak punya",
+                  "a": "kaca",
+                  "d": "Kaca juga gak penting penting amat",
+                  "weight": 1
+                },
+                {
+                  "q": "Cicak suka makan",
+                  "a": "banyak",
+                  "d": "Kamu aja kadang nambah",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_caklontong_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_caklontong_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "🤪 *CAK LONTONG*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_caklontong",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_caklontong",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_caklontong_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_caklontong_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_caklontong_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_caklontong_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.caklontong* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_caklontong",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_caklontong_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_caklontong_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_caklontong_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_caklontong_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".asahotak",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "Musim kering pada daerah tropis yang dipengaruhi oleh sistem muson?",
+                  "a": "kemarau",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Bangun datar segi empat, sepasang sisi sejajar namun tidak sama panjang?",
+                  "a": "trapesium",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Gerakan yang memperjuangkan kesetaraan bagi perempuan dalam politik, ekonomi, budaya, dsb?",
+                  "a": "feminisme",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Grup musik Rock alternatif dari London. vokalisnya bernama Chris Martin?",
+                  "a": "coldplay",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Cabang ilmu kedokteran yang mempelajari aspek kesehatan jiwa dan tubuh manusia?",
+                  "a": "psikiatri",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Mekanisme sistem pemerintahan negara yang berdasarkan kehendak rakyat?",
+                  "a": "demokrasi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Sindikat kejahatan terorganisir di Jepang yang memiliki cara dan hukum mereka sendiri?",
+                  "a": "yakuza",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Istilah untuk hewan pemakan rerumputan atau tumbuhan?",
+                  "a": "herbivora",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Istilah untuk sebuah kepercayaan bahwa Tuhan adalah satu atau tunggal?",
+                  "a": "monoteisme",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Senjata roket militer yang memiliki sistem pengendali otomatis untuk mencari target?",
+                  "a": "rudal",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Surat instruksi kepada Soeharto untuk mengambil alih keamanan Indonesia pada tanggal 11 Maret 1966?",
+                  "a": "supersemar",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Tipe hewan yang beraktivitas pada malam hari dan tidur pada siang hari?",
+                  "a": "nokturnal",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Nama kesenian drama tari tradisional yang khas dari Bali?",
+                  "a": "kecak",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara kecil di Amerika Selatan, terdapat banyak keturunan Suku Jawa?",
+                  "a": "suriname",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Lomba lari jarak jauh sepanjang 42,195 km?",
+                  "a": "marathon",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Benua yang meliputi Kutub Selatan bumi memiliki suhu yang sangat rendah?",
+                  "a": "antartika",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Sebuah gelar yang diperoleh putra Sultan Agung dari Mataram?",
+                  "a": "amangkurat",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Cabang ilmu linguistik yang mempelajari asal usul kata?",
+                  "a": "etimologi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Jenis keju asal Italia yang seringkali terdapat pada hidangan pizza?",
+                  "a": "mozzarella",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Mata uang elektronik dengan teknologi blockchain yang diciptakan pada tahun 2009?",
+                  "a": "bitcoin",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_asahotak_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_asahotak_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "🧠 *ASAH OTAK*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_asahotak",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_asahotak",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_asahotak_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_asahotak_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_asahotak_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_asahotak_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.asahotak* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_asahotak",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_asahotak_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_asahotak_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_asahotak_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_asahotak_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".susunkata",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "A-P-I-P Kategori: Benda",
+                  "a": "pipa",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "A-U-G-I-N-S Kategori: Tempat",
+                  "a": "sungai",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "G-A-B-W-A-N Kategori: Tumbuhan",
+                  "a": "bawang",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "L-I-T-O-R Kategori: Benda",
+                  "a": "troli",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "L-A-J-A Kategori: Benda",
+                  "a": "jala",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "T-A-K-E-R Kategori: Benda",
+                  "a": "raket",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "O-D-T-R-E-K Kategori: Profesi",
+                  "a": "dokter",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "B-R-O-T-O Kategori: Benda",
+                  "a": "robot",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "G-A-N-G-M-A Kategori: Buah",
+                  "a": "mangga",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "D-I-A-S Kategori: Benda",
+                  "a": "dasi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "A-T-A-B Kategori: Benda",
+                  "a": "bata",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "K-U-B-U Kategori: Benda",
+                  "a": "buku",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "A-P-E-P-A-Y Kategori: Buah",
+                  "a": "pepaya",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "G-M-K-O-B-E Kategori: Benda",
+                  "a": "gembok",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "A-J-I-G-G-E-R Kategori: Benda",
+                  "a": "gergaji",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "A-I-R-D-U-N Kategori: Buah",
+                  "a": "durian",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "G-U-N-K-L-A-N-G Kategori: Benda",
+                  "a": "angklung",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "G-A-T-A-N-G Kategori: Benda",
+                  "a": "tangga",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "I-L-T-A Kategori: Benda",
+                  "a": "tali",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "G-A-S-M-I-N-G Kategori: Buah",
+                  "a": "manggis",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_susunkata_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_susunkata_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "🔤 *SUSUN KATA*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_susunkata",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_susunkata",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_susunkata_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_susunkata_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_susunkata_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_susunkata_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.susunkata* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_susunkata",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_susunkata_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_susunkata_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_susunkata_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_susunkata_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tebakkata",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "Lap, Kaki, Kain",
+                  "a": "keset",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Putih, Biru, Menjaga",
+                  "a": "satpam",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Gunung, Tertinggi, Dunia",
+                  "a": "everest",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Bau, Sakit Perut, Bunyi",
+                  "a": "kentut",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Pekerjaan, Pesawat, Mengendarai",
+                  "a": "pilot",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Pinggang, Panjang",
+                  "a": "sabuk",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Duduk, Santai, Kayu, Kaki",
+                  "a": "kursi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Alat, Makan, Tajam",
+                  "a": "garpu",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Transportasi, Air, Kayu, Dayung",
+                  "a": "perahu",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Bayi, Kencing, Lembut",
+                  "a": "popok",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Udara, Ban, Naik/Turun",
+                  "a": "pompa",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Kapal, Kapten, Perwira",
+                  "a": "nahkoda",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Kolam, Besar, Buatan",
+                  "a": "waduk",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Pelabuhan, Pesawat, Terbang",
+                  "a": "bandara",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Mentimun, Asam, Asin",
+                  "a": "acar",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Kendaraan, Transportasi, Darat, Aspal",
+                  "a": "jalan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Anak, Mainan, Lucu",
+                  "a": "boneka",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Burung, Pesawat, Nyamuk, Superman",
+                  "a": "terbang",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Lubang, Wajah, Hirup, Nafas",
+                  "a": "hidung",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Bagian, Belakang, Hewan",
+                  "a": "ekor",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_tebakkata_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_tebakkata_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "📝 *TEBAK KATA*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_tebakkata",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakkata",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_tebakkata_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakkata_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_tebakkata_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_tebakkata_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.tebakkata* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakkata",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_tebakkata_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakkata_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_tebakkata_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_tebakkata_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".siapakahaku",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "Aku bisa makan. Aku juga bisa dimakan. Aku hitam putih yang berperang.",
+                  "a": "catur",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Tebak siapakah aku? Aku memiliki sayap. Sayapku menyambung dengan kaki. Aku sangat suka beraktivitas di malam hari.",
+                  "a": "kelelawar",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku adalah buah. Kalau masak warnaku kuning. Aku berbentuk lonjong. Aku untuk pencuci mulut.",
+                  "a": "pisang",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku tidak bisa jalan di darat. Apalagi di laut. Aku suka menembus awan. Aku bisa membawa banyak orang.",
+                  "a": "pesawat",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku bagian dari hewan. Biasanya bentukku panjang. Aku selalu di bagian belakang hewan.",
+                  "a": "ekor",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku melihat apa yang kamu lihat, merasakan apa yang kamu rasakan. Aku tahu semua gerakanmu sebelum kamu melakukannya. Aku bahkan tahu gerakan yang tidak kamu buat.",
+                  "a": "otak",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Ketika muda aku tinggi. Ketika tua aku pendek.",
+                  "a": "lilin",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku memiliki badan yang bulat. Warnaku hijau, kuning, dan merah ketika aku matang. Aku biasa digunakan untuk bahan masakan atau dimakan langsung.",
+                  "a": "tomat",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku sebuah profesi. Aku biasanya di rumah sakit. Aku memeriksa orang sakit.",
+                  "a": "dokter",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku bagian dari tubuh. Warnaku putih. Salah satu dari aku disebut geraham.",
+                  "a": "gigi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku nomor tiga, tapi bukan angka. Aku akan panas dan dingin pada saat yang sama, tapi tidak pada waktu yang sama. Semua orang dekat denganku, tapi tidak semua orang tahu namaku.",
+                  "a": "bumi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku berbentuk kotak. Aku berwarna merah. Aku biasanya untuk membangun rumah.",
+                  "a": "bata",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Warnaku bermacam-macam, bentukku bermacam-macam pula. Semua orang menyukai aku. Aku identik dengan seorang wanita.",
+                  "a": "bunga",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku adalah alat dapur. Aku berbentuk bulat. Aku digunakan untuk menumbuk bumbu.",
+                  "a": "cobek",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku termasuk itik. Aku menghasilkan telur. Telurku berwarna biru.",
+                  "a": "bebek",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku datang tiba-tiba dan beramai-ramai.",
+                  "a": "hujan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Setiap orang membutuhkan aku tapi mereka memberi saya pergi setiap hari.",
+                  "a": "uang",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku adalah binatang. Aku bisa hidup di air dan di darat.",
+                  "a": "amfibi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku berbentuk kotak. Aku biasanya di dapur. Aku bisa mengeluarkan api.",
+                  "a": "kompor",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku bagian dari tubuh. Aku ada 2 kiri dan kanan. Aku merupakan panca indra.",
+                  "a": "telinga",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_siapakahaku_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_siapakahaku_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "🕵️ *SIAPAKAH AKU*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_siapakahaku",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_siapakahaku",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_siapakahaku_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_siapakahaku_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_siapakahaku_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_siapakahaku_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.siapakahaku* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_siapakahaku",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_siapakahaku_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_siapakahaku_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_siapakahaku_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_siapakahaku_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tekateki",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "Es apa yang ditunggu-tunggu banyak orang?",
+                  "a": "esok hari",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hewan, hewan apa yang perut, kepala, mata, bahkan kakinya di kepala?",
+                  "a": "kutu",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Jam apa yang sering dipakai dukun?",
+                  "a": "jampi-jampi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Bibir apa yang nyeremin?",
+                  "a": "bibir jurang",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Raja apa yang hobinya terbang?",
+                  "a": "rajawali",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Tari apa yang paling menakutkan?",
+                  "a": "taring harimau",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Perang apa yang senjatanya lem?",
+                  "a": "perangko",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Es apa yang suka dinaiki orang?",
+                  "a": "eskalator",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Nenek nenek jatuh di kali, munculnya dimana?",
+                  "a": "dikoran",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Sungai apa di Jakarta yang alirannya deres?",
+                  "a": "kalideres",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa yang bulet kecil item, tapi kalo dipencet keluar orangnya?",
+                  "a": "bel rumah",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Paku apa yang ditakuti kuda?",
+                  "a": "pakusir",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hewan apa yang selalu jadi korban pemerasan?",
+                  "a": "sapi perah",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Naiknya cepet turunnya lamban?",
+                  "a": "ingus",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Tangga apa yang nggak bisa ndinaiki?",
+                  "a": "tangga nada",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Kecil, kurus, tapi banyak dagingnya, apa hayu?",
+                  "a": "sate",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Kota apa yang nggak pernah sendiri?",
+                  "a": "samarinda",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Kera apa yang bisa masuk botol",
+                  "a": "keratingdaeng",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Kelapa apa yang bikin badan kurus?",
+                  "a": "kelaparan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Bulat berwarna, tapi kalau kentut jadi kurus apa itu?",
+                  "a": "balon",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_tekateki_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_tekateki_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "❓ *TEKA-TEKI*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_tekateki",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_tekateki",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_tekateki_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tekateki_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_tekateki_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_tekateki_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.tekateki* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tekateki",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_tekateki_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tekateki_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_tekateki_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_tekateki_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tebakml",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero support bebek tua dengan mesin waktu. Ultimate-nya memberikan imunitas CC ke seluruh rekan tim di sekitarnya._",
+                  "a": "diggie",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero mage bulan yang menembakkan meteor dalam jumlah banyak. Ultimate-nya membuatnya kebal sementara sambil menghujani musuh dengan meteor._",
+                  "a": "chang'e",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero marksman dengan kunai yang memantul ke musuh terdekat. Ultimate-nya merantai semua musuh di area menjadi tidak bisa bergerak._",
+                  "a": "hanabi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero marksman/mage yang menggunakan senjata kimia. Bisa bergerak bebas sambil menggunakan skill, tidak seperti hero lain._",
+                  "a": "kimmy",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero support dengan benang yang menjebak musuh. Ultimate-nya menciptakan area tidur yang membuat musuh yang masuk tertidur._",
+                  "a": "yarns",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero yang bisa dimainkan sebagai marksman atau assassin. Ultimate-nya melihat seluruh map dan menembakkan panah ke semua musuh._",
+                  "a": "yi sun-shin",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero mage dengan kekuatan es yang mengumpulkan frost energy. Jika penuh, skill berikutnya akan membekukan musuh._",
+                  "a": "aurora",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero support yang bisa memberikan perisai dan mempercepat rekan tim. Ultimate-nya mengirim rekan tim ke lokasi yang ditentukan._",
+                  "a": "pangako",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero marksman paling mudah dikuasai. Serangan dasarnya memiliki jangkauan yang semakin jauh seiring level naik._",
+                  "a": "layla",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero tank berbentuk slime yang bisa memisahkan bagian tubuhnya. Ultimate-nya menempel ke musuh dan mencuri sebagian HP-nya._",
+                  "a": "gloo",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero mage dengan robot-robot kecil yang menyerang musuh. Bisa mengirim bom ke musuh dari jarak jauh._",
+                  "a": "nono",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero assassin dengan pedang dimensi yang membuka celah ruang. Bergerak dengan sangat cepat menggunakan portal kecil._",
+                  "a": "nolan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero fighter cyborg yang menggunakan api. Saat armor-nya hancur, dia masuk mode darurat yang justru menjadi lebih berbahaya._",
+                  "a": "x.borg",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero mage/tank yang menyerap bola merah di map untuk menambah HP permanen. Ultimate-nya menguras HP musuh di sekitarnya._",
+                  "a": "alice",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero mage dengan combo petir yang sangat mematikan. Bisa membunuh musuh dalam 3 skill jika item sudah lengkap._",
+                  "a": "eudora",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero mage dengan kontrol area yang sangat luas. Ultimate-nya membuat grid energi besar yang bisa dikontrol secara manual._",
+                  "a": "yve",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero tank pohon raksasa yang menyerap damage dan membalikkannya ke penyerang. Ultimate-nya menjebak musuh dengan akar tanaman._",
+                  "a": "belerick",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero assassin yang bisa menyerap satu serangan musuh dan membalikkannya. Bergerak dengan sangat lincah menggunakan bayangan pedang._",
+                  "a": "benedetta",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero tank dengan cangkang kura-kura raksasa yang bisa menggelinding. Pasif-nya mengurangi efek regenerasi HP seluruh musuh di map._",
+                  "a": "baxia",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hero Mobile Legends apa ini? _Hero assassin pendekar pedang yang sangat lincah dengan tiga dash berbeda. Nyaris tidak bisa dikenai CC saat skill aktif._",
+                  "a": "lancelot",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_tebakml_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_tebakml_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "⚔️ *TEBAK HERO ML*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_tebakml",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakml",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_tebakml_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakml_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_tebakml_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_tebakml_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.tebakml* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakml",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_tebakml_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakml_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_tebakml_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_tebakml_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tebakkimia",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "Apa lambang kimia dari unsur *Mendelevium*?",
+                  "a": "md",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Belerang*?",
+                  "a": "s",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Paladium*?",
+                  "a": "pd",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Rutenium*?",
+                  "a": "ru",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Vanadium*?",
+                  "a": "v",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Oksigen*?",
+                  "a": "o",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Emas*?",
+                  "a": "au",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Xenon*?",
+                  "a": "xe",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Praseodimium*?",
+                  "a": "pr",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Rubidium*?",
+                  "a": "rb",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Moscovium*?",
+                  "a": "mc",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Bismut*?",
+                  "a": "bi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Nobelium*?",
+                  "a": "no",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Uranium*?",
+                  "a": "u",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Neon*?",
+                  "a": "ne",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Gadolinium*?",
+                  "a": "gd",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Krom*?",
+                  "a": "cr",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Lawrensium*?",
+                  "a": "lr",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Kadmium*?",
+                  "a": "cd",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Apa lambang kimia dari unsur *Iterbium*?",
+                  "a": "yb",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_tebakkimia_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_tebakkimia_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "🧪 *TEBAK KIMIA*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_tebakkimia",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakkimia",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_tebakkimia_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakkimia_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_tebakkimia_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_tebakkimia_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.tebakkimia* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakkimia",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_tebakkimia_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakkimia_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_tebakkimia_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_tebakkimia_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tebakbenda",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "Aku digunakan untuk memukul bola dalam permainan bulu tangkis.",
+                  "a": "['raket', 'raket badminton']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku digunakan untuk memperkuat sinyal internet di rumah.",
+                  "a": "['modem']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku memiliki layar dan dapat digunakan menelepon.",
+                  "a": "['handphone', 'hp', 'ponsel']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku digunakan guru untuk menulis di papan tulis putih.",
+                  "a": "['spidol']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku digunakan untuk mengeringkan tubuh setelah mandi.",
+                  "a": "['handuk']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku ditiup dan biasanya terbuat dari bambu.",
+                  "a": "['seruling']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku memiliki enam senar dan sering dimainkan musisi.",
+                  "a": "['gitar']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku memiliki empat roda dan digunakan sebagai kendaraan pribadi.",
+                  "a": "['mobil']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku digunakan untuk mengukur panjang benda.",
+                  "a": "['meteran']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku digunakan makan nasi.",
+                  "a": "['sendok']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku digunakan untuk mendengarkan musik.",
+                  "a": "['headset', 'earphone', 'headphone']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku dipakai agar kaki tetap nyaman di rumah.",
+                  "a": "['sandal']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku digunakan untuk makan.",
+                  "a": "['piring']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku memiliki empat kaki tetapi tidak bisa berjalan. Apakah aku?",
+                  "a": "['meja']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku digunakan untuk mandi agar tubuh bersih.",
+                  "a": "['sabun']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku digunakan untuk menggerakkan kursor.",
+                  "a": "['mouse']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku digunakan untuk melindungi mata dari sinar matahari.",
+                  "a": "['kacamata hitam', 'sunglasses']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku digunakan untuk mengikat rambut.",
+                  "a": "['ikat rambut', 'karet rambut']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku digunakan untuk melihat bayangan diri.",
+                  "a": "['cermin']",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku digunakan untuk memotong kabel.",
+                  "a": "['tang potong']",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_tebakbenda_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_tebakbenda_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "📦 *TEBAK BENDA*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_tebakbenda",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakbenda",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_tebakbenda_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakbenda_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_tebakbenda_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_tebakbenda_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.tebakbenda* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakbenda",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_tebakbenda_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakbenda_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_tebakbenda_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_tebakbenda_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tebakkalimat",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "Bagai air di ... talas",
+                  "a": "daun",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hemat pangkal ... , rajin pangkal pandai",
+                  "a": "kaya",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Karena nila setitik, ... susu sebelanga",
+                  "a": "rusak",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "... adalah uang",
+                  "a": "waktu",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Bagai anak ... kehilangan induknya",
+                  "a": "ayam",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Habis manis ... dibuang",
+                  "a": "sepah",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Badai ... berlalu",
+                  "a": "pasti",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Air ... tanda tak dalam",
+                  "a": "beriak",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hangat hangat ... ayam",
+                  "a": "tahi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "... lubang tutup lubang",
+                  "a": "gali",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Bagai ... dibelah dua",
+                  "a": "pinang",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Tak ada ... akar pun jadi",
+                  "a": "rotan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Bagai ... merindukan bulan",
+                  "a": "pungguk",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Air ... menghanyutkan",
+                  "a": "tenang",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Seperti ilmu ... makin berisi makin merunduk",
+                  "a": "padi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "... ke bawah tumpul ke atas",
+                  "a": "tajam",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Tuntutlah ... hingga ke negeri Cina",
+                  "a": "ilmu",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Datang tak dijemput ... tidak diantar",
+                  "a": "pulang",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Tak ada gading ... tak retak",
+                  "a": "yang",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Tua-tua ... makin tua makin menjadi",
+                  "a": "keladi",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_tebakkalimat_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_tebakkalimat_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "💬 *TEBAK KALIMAT*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_tebakkalimat",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakkalimat",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_tebakkalimat_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakkalimat_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_tebakkalimat_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_tebakkalimat_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.tebakkalimat* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakkalimat",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_tebakkalimat_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakkalimat_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_tebakkalimat_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_tebakkalimat_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".asmaulhusna",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat Maha Adil*",
+                  "a": "al muqsith",
+                  "d": "الْمُقْسِطُ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat YangMeninggikan (makhluknya)*",
+                  "a": "ar raafi’",
+                  "d": "الرَّافِعُ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat Maha Mendengar*",
+                  "a": "al samii’",
+                  "d": "السَّمِيعُ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat Maha Tunggal*",
+                  "a": "al wahiid",
+                  "d": "الْواحِدُ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat Perkasa*",
+                  "a": "al jabbar",
+                  "d": "الْجَبَّارُ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat Maha Mandiri*",
+                  "a": "al qayyuum",
+                  "d": "الْقَيُّومُ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat Maha Pemberi Petunjuk*",
+                  "a": "al haadii",
+                  "d": "الْهَادِي",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat Maha Menetapkan*",
+                  "a": "al hakam",
+                  "d": "الْحَكَمُ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat Maha Kuat*",
+                  "a": "al qawiyyu",
+                  "d": "الْقَوِيُّ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat Memberi Keamanan*",
+                  "a": "al mu’min",
+                  "d": "الْمُؤْمِنُ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat Memberi Kesejahteraan*",
+                  "a": "as salaam",
+                  "d": "السَّلاَمُ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat MahaPembalas Budi (Menghargai)*",
+                  "a": "as syakuur",
+                  "d": "الشَّكُورُ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat Maha Pencinta*",
+                  "a": "al waduud",
+                  "d": "الْوَدُودُ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat Maka Bijaksana*",
+                  "a": "al hakiim",
+                  "d": "الْحَكِيمُ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat Pengampun*",
+                  "a": "al ghaffaar",
+                  "d": "الْغَفَّارُ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifatMaha Mengetahui Rahasia*",
+                  "a": "al khabiir",
+                  "d": "الْخَبِيرُ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat Maha Mengakhirkan*",
+                  "a": "al mu’akkhir",
+                  "d": "الْمُؤَخِّرُ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat Maha Awal*",
+                  "a": "al awwal",
+                  "d": "الأوَّلُ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat Maha Mengumpulkan*",
+                  "a": "al jamii’",
+                  "d": "الْجَامِعُ",
+                  "weight": 1
+                },
+                {
+                  "q": "Asmaul Husna yang artinya: *Yang Memiliki Mutlak sifat Maha Benar*",
+                  "a": "al haqq",
+                  "d": "الْحَقُّ",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_asmaulhusna_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_asmaulhusna_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "🌙 *TEBAK ASMAUL HUSNA*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_asmaulhusna",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_asmaulhusna",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_asmaulhusna_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_asmaulhusna_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_asmaulhusna_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_asmaulhusna_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.asmaulhusna* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_asmaulhusna",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_asmaulhusna_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_asmaulhusna_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_asmaulhusna_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_asmaulhusna_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tebakgd",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "APA NAMA LEVEL RESMI PERTAMA DI GEOMETRY DASH",
+                  "a": "stereo madness",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA DAFTAR RANKING DEMON KOMUNITAS",
+                  "a": "demon list",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA LEVEL RESMI TERAKHIR UPDATE 2.1",
+                  "a": "fingerdash",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA LEVEL RESMI KEEMPAT DI GEOMETRY DASH",
+                  "a": "dry out",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA MUSISI PEMBUAT JUMPER",
+                  "a": "waterflame",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA CREATOR CATACLYSM",
+                  "a": "ggboy",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA MUSISI PEMBUAT THEORY OF EVERYTHING",
+                  "a": "dj nate",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA RUANG RAHASIA GEOMETRY DASH",
+                  "a": "vault",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA MODE GAMEPLAY AYUNAN",
+                  "a": "swing",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA MODE GAMEPLAY BERBENTUK KOTAK",
+                  "a": "cube",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA MUSISI PEMBUAT BACK ON TRACK",
+                  "a": "djvi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA LEVEL RESMI KETIGA DI GEOMETRY DASH",
+                  "a": "polargeist",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA MODE GAMEPLAY ROBOT",
+                  "a": "robot",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA MODE TANPA AUTO SCROLL",
+                  "a": "platformer",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA LEVEL RESMI KEENAM DI GEOMETRY DASH",
+                  "a": "cant let go",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA MODE LATIHAN GEOMETRY DASH",
+                  "a": "practice mode",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA STUDIO RESMI GEOMETRY DASH",
+                  "a": "robtopgames",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA CREATOR SILENT CLUBSTEP",
+                  "a": "sailent",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA MODE GAMEPLAY PESAWAT",
+                  "a": "ship",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "APA NAMA PORTAL PENGUBAH GRAVITASI",
+                  "a": "gravity portal",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_tebakgd_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_tebakgd_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "🎮 *TEBAK ISTILAH GAME*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_tebakgd",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakgd",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_tebakgd_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakgd_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_tebakgd_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_tebakgd_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.tebakgd* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakgd",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_tebakgd_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakgd_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_tebakgd_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_tebakgd_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tebakemoji",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "🦸‍♂️💍💥",
+                  "a": "avengers endgame",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "👨‍🚀🌕🚀",
+                  "a": "astronot",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "🐢🐇🏁",
+                  "a": "kura-kura dan kelinci",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "🧑‍🍳🔪🍽️",
+                  "a": "koki",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "🕵️‍♂️🔍🗝️",
+                  "a": "detektif",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "👦🎈🏠🎈",
+                  "a": "up",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "👻🚫👻",
+                  "a": "ghostbusters",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "🍜🔥🥢",
+                  "a": "mie pedas",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "🐠🔍🌊",
+                  "a": "finding nemo",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "🐼🥋",
+                  "a": "kung fu panda",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "🏰👸🐸",
+                  "a": "pangeran katak",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "🚗⚡🏎️",
+                  "a": "cars",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "👑🦁🌍",
+                  "a": "the lion king",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "🦈🌊😱",
+                  "a": "jaws",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "🌋💥🏃",
+                  "a": "gunung meletus",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "🤝💰📈",
+                  "a": "kerja sama",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "🕷️👨🏙️",
+                  "a": "spider-man",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "🦖🏝️🚙",
+                  "a": "jurassic park",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "❤️💔😭",
+                  "a": "putus cinta",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "🎩🐰✨",
+                  "a": "sulap",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_tebakemoji_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_tebakemoji_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "😄 *TEBAK EMOJI*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_tebakemoji",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakemoji",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_tebakemoji_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakemoji_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_tebakemoji_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_tebakemoji_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.tebakemoji* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakemoji",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_tebakemoji_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakemoji_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_tebakemoji_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_tebakemoji_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".kataacak",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "KUUCG",
+                  "a": "kucun",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "RATIK",
+                  "a": "tikar",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "AKREM",
+                  "a": "merak",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "TAGIN",
+                  "a": "tiang",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "HAMRI",
+                  "a": "hiram",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "ALPES",
+                  "a": "lepas",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "DIRAP",
+                  "a": "rapid",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "TIHAP",
+                  "a": "hitap",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "LINBA",
+                  "a": "balin",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "GADNI",
+                  "a": "diang",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "RAPIB",
+                  "a": "rapib",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "REMAK",
+                  "a": "merak",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "NIDGA",
+                  "a": "diang",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "NAKAM",
+                  "a": "makan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "RAKBU",
+                  "a": "burka",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "BAKUJ",
+                  "a": "jubak",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "DAKUN",
+                  "a": "kundak",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "KAPIN",
+                  "a": "pikan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "RAKSI",
+                  "a": "sikra",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "KUTAL",
+                  "a": "tulak",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_kataacak_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_kataacak_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "🔀 *KATA ACAK*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_kataacak",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_kataacak",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_kataacak_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_kataacak_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_kataacak_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_kataacak_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.kataacak* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_kataacak",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_kataacak_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_kataacak_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_kataacak_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_kataacak_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".riddle",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "Bisa dipecahkan tanpa dipegang. Apa itu?",
+                  "a": "janji",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Kalau tidak ada aku, tidak ada yang bisa hidup, tapi banyak yang mati karenaku. Apa itu?",
+                  "a": "air",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Semakin kamu ambil, semakin banyak yang tertinggal. Apa itu?",
+                  "a": "langkah kaki",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Semakin kau kejar semakin menjauh, tapi kalau kau berhenti dia menghampirimu. Apa itu?",
+                  "a": "bayangan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Bisa berjalan tanpa kaki, bisa menangis tanpa mata. Apa itu?",
+                  "a": "awan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Kalau dimasukkan ke air tidak basah. Apa itu?",
+                  "a": "bayangan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Punya kepala dan ekor tapi tidak punya badan. Apa itu?",
+                  "a": "koin",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Aku milikmu tapi orang lain lebih sering memakainya. Apa itu?",
+                  "a": "nama",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Punya daun tapi bukan pohon, punya akar tapi bukan tanaman. Apa itu?",
+                  "a": "kata",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Punya banyak kunci tapi tidak bisa membuka pintu. Apa itu?",
+                  "a": "piano",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Punya mata tapi tidak bisa melihat. Apa itu?",
+                  "a": "jarum",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Selalu datang tapi tidak pernah sampai. Apa itu?",
+                  "a": "besok",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Yang membuatnya tidak membutuhkannya, yang membelinya tidak memakainya. Apa itu?",
+                  "a": "peti mati",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Ringan seperti bulu tapi orang terkuat sekalipun tidak bisa menahan lama. Apa itu?",
+                  "a": "nafas",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Punya mulut tapi tidak bisa berbicara, punya tempat tidur tapi tidak pernah tidur. Apa itu?",
+                  "a": "sungai",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Punya leher tapi tidak punya kepala. Apa itu?",
+                  "a": "botol",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Punya banyak huruf tapi hanya berisi satu kata. Apa itu?",
+                  "a": "kamus",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Punya banyak gigi tapi tidak bisa menggigit. Apa itu?",
+                  "a": "sisir",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Punya cincin tapi bukan perhiasan, digunakan untuk memasak. Apa itu?",
+                  "a": "kompor",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Semakin panjang semakin pendek umurnya. Apa itu?",
+                  "a": "lilin",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_riddle_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_riddle_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "🔎 *RIDDLE / MISTERI*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_riddle",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_riddle",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_riddle_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_riddle_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_riddle_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_riddle_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.riddle* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_riddle",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_riddle_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_riddle_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_riddle_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_riddle_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tebakfilm",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "Film tentang boxer miskin yang mendapat kesempatan bertanding juara",
+                  "a": "rocky",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film tentang cincin ajaib yang harus dihancurkan di gunung api",
+                  "a": "lord of the rings",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film horor tentang keluarga yang pindah ke hotel terpencil di musim dingin",
+                  "a": "the shining",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film horor tentang boneka Annabelle yang dirasuki iblis",
+                  "a": "annabelle",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film animasi Jepang tentang gadis yang tersesat di dunia roh",
+                  "a": "spirited away",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film tentang bajak laut Karibia dengan kapten Jack Sparrow",
+                  "a": "pirates of the caribbean",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film tentang alien yang ingin menelepon rumahnya",
+                  "a": "et",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film tentang hacker yang menemukan bahwa dunia ini simulasi komputer",
+                  "a": "the matrix",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film horor tentang badut menakutkan bernama Pennywise",
+                  "a": "it",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film animasi tentang mainan yang hidup saat pemiliknya pergi",
+                  "a": "toy story",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film superhero dengan pria berkostum laba-laba yang bisa memanjat gedung",
+                  "a": "spider-man",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film tentang seorang pria yang terdampar sendirian di pulau terpencil",
+                  "a": "cast away",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film tentang manusia serigala dan vampir yang berperang",
+                  "a": "underworld",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film tentang balap mobil ilegal di jalanan kota",
+                  "a": "fast and furious",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film tentang penyihir muda yang bersekolah di Hogwarts",
+                  "a": "harry potter",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film animasi tentang robot pembersih sampah yang jatuh cinta",
+                  "a": "wall-e",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film animasi tentang putri berambut panjang yang terkurung di menara",
+                  "a": "tangled",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film animasi tentang ikan badut yang mencari anaknya di lautan",
+                  "a": "finding nemo",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film tentang mimpi di dalam mimpi dengan totem berputar",
+                  "a": "inception",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Film animasi tentang ogre hijau yang tinggal di rawa",
+                  "a": "shrek",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_tebakfilm_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_tebakfilm_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "🎬 *TEBAK FILM*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_tebakfilm",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakfilm",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_tebakfilm_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakfilm_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_tebakfilm_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_tebakfilm_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.tebakfilm* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakfilm",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_tebakfilm_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakfilm_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_tebakfilm_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_tebakfilm_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tebakhewan",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "Burung yang tidak bisa terbang tapi bisa berlari sangat cepat",
+                  "a": "burung unta",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hewan laut berduri yang bergerak sangat lambat",
+                  "a": "bintang laut",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Reptil kecil yang bisa memutuskan ekornya saat terancam",
+                  "a": "cicak",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Burung cantik yang bisa meniru suara manusia",
+                  "a": "beo",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Serangga yang membuat sarang dari lilin dan menghasilkan madu",
+                  "a": "lebah",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Ikan air tawar predator ganas dari sungai Amazon",
+                  "a": "piranha",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hewan berkantung yang suka memanjat pohon eucalyptus",
+                  "a": "koala",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Primata cerdas yang memiliki DNA 98% mirip manusia",
+                  "a": "simpanse",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hewan laut lucu yang jantan yang mengandung anaknya",
+                  "a": "kuda laut",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hewan laut bertentakel 8 yang bisa berubah warna",
+                  "a": "gurita",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Mamalia terbang satu-satunya yang aktif di malam hari",
+                  "a": "kelelawar",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hewan laut yang memiliki 3 jantung dan darah biru",
+                  "a": "gurita",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hewan malam yang bisa terbang dan menggunakan sonar",
+                  "a": "kelelawar",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hewan mamalia terbesar di dunia yang hidup di lautan",
+                  "a": "paus biru",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hewan air tawar yang bisa menghasilkan listrik hingga 860 volt",
+                  "a": "belut listrik",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hewan pengerat kecil yang suka mengumpulkan makanan di pipinya",
+                  "a": "hamster",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hewan berkaki empat yang dikenal setia pada pemiliknya",
+                  "a": "anjing",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Kucing besar bertotol hitam yang berasal dari Afrika",
+                  "a": "cheetah",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hewan laut berbentuk payung yang bisa menyengat",
+                  "a": "ubur-ubur",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Hewan yang terkenal lambat dan suka menempel di pohon",
+                  "a": "kukang",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_tebakhewan_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_tebakhewan_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "🐾 *TEBAK HEWAN*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_tebakhewan",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakhewan",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_tebakhewan_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakhewan_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_tebakhewan_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_tebakhewan_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.tebakhewan* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakhewan",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_tebakhewan_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakhewan_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_tebakhewan_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_tebakhewan_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tebaknegara",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "Negara di Afrika Selatan yang pernah dipimpin Nelson Mandela",
+                  "a": "afrika selatan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara di Eropa yang terkenal dengan menara miring Pisa",
+                  "a": "italia",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara di Eropa yang terkenal dengan jam, cokelat, dan pegunungan Alpen",
+                  "a": "swiss",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara pulau kecil di Asia Tenggara yang dijuluki kota singa",
+                  "a": "singapura",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara di Afrika Timur yang terkenal dengan safari dan Kilimanjaro",
+                  "a": "tanzania",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara di Timur Tengah yang terkenal dengan gedung Burj Khalifa",
+                  "a": "uni emirat arab",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara kepulauan di Pasifik yang terkenal dengan haka dan suku Maori",
+                  "a": "selandia baru",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara yang terkenal dengan sushi, sakura, dan gunung Fuji",
+                  "a": "jepang",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara di Asia Selatan yang terkenal dengan Taj Mahal",
+                  "a": "india",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara di Asia Tenggara yang bentuknya seperti huruf S",
+                  "a": "vietnam",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara di Eropa Selatan yang terkenal dengan pantai Santorini",
+                  "a": "yunani",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara di Eropa Utara yang dijuluki negeri es dan api",
+                  "a": "islandia",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara kepulauan terbesar di dunia dengan lebih dari 17.000 pulau",
+                  "a": "indonesia",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara paling kecil di dunia yang terletak di dalam kota Roma",
+                  "a": "vatikan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara di Eropa yang terkenal dengan tulip, kincir angin, dan keju",
+                  "a": "belanda",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara kepulauan di Karibia yang terkenal dengan musik reggae",
+                  "a": "jamaika",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara di Amerika Selatan yang terkenal dengan tango dan steak",
+                  "a": "argentina",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara benua sekaligus yang terkenal dengan kanguru dan koala",
+                  "a": "australia",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara di Asia Tenggara yang dikenal sebagai negeri Gajah Putih",
+                  "a": "thailand",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Negara yang terkenal dengan piramida dan Sphinx di gurun pasir",
+                  "a": "mesir",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_tebaknegara_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_tebaknegara_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "🌍 *TEBAK NEGARA*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_tebaknegara",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebaknegara",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_tebaknegara_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebaknegara_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_tebaknegara_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_tebaknegara_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.tebaknegara* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebaknegara",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_tebaknegara_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebaknegara_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_tebaknegara_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_tebaknegara_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tebakprofesi",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "q": "Profesi yang meracik dan menjual obat di apotek",
+                  "a": "apoteker",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang menggambar dan melukis karya seni",
+                  "a": "pelukis",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi hukum yang membela klien di pengadilan",
+                  "a": "pengacara",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang bertanggung jawab atas keamanan siber organisasi",
+                  "a": "cyber security",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang mendesain tampilan website dan aplikasi",
+                  "a": "ui designer",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang merancang dan membangun struktur bangunan",
+                  "a": "arsitek",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang merawat pasien di rumah sakit",
+                  "a": "perawat",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang menjaga keamanan dan ketertiban masyarakat",
+                  "a": "polisi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang mengelola keuangan perusahaan dan pajak",
+                  "a": "akuntan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang menerjemahkan bahasa asing secara lisan",
+                  "a": "interpreter",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang mengendarai ambulans dan menangani darurat medis",
+                  "a": "paramedis",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang membuat program dan aplikasi komputer",
+                  "a": "programmer",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang menyelidiki kasus kejahatan",
+                  "a": "detektif",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang memotong dan menata rambut pelanggan",
+                  "a": "barber",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang memandu wisatawan di tempat-tempat wisata",
+                  "a": "tour guide",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang mengelola dan memimpin perusahaan",
+                  "a": "ceo",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang memadamkan kebakaran dan menyelamatkan korban",
+                  "a": "pemadam kebakaran",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang mengoperasi pasien di ruang operasi",
+                  "a": "dokter bedah",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang menyanyi dan tampil di panggung konser",
+                  "a": "penyanyi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "q": "Profesi yang memasak makanan di restoran",
+                  "a": "koki",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_tebakprofesi_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_tebakprofesi_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "reply": "👨‍💼 *TEBAK PROFESI*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_tebakprofesi",
+            "stepTtlSec": 180,
+            "quote": true
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakprofesi",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_tebakprofesi_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakprofesi_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_tebakprofesi_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_tebakprofesi_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.tebakprofesi* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakprofesi",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_tebakprofesi_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakprofesi_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_tebakprofesi_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_tebakprofesi_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tebakgambar",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-29-nomor-5.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "pintu langit",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-25-nomor-15.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "perwira dinas",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-20-nomor-20.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "remaja pria pecinta budidaya bunga teratai",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-41-nomor-9.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "asas demokrasi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-36-nomor-14.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "ciptakan sejarah",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-38-nomor-2.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "kopi panas",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-2-nomor-19.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "rumput kering",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-22-nomor-19.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "menanti suami",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-27-nomor-11.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "pantat bisulan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-2-nomor-1.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "nasib buruk",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-33-nomor-1.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "pemandu latihan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-6-nomor-12.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "kacang polong",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-1-nomor-2.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "tenaga listrik",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-29-nomor-11.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "ruang radiologi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-19-nomor-17.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "bayar hutang",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-41-nomor-17.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "jahitan operasi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-8-nomor-10.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "semesta raya",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-4-nomor-5.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "kuncir kuda",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-48-nomor-6.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "memberikan ikan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-24-nomor-2.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "berobat jalan",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_tebakgambar_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_tebakgambar_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "image": {
+              "url": "{soal.img}"
+            },
+            "caption": "🖼️ *TEBAK GAMBAR*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_tebakgambar",
+            "stepTtlSec": 180,
+            "quote": true,
+            "onError": "❌ Gambar Tebak Gambar gagal dimuat. Ketik *.tebakgambar* untuk soal lain."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakgambar",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_tebakgambar_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakgambar_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_tebakgambar_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_tebakgambar_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.tebakgambar* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakgambar",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_tebakgambar_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakgambar_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_tebakgambar_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_tebakgambar_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tebakbendera",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/tz.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "tanzania",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/gr.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "greece",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/cg.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "republic of the congo",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/nz.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "new zealand",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/mw.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "malawi",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/sm.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "san marino",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/gn.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "guinea",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/bq.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "caribbean netherlands",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/cn.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "china",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/ng.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "nigeria",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/ph.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "philippines",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/gq.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "equatorial guinea",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/ba.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "bosnia and herzegovina",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/gf.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "french guiana",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/nf.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "norfolk island",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/cm.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "cameroon",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/gi.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "gibraltar",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/cw.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "curaçao",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/gm.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "gambia",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://flagpedia.net/data/flags/w702/ws.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "samoa",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_tebakbendera_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_tebakbendera_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "image": {
+              "url": "{soal.img}"
+            },
+            "caption": "🏳️ *TEBAK BENDERA*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_tebakbendera",
+            "stepTtlSec": 180,
+            "quote": true,
+            "onError": "❌ Gambar Tebak Bendera gagal dimuat. Ketik *.tebakbendera* untuk soal lain."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakbendera",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_tebakbendera_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakbendera_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_tebakbendera_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_tebakbendera_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.tebakbendera* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakbendera",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_tebakbendera_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakbendera_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_tebakbendera_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_tebakbendera_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tebaklogo",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "img": "https://logoquiz.b-cdn.net/technology/questions/tech_q1.png",
+                  "q": "Perusahaan teknologi multinasional Amerika",
+                  "a": "apple",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/technology/questions/tech_q7.png",
+                  "q": "Sebuah perusahaan multinasional Amerika dan perusahaan teknologi",
+                  "a": "intel",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/fashion/questions/fash_q27.png",
+                  "q": "Perusahaan mode dan nama dagang mewah Italia",
+                  "a": "versace",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/Automotive/questions/auto_q8.png",
+                  "q": "Apakah divisi kendaraan mewah dari produsen mobil Jepang Nissan",
+                  "a": "infiniti",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/technology/questions/tech_q19.png",
+                  "q": "Subsindexiaries komunikasi seluler dari perusahaan telekomunikasi Jerman",
+                  "a": "t-mobile",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/Automotive/questions/auto_q10.png",
+                  "q": "Pabrik kendaraan bermotor Jerman yang didirikan pada tahun 1937",
+                  "a": "volkswagen",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/entertaiment/questions/ente_q17.png",
+                  "q": "Penerbit game video Amerika yang berbasis di Santa Monica, California",
+                  "a": "activision",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/fashion/questions/fash_q26.png",
+                  "q": "Produsen pakaian olahraga yang mendesain sepatu dan pakaian",
+                  "a": "fila",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/fashion/questions/fash_q25.png",
+                  "q": "Sebuah perusahaan pakaian ritel Italia, berlokasi di Breganze",
+                  "a": "diesel",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/Automotive/questions/auto_q33.png",
+                  "q": "Produsen mobil multinasional Prancis yang didirikan pada tahun 1899.",
+                  "a": "renault",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/technology/questions/tech_q30.png",
+                  "q": "Produsen produk audio konsumen Amerika",
+                  "a": "beats",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/food/questions/food_q1.png",
+                  "q": "Air mineral merek",
+                  "a": "evian",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/technology/questions/tech_q39.png",
+                  "q": "Aplikasi perpesanan multimedia Amerika",
+                  "a": "snapchat",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/fashion/questions/fash_q8.png",
+                  "q": "Perusahaan rumah mode dan barang mewah Prancis",
+                  "a": "louis vuitton",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://raw.githubusercontent.com/azinker/LogoQuiz/master/images/logos/xbox.png",
+                  "q": "Salah satu konsol game terbaik",
+                  "a": "xbox",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/Automotive/questions/auto_q30.png",
+                  "q": "Pembuat mobil multinasional Jepang",
+                  "a": "mazda",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/entertaiment/questions/ente_q26.png",
+                  "q": "Perusahaan hiburan Amerika",
+                  "a": "marvel",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/Automotive/questions/auto_q5.png",
+                  "q": "Produsen mobil Jerman yang mengkhususkan diri pada mobil sport, SUV, dan sedan performa tinggi",
+                  "a": "porsche",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/fashion/questions/fash_q18.png",
+                  "q": "Merek pakaian olahraga Italia berkualitas tinggi",
+                  "a": "kappa",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://logoquiz.b-cdn.net/entertaiment/questions/ente_q9.png",
+                  "q": "Konglomerat hiburan, permainan video, dan perjudian Jepang",
+                  "a": "konami",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_tebaklogo_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_tebaklogo_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "image": {
+              "url": "{soal.img}"
+            },
+            "caption": "🏷️ *TEBAK LOGO*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_tebaklogo",
+            "stepTtlSec": 180,
+            "quote": true,
+            "onError": "❌ Gambar Tebak Logo gagal dimuat. Ketik *.tebaklogo* untuk soal lain."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebaklogo",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_tebaklogo_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebaklogo_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_tebaklogo_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_tebaklogo_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.tebaklogo* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebaklogo",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_tebaklogo_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebaklogo_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_tebaklogo_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_tebaklogo_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tebakmakanan",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "img": "https://telegra.ph/file/578e2f51f7894dcc28dc4.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "karedok",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/b0dcb7973ac50ce181feb.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "bubur pedas sambas",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/0f380418f03bae73f3e2b.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "pempek",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/026bc85cfd9c3be8de3a1.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "lapa lapa",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/d3371daad5f9c93d9960a.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "rujak cingur",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/dcb89d83545f8e959b4d4.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "aceh",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/20377403173edd57a3cec.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "gulai belacan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://i.supa.codes/6S8Ay7",
+                  "q": "Tebak gambar ini!",
+                  "a": "tempe mendoan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/643651ca38ebb241397d6.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "sup konro",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/c26c3dd6d47ea2d498ed7.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "kerak telor",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/8a84c732bc17b03f4fda0.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "bubur manado",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://files.catbox.moe/v15o77.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "batagor",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/a0856f4778d829f71b568.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "bika ambon",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/bcaf4782058877f4b6445.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "garang asem",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/0d881941212f60e3a2a8b.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "ayam pinadar",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/a2155b3d2c86b89d67deb.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "ikan asar",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/c8cdabe1d8c0e8a68ce1e.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "lumpia",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/7d0015947a03c062d5f17.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "woku",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/a5083f29ffbb98c85fe7f.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "gorengan",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/d54efbddc5d9ffbf15a7b.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "kue begea",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_tebakmakanan_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_tebakmakanan_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "image": {
+              "url": "{soal.img}"
+            },
+            "caption": "🍜 *TEBAK MAKANAN*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_tebakmakanan",
+            "stepTtlSec": 180,
+            "quote": true,
+            "onError": "❌ Gambar Tebak Makanan gagal dimuat. Ketik *.tebakmakanan* untuk soal lain."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakmakanan",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_tebakmakanan_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakmakanan_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_tebakmakanan_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_tebakmakanan_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.tebakmakanan* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakmakanan",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_tebakmakanan_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakmakanan_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_tebakmakanan_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_tebakmakanan_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".tebakgame",
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "img": "https://images3.alphacoders.com/594/594233.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "resident evil 4",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://images3.alphacoders.com/816/816720.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "player unknowns battleground",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/a23466ade02fb4139eb56.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "zuma",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://images4.alphacoders.com/823/823198.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "grand theft auto v",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://wallpapercave.com/wp/wp1972779.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "boom beach",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://images.alphacoders.com/512/512466.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "league of legends",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Piano_Tiles_2_logo.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "piano tiles 2",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://images2.alphacoders.com/474/474206.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "dota ii",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://images4.alphacoders.com/113/1131196.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "honkai impact",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/72f55035f68a6e347dd13.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "mortal combat shaolin monks",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://wallpapercave.com/wp/wp2418149.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "talking angela",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://wallpapercave.com/wp/wp2315446.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "subway surfers",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/9ddfcde7a04cfbe7ffb5b.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "metal slug",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://wallpapercave.com/wp/wp7442422.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "henry stickmin",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://images.alphacoders.com/655/655419.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "bully",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://images7.alphacoders.com/423/423177.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "minecraft",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://telegra.ph/file/6f58e93b1aa4d6277a644.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "counter strike",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://images4.alphacoders.com/242/242928.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "guitar hero",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://wallpapercave.com/wp/wp3624905.png",
+                  "q": "Tebak gambar ini!",
+                  "a": "hay day",
+                  "d": "",
+                  "weight": 1
+                },
+                {
+                  "img": "https://images4.alphacoders.com/100/1005690.jpg",
+                  "q": "Tebak gambar ini!",
+                  "a": "grand theft auto san andreas",
+                  "d": "",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "soal"
+          },
+          {
+            "remember": "quiz_a_tebakgame_{chat}_{senderNumber}",
+            "value": "{soal.a}",
+            "ttlSec": 180
+          },
+          {
+            "remember": "quiz_d_tebakgame_{chat}_{senderNumber}",
+            "value": "{soal.d}",
+            "ttlSec": 180
+          },
+          {
+            "image": {
+              "url": "{soal.img}"
+            },
+            "caption": "🕹️ *TEBAK GAME*\n\n{soal.q}\n\n_Kirim jawabanmu! Ketik *.nyerah* untuk menyerah._",
+            "nextStep": "quiz_tebakgame",
+            "stepTtlSec": 180,
+            "quote": true,
+            "onError": "❌ Gambar Tebak Game gagal dimuat. Ketik *.tebakgame* untuk soal lain."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakgame",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "quiz_a_tebakgame_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakgame_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "forget": "quiz_a_tebakgame_{chat}_{senderNumber}"
+          },
+          {
+            "forget": "quiz_d_tebakgame_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawaban yang benar: *{ans}*\n{dsc}\n\nKetik *.tebakgame* untuk main lagi."
+          }
+        ]
+      },
+      {
+        "step": "quiz_tebakgame",
+        "regex": "^(?!\\.).+",
+        "actions": [
+          {
+            "recall": "quiz_a_tebakgame_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "recall": "quiz_d_tebakgame_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "dsc"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "quiz_a_tebakgame_{chat}_{senderNumber}"
+              },
+              {
+                "forget": "quiz_d_tebakgame_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya: *{ans}*\n{dsc}"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Belum tepat (ketik *.nyerah* untuk lihat jawaban)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".slot",
+        "aliases": [
+          ".judi",
+          ".spin"
+        ],
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "s": "🍒",
+                  "weight": 1
+                },
+                {
+                  "s": "🍋",
+                  "weight": 1
+                },
+                {
+                  "s": "🍇",
+                  "weight": 1
+                },
+                {
+                  "s": "🍉",
+                  "weight": 1
+                },
+                {
+                  "s": "7️⃣",
+                  "weight": 1
+                },
+                {
+                  "s": "💎",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "s1"
+          },
+          {
+            "random": {
+              "loot": [
+                {
+                  "s": "🍒",
+                  "weight": 1
+                },
+                {
+                  "s": "🍋",
+                  "weight": 1
+                },
+                {
+                  "s": "🍇",
+                  "weight": 1
+                },
+                {
+                  "s": "🍉",
+                  "weight": 1
+                },
+                {
+                  "s": "7️⃣",
+                  "weight": 1
+                },
+                {
+                  "s": "💎",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "s2"
+          },
+          {
+            "random": {
+              "loot": [
+                {
+                  "s": "🍒",
+                  "weight": 1
+                },
+                {
+                  "s": "🍋",
+                  "weight": 1
+                },
+                {
+                  "s": "🍇",
+                  "weight": 1
+                },
+                {
+                  "s": "🍉",
+                  "weight": 1
+                },
+                {
+                  "s": "7️⃣",
+                  "weight": 1
+                },
+                {
+                  "s": "💎",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "s3"
+          },
+          {
+            "when": "{s1.s}",
+            "is": "{s2.s}",
+            "then": [
+              {
+                "when": "{s2.s}",
+                "is": "{s3.s}",
+                "then": [
+                  {
+                    "reply": "🎰 *MESIN SLOT*\n\n[ {s1.s} | {s2.s} | {s3.s} ]\n\n🎉 *JACKPOT BESAR! 3 SAMA!*"
+                  }
+                ],
+                "else": [
+                  {
+                    "reply": "🎰 *MESIN SLOT*\n\n[ {s1.s} | {s2.s} | {s3.s} ]\n\n✨ Lumayan, 2 sama! Coba lagi!"
+                  }
+                ]
+              }
+            ],
+            "else": [
+              {
+                "reply": "🎰 *MESIN SLOT*\n\n[ {s1.s} | {s2.s} | {s3.s} ]\n\n😅 Belum hoki, putar lagi!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".mtk",
+        "aliases": [
+          ".hitungcepat"
+        ],
+        "cooldown": 3,
+        "actions": [
+          {
+            "random": {
+              "loot": [
+                {
+                  "item": "23 + 16",
+                  "q": "23 + 16",
+                  "a": "39",
+                  "weight": 1
+                },
+                {
+                  "item": "47 + 38",
+                  "q": "47 + 38",
+                  "a": "85",
+                  "weight": 1
+                },
+                {
+                  "item": "64 + 29",
+                  "q": "64 + 29",
+                  "a": "93",
+                  "weight": 1
+                },
+                {
+                  "item": "18 + 57",
+                  "q": "18 + 57",
+                  "a": "75",
+                  "weight": 1
+                },
+                {
+                  "item": "82 - 35",
+                  "q": "82 - 35",
+                  "a": "47",
+                  "weight": 1
+                },
+                {
+                  "item": "95 - 48",
+                  "q": "95 - 48",
+                  "a": "47",
+                  "weight": 1
+                },
+                {
+                  "item": "73 - 26",
+                  "q": "73 - 26",
+                  "a": "47",
+                  "weight": 1
+                },
+                {
+                  "item": "100 - 37",
+                  "q": "100 - 37",
+                  "a": "63",
+                  "weight": 1
+                },
+                {
+                  "item": "68 - 29",
+                  "q": "68 - 29",
+                  "a": "39",
+                  "weight": 1
+                },
+                {
+                  "item": "54 + 67",
+                  "q": "54 + 67",
+                  "a": "121",
+                  "weight": 1
+                },
+                {
+                  "item": "12 × 8",
+                  "q": "12 × 8",
+                  "a": "96",
+                  "weight": 1
+                },
+                {
+                  "item": "15 × 6",
+                  "q": "15 × 6",
+                  "a": "90",
+                  "weight": 1
+                },
+                {
+                  "item": "14 × 7",
+                  "q": "14 × 7",
+                  "a": "98",
+                  "weight": 1
+                },
+                {
+                  "item": "13 × 9",
+                  "q": "13 × 9",
+                  "a": "117",
+                  "weight": 1
+                },
+                {
+                  "item": "16 × 5",
+                  "q": "16 × 5",
+                  "a": "80",
+                  "weight": 1
+                },
+                {
+                  "item": "9 × 9",
+                  "q": "9 × 9",
+                  "a": "81",
+                  "weight": 1
+                },
+                {
+                  "item": "8 × 7",
+                  "q": "8 × 7",
+                  "a": "56",
+                  "weight": 1
+                },
+                {
+                  "item": "11 × 12",
+                  "q": "11 × 12",
+                  "a": "132",
+                  "weight": 1
+                },
+                {
+                  "item": "144 ÷ 12",
+                  "q": "144 ÷ 12",
+                  "a": "12",
+                  "weight": 1
+                },
+                {
+                  "item": "96 ÷ 8",
+                  "q": "96 ÷ 8",
+                  "a": "12",
+                  "weight": 1
+                },
+                {
+                  "item": "84 ÷ 7",
+                  "q": "84 ÷ 7",
+                  "a": "12",
+                  "weight": 1
+                },
+                {
+                  "item": "72 ÷ 9",
+                  "q": "72 ÷ 9",
+                  "a": "8",
+                  "weight": 1
+                },
+                {
+                  "item": "108 ÷ 9",
+                  "q": "108 ÷ 9",
+                  "a": "12",
+                  "weight": 1
+                },
+                {
+                  "item": "25 + 37 - 14",
+                  "q": "25 + 37 - 14",
+                  "a": "48",
+                  "weight": 1
+                },
+                {
+                  "item": "15 × 4 + 12",
+                  "q": "15 × 4 + 12",
+                  "a": "72",
+                  "weight": 1
+                },
+                {
+                  "item": "50 - 6 × 7",
+                  "q": "50 - 6 × 7",
+                  "a": "8",
+                  "weight": 1
+                },
+                {
+                  "item": "(12 + 8) × 3",
+                  "q": "(12 + 8) × 3",
+                  "a": "60",
+                  "weight": 1
+                },
+                {
+                  "item": "36 ÷ 4 + 19",
+                  "q": "36 ÷ 4 + 19",
+                  "a": "28",
+                  "weight": 1
+                },
+                {
+                  "item": "45 + 55 - 23",
+                  "q": "45 + 55 - 23",
+                  "a": "77",
+                  "weight": 1
+                },
+                {
+                  "item": "19 × 3 - 15",
+                  "q": "19 × 3 - 15",
+                  "a": "42",
+                  "weight": 1
+                }
+              ]
+            },
+            "saveAs": "q"
+          },
+          {
+            "remember": "mtk_{chat}_{senderNumber}",
+            "value": "{q.a}",
+            "ttlSec": 60
+          },
+          {
+            "reply": "🧮 *HITUNG CEPAT*\n\nBerapa hasil dari *{q.q}* ?\n_Ketik angkanya atau *.nyerah*._",
+            "nextStep": "quiz_mtk",
+            "stepTtlSec": 60
+          }
+        ]
+      },
+      {
+        "step": "quiz_mtk",
+        "command": ".nyerah",
+        "clearStep": true,
+        "actions": [
+          {
+            "recall": "mtk_{chat}_{senderNumber}",
+            "default": "?",
+            "saveAs": "ans"
+          },
+          {
+            "forget": "mtk_{chat}_{senderNumber}"
+          },
+          {
+            "reply": "🏳️ Menyerah! Jawabannya *{ans}*."
+          }
+        ]
+      },
+      {
+        "step": "quiz_mtk",
+        "regex": "^\\s*\\d+\\s*$",
+        "actions": [
+          {
+            "recall": "mtk_{chat}_{senderNumber}",
+            "default": "",
+            "saveAs": "ans"
+          },
+          {
+            "when": "{text|trim|lower}",
+            "is": "{ans}",
+            "then": [
+              {
+                "forget": "mtk_{chat}_{senderNumber}"
+              },
+              {
+                "clearStep": true
+              },
+              {
+                "reply": "🎉 *BENAR!* Jawabannya *{ans}*!"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Salah, coba hitung lagi!"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "kbbi",
+  "name": "Kamus Besar Bahasa Indonesia (KBBI)",
+  "description": "Cari kelas kata, arti, dan contoh kata dari KBBI.",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "autoResponder": [],
+    "onIncoming": [
+      {
+        "command": ".kbbi",
+        "aliases": [
+          ".kamus"
+        ],
+        "requireArgs": true,
+        "cooldown": 5,
+        "cooldownReply": "Tunggu {cooldownRemaining} detik lagi sebelum memakai perintah ini.",
+        "usage": "📖 *KBBI (KEMENDIKDASMEN)*\n\nKetik: *.kbbi <kata>*\nContoh: `.kbbi serendipity`",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://my.izuka-api.xyz/api/tools/kbbi?word={args|url}",
+              "method": "GET",
+              "headers": {
+                "Accept": "application/json",
+                "User-Agent": "Mozilla/5.0"
+              },
+              "responseType": "json",
+              "timeoutMs": 35000,
+              "failOnHttpError": true,
+              "extract": {
+                "word": [
+                  "result[0].word",
+                  "data[0].word",
+                  "[0].word"
+                ],
+                "kelas": [
+                  "result[0].entries[0].classes[0].description",
+                  "data[0].entries[0].classes[0].description",
+                  "[0].entries[0].classes[0].description"
+                ],
+                "definisi": [
+                  "result[0].entries[0].definition",
+                  "data[0].entries[0].definition",
+                  "[0].entries[0].definition"
+                ],
+                "contoh": [
+                  "result[0].entries[0].example",
+                  "data[0].entries[0].example",
+                  "[0].entries[0].example"
+                ]
+              }
+            },
+            "saveAs": "res",
+            "onError": "❌ Server KBBI sedang gangguan atau kata tidak ditemukan: {error}"
+          },
+          {
+            "when": "{res.extracted.definisi}",
+            "notEmpty": true,
+            "then": [
+              {
+                "reply": "📖 *KBBI — {res.extracted.word}*\n\n• *Kelas:* {res.extracted.kelas}\n• *Arti:* {res.extracted.definisi}\n• *Contoh:* {res.extracted.contoh}",
+                "footer": "ebicidie",
+                "quote": true
+              },
+              {
+                "react": "✅"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Kata *{args}* tidak ditemukan di KBBI.",
+                "footer": "ebicidie",
+                "quote": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

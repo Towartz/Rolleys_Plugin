@@ -1,0 +1,116 @@
+{
+  "id": "cekphising",
+  "name": "Phishing URL Checker",
+  "description": "Check whether a URL is safe from phishing, malware, and harmful software.",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "autoResponder": [],
+    "onIncoming": [
+      {
+        "command": ".cekphising",
+        "aliases": [
+          ".phising"
+        ],
+        "requireArgs": true,
+        "usage": "🛡️ *PHISHING URL CHECKER*\n\nType: *.cekphising <url>*\nExample: `.cekphising https://example.com`",
+        "cooldown": 6,
+        "cooldownReply": "Please wait {cooldownRemaining} seconds before using this command again.",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://apiii-xrina.my.id/tools/cekphising?url={args|url}",
+              "method": "GET",
+              "headers": {
+                "Accept": "application/json",
+                "User-Agent": "Mozilla/5.0"
+              },
+              "responseType": "json",
+              "timeoutMs": 35000,
+              "failOnHttpError": true,
+              "extract": {
+                "url": [
+                  "result.url",
+                  "data.url",
+                  "url"
+                ],
+                "aman": [
+                  "result.aman",
+                  "data.aman",
+                  "aman"
+                ],
+                "kesimpulan": [
+                  "result.kesimpulan",
+                  "data.kesimpulan",
+                  "kesimpulan"
+                ],
+                "deskripsi": [
+                  "result.deskripsi",
+                  "data.deskripsi",
+                  "deskripsi"
+                ],
+                "phishing": [
+                  "result.phishing",
+                  "data.phishing",
+                  "phishing"
+                ],
+                "malware": [
+                  "result.malware",
+                  "data.malware",
+                  "malware"
+                ],
+                "berbahaya": [
+                  "result.situs_berbahaya",
+                  "data.situs_berbahaya",
+                  "situs_berbahaya"
+                ],
+                "software_jahat": [
+                  "result.software_jahat",
+                  "data.software_jahat",
+                  "software_jahat"
+                ],
+                "terakhir": [
+                  "result.terakhir_dicek",
+                  "data.terakhir_dicek",
+                  "terakhir_dicek"
+                ]
+              }
+            },
+            "saveAs": "res",
+            "onError": "❌ Phishing Checker server is currently unavailable: {error}"
+          },
+          {
+            "when": "{res.extracted.kesimpulan}",
+            "notEmpty": true,
+            "then": [
+              {
+                "reply": "🛡️ *PHISHING CHECK RESULT*\n\n• *URL:* {res.extracted.url}\n• *Verdict:* {res.extracted.kesimpulan}\n• *Safe:* {res.extracted.aman}\n• *Phishing:* {res.extracted.phishing}\n• *Malware:* {res.extracted.malware}\n• *Dangerous Site:* {res.extracted.berbahaya}\n• *Malicious Software:* {res.extracted.software_jahat}\n• *Description:* {res.extracted.deskripsi}\n• *Last Checked:* {res.extracted.terakhir}",
+                "footer": "ebicidie",
+                "quote": true
+              },
+              {
+                "react": "✅"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Failed to check phishing status for *{args}*.",
+                "footer": "ebicidie",
+                "quote": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

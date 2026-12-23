@@ -1,0 +1,662 @@
+{
+  "id": "stalk-5in1-ebicidie",
+  "name": "Stalker 5-in-1 (IG, TT, NPM, GH, Roblox)",
+  "description": "stalking.",
+  "version": "1.1.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "autoResponder": [],
+    "onIncoming": [
+      {
+        "command": ".stalk",
+        "aliases": [
+          ".stalker"
+        ],
+        "cooldown": 3,
+        "actions": [
+          {
+            "reply": "🔍 *STALKER 5-IN-1 — ebicidie*\n\n• *.stalkig <username>* — Profil Instagram\n  _(alias: .igstalk)_\n• *.stalktiktok <username>* — Profil TikTok\n  _(alias: .ttstalk)_\n• *.npmstalk <nama paket>* — Info Paket NPM\n  _(alias: .npm)_\n• *.stalkgh <username>* — Profil GitHub\n  _(alias: .ghstalk)_\n• *.stalkroblox <username>* — Profil Roblox\n  _(alias: .robloxstalk)_\n\nContoh: `.stalkig ebicidie_`",
+            "footer": "ebicidie",
+            "quote": true
+          }
+        ]
+      },
+      {
+        "command": ".stalkig",
+        "aliases": [
+          ".igstalk"
+        ],
+        "requireArgs": true,
+        "usage": "🔍 *STALK INSTAGRAM*\n\nKetik: *.stalkig <username>*\nContoh: `.stalkig ebicidie_`",
+        "cooldown": 6,
+        "cooldownReply": "Tunggu {cooldownRemaining} detik lagi sebelum memakai perintah ini.",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://apiii-xrina.my.id/stalker/stalk-ig?username={args|url}",
+              "method": "GET",
+              "headers": {
+                "Accept": "application/json",
+                "User-Agent": "Mozilla/5.0"
+              },
+              "responseType": "json",
+              "timeoutMs": 35000,
+              "failOnHttpError": true,
+              "extract": {
+                "username": [
+                  "result.username",
+                  "data.username",
+                  "username"
+                ],
+                "full_name": [
+                  "result.full_name",
+                  "data.full_name",
+                  "full_name"
+                ],
+                "bio": [
+                  "result.biography",
+                  "data.biography",
+                  "biography"
+                ],
+                "followers": [
+                  "result.followers",
+                  "data.followers",
+                  "followers"
+                ],
+                "following": [
+                  "result.following",
+                  "data.following",
+                  "following"
+                ],
+                "posts": [
+                  "result.posts_count",
+                  "data.posts_count",
+                  "posts_count"
+                ],
+                "is_private": [
+                  "result.is_private",
+                  "data.is_private",
+                  "is_private"
+                ],
+                "is_verified": [
+                  "result.is_verified",
+                  "data.is_verified",
+                  "is_verified"
+                ],
+                "external_url": [
+                  "result.external_url",
+                  "data.external_url",
+                  "external_url"
+                ],
+                "pic": [
+                  "result.profile_pic_url",
+                  "data.profile_pic_url",
+                  "profile_pic_url"
+                ]
+              }
+            },
+            "saveAs": "res",
+            "onError": "❌ Server Stalk Instagram sedang gangguan atau username tidak ditemukan: {error}"
+          },
+          {
+            "when": "{res.extracted.username}",
+            "notEmpty": true,
+            "then": [
+              {
+                "image": {
+                  "url": "{res.extracted.pic}"
+                },
+                "caption": "🔍 *PROFIL INSTAGRAM*\n\n• *Nama:* {res.extracted.full_name}\n• *Username:* @{res.extracted.username}\n• *Followers:* {res.extracted.followers}\n• *Following:* {res.extracted.following}\n• *Postingan:* {res.extracted.posts}\n• *Privat:* {res.extracted.is_private}\n• *Verified:* {res.extracted.is_verified}\n• *Bio:* {res.extracted.bio}\n• *Link:* {res.extracted.external_url}",
+                "quote": true,
+                "onError": "🔍 *PROFIL INSTAGRAM*\n\n• *Nama:* {res.extracted.full_name}\n• *Username:* @{res.extracted.username}\n• *Followers:* {res.extracted.followers}\n• *Following:* {res.extracted.following}\n• *Postingan:* {res.extracted.posts}\n• *Privat:* {res.extracted.is_private}\n• *Verified:* {res.extracted.is_verified}\n• *Bio:* {res.extracted.bio}\n• *Link:* {res.extracted.external_url}"
+              },
+              {
+                "react": "✅"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Username *@{args}* tidak ditemukan.",
+                "footer": "ebicidie",
+                "quote": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".stalktiktok",
+        "aliases": [
+          ".ttstalk"
+        ],
+        "requireArgs": true,
+        "usage": "🔍 *STALK TIKTOK*\n\nKetik: *.stalktiktok <username>*",
+        "cooldown": 6,
+        "cooldownReply": "Tunggu {cooldownRemaining} detik lagi sebelum memakai perintah ini.",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://apiii-xrina.my.id/stalker/stalk-tiktok?username={args|url}",
+              "method": "GET",
+              "headers": {
+                "Accept": "application/json",
+                "User-Agent": "Mozilla/5.0"
+              },
+              "responseType": "json",
+              "timeoutMs": 35000,
+              "failOnHttpError": true,
+              "extract": {
+                "id": [
+                  "result.id",
+                  "data.id",
+                  "id"
+                ],
+                "username": [
+                  "result.username",
+                  "data.username",
+                  "username"
+                ],
+                "nickname": [
+                  "result.nickname",
+                  "data.nickname",
+                  "nickname"
+                ],
+                "avatar": [
+                  "result.avatar",
+                  "data.avatar",
+                  "avatar"
+                ],
+                "verified": [
+                  "result.verified",
+                  "data.verified",
+                  "verified"
+                ],
+                "isPrivate": [
+                  "result.isPrivate",
+                  "data.isPrivate",
+                  "isPrivate"
+                ],
+                "isLive": [
+                  "result.isLive",
+                  "data.isLive",
+                  "isLive"
+                ],
+                "bio": [
+                  "result.bio",
+                  "data.bio",
+                  "bio"
+                ],
+                "followers": [
+                  "result.followers",
+                  "data.followers",
+                  "followers"
+                ],
+                "following": [
+                  "result.following",
+                  "data.following",
+                  "following"
+                ],
+                "friends": [
+                  "result.friends",
+                  "data.friends",
+                  "friends"
+                ],
+                "likes": [
+                  "result.likes",
+                  "data.likes",
+                  "likes"
+                ],
+                "videos": [
+                  "result.videosCount",
+                  "data.videosCount",
+                  "videosCount"
+                ],
+                "latestUrl": [
+                  "result.latestVideo.url",
+                  "data.latestVideo.url",
+                  "latestVideo.url"
+                ],
+                "latestPlays": [
+                  "result.latestVideo.plays",
+                  "data.latestVideo.plays",
+                  "latestVideo.plays"
+                ],
+                "profileUrl": [
+                  "result.profile_url",
+                  "data.profile_url",
+                  "profile_url"
+                ]
+              }
+            },
+            "saveAs": "res",
+            "onError": "❌ Server Stalk TikTok sedang gangguan atau username tidak ditemukan: {error}"
+          },
+          {
+            "when": "{res.extracted.username}",
+            "notEmpty": true,
+            "then": [
+              {
+                "image": {
+                  "url": "{res.extracted.avatar}"
+                },
+                "caption": "🎵 *PROFIL TIKTOK*\n\n• *Nama:* {res.extracted.nickname}\n• *Username:* @{res.extracted.username}\n• *ID:* {res.extracted.id}\n• *Followers:* {res.extracted.followers}\n• *Following:* {res.extracted.following}\n• *Teman:* {res.extracted.friends}\n• *Total Likes:* {res.extracted.likes}\n• *Jumlah Video:* {res.extracted.videos}\n• *Verified:* {res.extracted.verified}\n• *Privat:* {res.extracted.isPrivate}\n• *Live:* {res.extracted.isLive}\n• *Bio:* {res.extracted.bio}\n• *Video Terbaru:* {res.extracted.latestUrl} ({res.extracted.latestPlays} views)\n• *Profil:* {res.extracted.profileUrl}",
+                "quote": true,
+                "onError": "🎵 *PROFIL TIKTOK*\n\n• *Nama:* {res.extracted.nickname}\n• *Username:* @{res.extracted.username}\n• *ID:* {res.extracted.id}\n• *Followers:* {res.extracted.followers}\n• *Following:* {res.extracted.following}\n• *Teman:* {res.extracted.friends}\n• *Total Likes:* {res.extracted.likes}\n• *Jumlah Video:* {res.extracted.videos}\n• *Verified:* {res.extracted.verified}\n• *Privat:* {res.extracted.isPrivate}\n• *Live:* {res.extracted.isLive}\n• *Bio:* {res.extracted.bio}\n• *Video Terbaru:* {res.extracted.latestUrl} ({res.extracted.latestPlays} views)\n• *Profil:* {res.extracted.profileUrl}"
+              },
+              {
+                "react": "✅"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Akun TikTok *@{args}* tidak ditemukan.",
+                "footer": "ebicidie",
+                "quote": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".npmstalk",
+        "aliases": [
+          ".npm"
+        ],
+        "requireArgs": true,
+        "usage": "📦 *INFO PAKET NPM*\n\nKetik: *.npmstalk <nama paket>*",
+        "cooldown": 6,
+        "cooldownReply": "Tunggu {cooldownRemaining} detik lagi sebelum memakai perintah ini.",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://apiii-xrina.my.id/stalker/npm-stalk?name={args|url}",
+              "method": "GET",
+              "headers": {
+                "Accept": "application/json",
+                "User-Agent": "Mozilla/5.0"
+              },
+              "responseType": "json",
+              "timeoutMs": 35000,
+              "failOnHttpError": true,
+              "extract": {
+                "name": [
+                  "result.name",
+                  "data.name",
+                  "name"
+                ],
+                "version_latest": [
+                  "result.version_latest",
+                  "data.version_latest",
+                  "version_latest"
+                ],
+                "version_publish": [
+                  "result.version_publish",
+                  "data.version_publish",
+                  "version_publish"
+                ],
+                "version_update": [
+                  "result.version_update",
+                  "data.version_update",
+                  "version_update"
+                ],
+                "latest_deps": [
+                  "result.latest_dependencies",
+                  "data.latest_dependencies",
+                  "latest_dependencies"
+                ],
+                "publish_deps": [
+                  "result.publish_dependencies",
+                  "data.publish_dependencies",
+                  "publish_dependencies"
+                ],
+                "publish_time": [
+                  "result.publish_time",
+                  "data.publish_time",
+                  "publish_time"
+                ],
+                "latest_publish_time": [
+                  "result.latest_publish_time",
+                  "data.latest_publish_time",
+                  "latest_publish_time"
+                ],
+                "description": [
+                  "result.description",
+                  "data.description",
+                  "description"
+                ],
+                "author": [
+                  "result.author.name",
+                  "data.author.name",
+                  "author.name",
+                  "result.author",
+                  "data.author"
+                ],
+                "license": [
+                  "result.license",
+                  "data.license",
+                  "license"
+                ],
+                "homepage": [
+                  "result.homepage",
+                  "data.homepage",
+                  "homepage"
+                ],
+                "repo": [
+                  "result.repository.url",
+                  "data.repository.url",
+                  "repository.url"
+                ]
+              }
+            },
+            "saveAs": "res",
+            "onError": "❌ Server Stalk NPM sedang gangguan atau paket tidak ditemukan: {error}"
+          },
+          {
+            "when": "{res.extracted.name}",
+            "notEmpty": true,
+            "then": [
+              {
+                "reply": "📦 *INFO PAKET NPM*\n\n• *Nama:* {res.extracted.name}\n• *Author:* {res.extracted.author}\n• *Versi Terbaru:* {res.extracted.version_latest}\n• *Versi Awal:* {res.extracted.version_publish}\n• *Total Update:* {res.extracted.version_update}x\n• *Lisensi:* {res.extracted.license}\n• *Dependencies:* {res.extracted.latest_deps} (awal: {res.extracted.publish_deps})\n• *Rilis Awal:* {res.extracted.publish_time}\n• *Update Terakhir:* {res.extracted.latest_publish_time}\n• *Deskripsi:* {res.extracted.description}\n• *Homepage:* {res.extracted.homepage}\n• *Repo:* {res.extracted.repo}",
+                "footer": "ebicidie",
+                "quote": true
+              },
+              {
+                "react": "✅"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Paket NPM *{args}* tidak ditemukan.",
+                "footer": "ebicidie",
+                "quote": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".stalkgh",
+        "aliases": [
+          ".ghstalk"
+        ],
+        "requireArgs": true,
+        "usage": "🔍 *STALK GITHUB*\n\nKetik: *.stalkgh <username>*",
+        "cooldown": 6,
+        "cooldownReply": "Tunggu {cooldownRemaining} detik lagi sebelum memakai perintah ini.",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://apiii-xrina.my.id/stalker/stalk-gh?username={args|url}",
+              "method": "GET",
+              "headers": {
+                "Accept": "application/json",
+                "User-Agent": "Mozilla/5.0"
+              },
+              "responseType": "json",
+              "timeoutMs": 35000,
+              "failOnHttpError": true,
+              "extract": {
+                "login": [
+                  "result.user.login",
+                  "data.user.login",
+                  "user.login"
+                ],
+                "name": [
+                  "result.user.name",
+                  "data.user.name",
+                  "user.name"
+                ],
+                "id": [
+                  "result.user.id",
+                  "data.user.id",
+                  "user.id"
+                ],
+                "avatar": [
+                  "result.user.avatar_url",
+                  "data.user.avatar_url",
+                  "user.avatar_url"
+                ],
+                "html_url": [
+                  "result.user.html_url",
+                  "data.user.html_url",
+                  "user.html_url"
+                ],
+                "bio": [
+                  "result.user.bio",
+                  "data.user.bio",
+                  "user.bio"
+                ],
+                "location": [
+                  "result.user.location",
+                  "data.user.location",
+                  "user.location"
+                ],
+                "blog": [
+                  "result.user.blog",
+                  "data.user.blog",
+                  "user.blog"
+                ],
+                "public_repos": [
+                  "result.user.public_repos",
+                  "data.user.public_repos",
+                  "user.public_repos"
+                ],
+                "public_gists": [
+                  "result.user.public_gists",
+                  "data.user.public_gists",
+                  "user.public_gists"
+                ],
+                "followers": [
+                  "result.user.followers",
+                  "data.user.followers",
+                  "user.followers"
+                ],
+                "following": [
+                  "result.user.following",
+                  "data.user.following",
+                  "user.following"
+                ],
+                "created_at": [
+                  "result.user.created_at",
+                  "data.user.created_at",
+                  "user.created_at"
+                ],
+                "updated_at": [
+                  "result.user.updated_at",
+                  "data.user.updated_at",
+                  "user.updated_at"
+                ],
+                "total_stars": [
+                  "result.stats.total_stars",
+                  "data.stats.total_stars",
+                  "stats.total_stars"
+                ],
+                "total_forks": [
+                  "result.stats.total_forks",
+                  "data.stats.total_forks",
+                  "stats.total_forks"
+                ],
+                "languages": [
+                  "result.stats.languages",
+                  "data.stats.languages",
+                  "stats.languages"
+                ]
+              }
+            },
+            "saveAs": "res",
+            "onError": "❌ Server Stalk GitHub sedang gangguan atau username tidak ditemukan: {error}"
+          },
+          {
+            "when": "{res.extracted.login}",
+            "notEmpty": true,
+            "then": [
+              {
+                "image": {
+                  "url": "{res.extracted.avatar}"
+                },
+                "caption": "🐙 *PROFIL GITHUB*\n\n• *Nama:* {res.extracted.name}\n• *Username:* @{res.extracted.login}\n• *ID:* {res.extracted.id}\n• *Bio:* {res.extracted.bio}\n• *Lokasi:* {res.extracted.location}\n• *Link/Blog:* {res.extracted.blog}\n• *Repo Publik:* {res.extracted.public_repos}\n• *Gist Publik:* {res.extracted.public_gists}\n• *Followers:* {res.extracted.followers}\n• *Following:* {res.extracted.following}\n• *Total Stars:* {res.extracted.total_stars}\n• *Total Forks:* {res.extracted.total_forks}\n• *Bahasa:* {res.extracted.languages}\n• *Dibuat:* {res.extracted.created_at}\n• *Update Terakhir:* {res.extracted.updated_at}\n• *Profil:* {res.extracted.html_url}",
+                "quote": true,
+                "onError": "🐙 *PROFIL GITHUB*\n\n• *Nama:* {res.extracted.name}\n• *Username:* @{res.extracted.login}\n• *ID:* {res.extracted.id}\n• *Bio:* {res.extracted.bio}\n• *Lokasi:* {res.extracted.location}\n• *Link/Blog:* {res.extracted.blog}\n• *Repo Publik:* {res.extracted.public_repos}\n• *Gist Publik:* {res.extracted.public_gists}\n• *Followers:* {res.extracted.followers}\n• *Following:* {res.extracted.following}\n• *Total Stars:* {res.extracted.total_stars}\n• *Total Forks:* {res.extracted.total_forks}\n• *Bahasa:* {res.extracted.languages}\n• *Dibuat:* {res.extracted.created_at}\n• *Update Terakhir:* {res.extracted.updated_at}\n• *Profil:* {res.extracted.html_url}"
+              },
+              {
+                "react": "✅"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Akun GitHub *{args}* tidak ditemukan.",
+                "footer": "ebicidie",
+                "quote": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "command": ".stalkroblox",
+        "aliases": [
+          ".rbxstalk"
+        ],
+        "requireArgs": true,
+        "usage": "🔍 *STALK ROBLOX*\n\nKetik: *.stalkroblox <username>*",
+        "cooldown": 6,
+        "cooldownReply": "Tunggu {cooldownRemaining} detik lagi sebelum memakai perintah ini.",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://apiii-xrina.my.id/stalker/stalk-roblox?username={args|url}",
+              "method": "GET",
+              "headers": {
+                "Accept": "application/json",
+                "User-Agent": "Mozilla/5.0"
+              },
+              "responseType": "json",
+              "timeoutMs": 35000,
+              "failOnHttpError": true,
+              "extract": {
+                "id": [
+                  "result.user.id",
+                  "data.user.id",
+                  "user.id"
+                ],
+                "username": [
+                  "result.user.name",
+                  "data.user.name",
+                  "user.name"
+                ],
+                "displayName": [
+                  "result.user.displayName",
+                  "data.user.displayName",
+                  "user.displayName"
+                ],
+                "description": [
+                  "result.user.description",
+                  "data.user.description",
+                  "user.description"
+                ],
+                "created": [
+                  "result.user.created",
+                  "data.user.created",
+                  "user.created"
+                ],
+                "banned": [
+                  "result.user.isBanned",
+                  "data.user.isBanned",
+                  "user.isBanned"
+                ],
+                "verified": [
+                  "result.user.hasVerifiedBadge",
+                  "data.user.hasVerifiedBadge",
+                  "user.hasVerifiedBadge"
+                ],
+                "friends": [
+                  "result.user.social.friends",
+                  "data.user.social.friends",
+                  "user.social.friends"
+                ],
+                "followers": [
+                  "result.user.social.followers",
+                  "data.user.social.followers",
+                  "user.social.followers"
+                ],
+                "followings": [
+                  "result.user.social.followings",
+                  "data.user.social.followings",
+                  "user.social.followings"
+                ],
+                "avatarType": [
+                  "result.avatar.playerAvatarType",
+                  "data.avatar.playerAvatarType",
+                  "avatar.playerAvatarType"
+                ],
+                "pic": [
+                  "result.thumbnails.fullBody",
+                  "data.thumbnails.fullBody",
+                  "thumbnails.fullBody",
+                  "result.thumbnails.headshot",
+                  "thumbnails.headshot"
+                ],
+                "profileUrl": [
+                  "result.profileUrl",
+                  "data.profileUrl",
+                  "profileUrl"
+                ]
+              }
+            },
+            "saveAs": "res",
+            "onError": "❌ Server Stalk Roblox sedang gangguan atau username tidak ditemukan: {error}"
+          },
+          {
+            "when": "{res.extracted.username}",
+            "notEmpty": true,
+            "then": [
+              {
+                "image": {
+                  "url": "{res.extracted.pic}"
+                },
+                "caption": "🎮 *PROFIL ROBLOX*\n\n• *Display Name:* {res.extracted.displayName}\n• *Username:* @{res.extracted.username}\n• *User ID:* {res.extracted.id}\n• *Teman:* {res.extracted.friends}\n• *Followers:* {res.extracted.followers}\n• *Following:* {res.extracted.followings}\n• *Tipe Avatar:* {res.extracted.avatarType}\n• *Verified:* {res.extracted.verified}\n• *Banned:* {res.extracted.banned}\n• *Dibuat:* {res.extracted.created}\n• *Bio:* {res.extracted.description}\n• *Profil:* {res.extracted.profileUrl}",
+                "quote": true,
+                "onError": "🎮 *PROFIL ROBLOX*\n\n• *Display Name:* {res.extracted.displayName}\n• *Username:* @{res.extracted.username}\n• *User ID:* {res.extracted.id}\n• *Teman:* {res.extracted.friends}\n• *Followers:* {res.extracted.followers}\n• *Following:* {res.extracted.followings}\n• *Tipe Avatar:* {res.extracted.avatarType}\n• *Verified:* {res.extracted.verified}\n• *Banned:* {res.extracted.banned}\n• *Dibuat:* {res.extracted.created}\n• *Bio:* {res.extracted.description}\n• *Profil:* {res.extracted.profileUrl}"
+              },
+              {
+                "react": "✅"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Akun Roblox *{args}* tidak ditemukan.",
+                "footer": "ebicidie",
+                "quote": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

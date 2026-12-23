@@ -1,0 +1,38 @@
+{
+  "id": "fakeovo",
+  "name": "Fake Saldo OVO",
+  "description": "Buat gambar fake saldo OVO dari nominal yang dimasukkan.",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "autoResponder": [],
+    "onIncoming": [
+      {
+        "command": ".fakeovo",
+        "requireArgs": true,
+        "cooldown": 5,
+        "usage": "💜 *FAKE SALDO OVO*\n\nKetik: *.fakeovo <nominal>*\nContoh: `.fakeovo 500000`",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "image": {
+              "url": "https://apiii-xrina.my.id/canvas/fakeovo?nominal={args|url}&amount={args|url}&balance={args|url}"
+            },
+            "quote": true,
+            "onError": "❌ Server Fake OVO sedang gangguan."
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}

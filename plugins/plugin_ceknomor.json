@@ -1,0 +1,141 @@
+{
+  "id": "ceknomor",
+  "name": "Phone Number Info",
+  "description": "Check carrier, prefix, active period, and status of an Indonesian mobile number.",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "autoResponder": [],
+    "onIncoming": [
+      {
+        "command": ".ceknomor",
+        "aliases": [
+          ".operator"
+        ],
+        "requireArgs": true,
+        "usage": "📡 *PHONE NUMBER INFO*\n\nType: *.ceknomor <number>*\nExample: `.ceknomor 08••••••`",
+        "cooldown": 6,
+        "cooldownReply": "Please wait {cooldownRemaining} seconds before using this command again.",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://apiii-xrina.my.id/tools/ceknomor-operator?number={args|url}",
+              "method": "GET",
+              "headers": {
+                "Accept": "application/json",
+                "User-Agent": "Mozilla/5.0"
+              },
+              "responseType": "json",
+              "timeoutMs": 35000,
+              "failOnHttpError": true,
+              "extract": {
+                "phone": [
+                  "result.phone",
+                  "data.phone",
+                  "phone"
+                ],
+                "intl": [
+                  "result.international_format",
+                  "data.international_format",
+                  "international_format"
+                ],
+                "operator": [
+                  "result.operator",
+                  "data.operator",
+                  "operator"
+                ],
+                "brand": [
+                  "result.brand",
+                  "data.brand",
+                  "brand"
+                ],
+                "prefix": [
+                  "result.prefix",
+                  "data.prefix",
+                  "prefix"
+                ],
+                "country": [
+                  "result.country",
+                  "data.country",
+                  "country"
+                ],
+                "network": [
+                  "result.network",
+                  "data.network",
+                  "network"
+                ],
+                "valid": [
+                  "result.is_valid_cellular",
+                  "data.is_valid_cellular",
+                  "is_valid_cellular"
+                ],
+                "active": [
+                  "result.active_period",
+                  "data.active_period",
+                  "active_period"
+                ],
+                "reg_year": [
+                  "result.registration_year",
+                  "data.registration_year",
+                  "registration_year"
+                ],
+                "expired": [
+                  "result.expired_date",
+                  "data.expired_date",
+                  "expired_date"
+                ],
+                "quota": [
+                  "result.quota_estimation",
+                  "data.quota_estimation",
+                  "quota_estimation"
+                ],
+                "status": [
+                  "result.status_card",
+                  "data.status_card",
+                  "status_card"
+                ],
+                "desc": [
+                  "result.status_desc",
+                  "data.status_desc",
+                  "status_desc"
+                ]
+              }
+            },
+            "saveAs": "res",
+            "onError": "❌ Phone Number Info server is currently unavailable: {error}"
+          },
+          {
+            "when": "{res.extracted.phone}",
+            "notEmpty": true,
+            "then": [
+              {
+                "reply": "📡 *PHONE NUMBER INFO*\n\n• *Number:* {res.extracted.phone}\n• *International:* {res.extracted.intl}\n• *Carrier:* {res.extracted.operator} ({res.extracted.brand})\n• *Prefix:* {res.extracted.prefix}\n• *Country:* {res.extracted.country}\n• *Network:* {res.extracted.network}\n• *Valid Cellular:* {res.extracted.valid}\n• *Card Status:* {res.extracted.status}\n• *Details:* {res.extracted.desc}\n• *Active Period:* {res.extracted.active}\n• *Registration Year:* {res.extracted.reg_year}\n• *Expiry Date:* {res.extracted.expired}\n• *Estimated Quota:* {res.extracted.quota}",
+                "footer": "ebicidie",
+                "quote": true
+              },
+              {
+                "react": "✅"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ Could not retrieve info for *{args}*.",
+                "footer": "ebicidie",
+                "quote": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

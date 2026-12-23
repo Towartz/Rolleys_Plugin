@@ -1,0 +1,42 @@
+{
+  "id": "texttospeech",
+  "name": "Text to Speech (English)",
+  "description": "Convert text into English speech audio.",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "autoResponder": [],
+    "onIncoming": [
+      {
+        "command": ".tts",
+        "aliases": [
+          ".say",
+          ".suara"
+        ],
+        "requireArgs": true,
+        "cooldown": 5,
+        "cooldownReply": "Please wait {cooldownRemaining} seconds before using this command again.",
+        "usage": "🔊 *TEXT TO SPEECH (EN)*\n\nType: *.tts <text>*\nExample: `.tts hello everyone`",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "audio": {
+              "url": "https://my.izuka-api.xyz/api/tools/googletts?text={args|url}&lang=en"
+            },
+            "onError": "❌ Failed to generate TTS audio from Izuka API."
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}

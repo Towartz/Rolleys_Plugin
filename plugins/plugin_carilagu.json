@@ -1,0 +1,112 @@
+{
+  "id": "searchsong",
+  "name": "Song Finder by Lyrics",
+  "description": "Find song title, artist, album artwork, YouTube link, and MP3 preview from lyric snippets.",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "autoResponder": [],
+    "onIncoming": [
+      {
+        "command": ".carilagu",
+        "aliases": [
+          ".whatssong",
+          ".tebaklaguapi"
+        ],
+        "requireArgs": true,
+        "cooldown": 6,
+        "cooldownReply": "Please wait {cooldownRemaining} seconds before using this command again.",
+        "usage": "🎵 *SONG FINDER*\n\nType: *.carilagu <lyrics snippet>*\nExample: `.carilagu dan terjadi lagi`",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "method": "httpRequest",
+            "args": {
+              "url": "https://my.izuka-api.xyz/api/tools/whatssong?q={args|url}",
+              "method": "GET",
+              "headers": {
+                "Accept": "application/json",
+                "User-Agent": "Mozilla/5.0"
+              },
+              "responseType": "json",
+              "timeoutMs": 45000,
+              "failOnHttpError": true,
+              "extract": {
+                "song": [
+                  "result.song",
+                  "data.song",
+                  "song"
+                ],
+                "artist": [
+                  "result.artist",
+                  "data.artist",
+                  "artist"
+                ],
+                "chunk": [
+                  "result.relevantChunk",
+                  "data.relevantChunk",
+                  "relevantChunk"
+                ],
+                "message": [
+                  "result._raw.message",
+                  "data._raw.message",
+                  "_raw.message"
+                ],
+                "artwork": [
+                  "result.albumArtwork",
+                  "data.albumArtwork",
+                  "albumArtwork",
+                  "result.artistPic",
+                  "artistPic"
+                ],
+                "youtubeUrl": [
+                  "result.youtubeUrl",
+                  "data.youtubeUrl",
+                  "youtubeUrl"
+                ],
+                "previewUrl": [
+                  "result.previewUrl",
+                  "data.previewUrl",
+                  "previewUrl"
+                ]
+              }
+            },
+            "saveAs": "res",
+            "onError": "❌ Song Finder server is currently unavailable or song not found: {error}"
+          },
+          {
+            "when": "{res.extracted.song}",
+            "notEmpty": true,
+            "then": [
+              {
+                "image": {
+                  "url": "{res.extracted.artwork}"
+                },
+                "caption": "🎵 *SONG FOUND*\n\n• *Title:* {res.extracted.song}\n• *Artist:* {res.extracted.artist}\n• *Matched Lyric:* _{res.extracted.chunk}_\n• *Notes:* {res.extracted.message}\n• *YouTube:* {res.extracted.youtubeUrl}\n• *MP3 Preview:* {res.extracted.previewUrl}",
+                "quote": true,
+                "onError": "🎵 *SONG FOUND*\n\n• *Title:* {res.extracted.song}\n• *Artist:* {res.extracted.artist}\n• *Matched Lyric:* _{res.extracted.chunk}_\n• *Notes:* {res.extracted.message}\n• *YouTube:* {res.extracted.youtubeUrl}\n• *MP3 Preview:* {res.extracted.previewUrl}"
+              },
+              {
+                "react": "✅"
+              }
+            ],
+            "else": [
+              {
+                "reply": "❌ No song found matching lyrics *{args}*.",
+                "footer": "ebicidie",
+                "quote": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "fakedana",
+  "name": "Fake Saldo DANA",
+  "description": "Buat gambar fake saldo DANA dari nominal yang dimasukkan.",
+  "version": "1.0.0",
+  "author": "ebicidie",
+  "enabled": true,
+  "type": "JSON",
+  "secrets": [],
+  "rules": {
+    "scope": "any",
+    "allowSelf": true,
+    "autoResponder": [],
+    "onIncoming": [
+      {
+        "command": ".fakedana",
+        "requireArgs": true,
+        "cooldown": 5,
+        "usage": "💳 *FAKE SALDO DANA*\n\nKetik: *.fakedana <nominal>*\nContoh: `.fakedana 500000`",
+        "actions": [
+          {
+            "react": "⏳"
+          },
+          {
+            "image": {
+              "url": "https://apiii-xrina.my.id/canvas/fakedana?nominal={args|url}&amount={args|url}&balance={args|url}"
+            },
+            "quote": true,
+            "onError": "❌ Server Fake DANA sedang gangguan."
+          },
+          {
+            "react": "✅"
+          }
+        ]
+      }
+    ]
+  }
+}
